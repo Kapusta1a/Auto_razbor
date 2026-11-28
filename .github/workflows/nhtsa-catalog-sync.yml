@@ -1,6 +1,12 @@
 name: NHTSA catalog sync
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/sync-nhtsa-models.mjs"
+      - ".github/workflows/nhtsa-catalog-sync.yml"
+      - "package.json"
   schedule:
     - cron: "17 3 * * 1"
   workflow_dispatch:
