@@ -22,7 +22,13 @@ function getSelected(id){
  const p=picker(id),brand=catalog.brands.find(x=>x.id===getField(id,"brand").value);
  const model=brand?.models.find(x=>x.id===getField(id,"model").value);
  const gen=model?.generations.find(x=>x.id===getField(id,"generation").value);
- const spec=gen?.specifications?.[Number(getField(id,"engine").value)];
+ const versions=gen?.specifications||[];
+ const engineValue=getField(id,"engine").value,gearValue=getField(id,"gearbox").value;
+ const engineSpec=engineValue!==""?versions[Number(engineValue)]:null;
+ const gearSpec=gearValue!==""?versions[Number(gearValue)]:null;
+ const spec=engineSpec&&gearSpec
+   ?(versions.find(v=>v.engine===engineSpec.engine&&v.transmission===gearSpec.transmission)||engineSpec)
+   :(engineSpec||gearSpec||null);
  return brand&&model&&gen?{brand,model,gen,spec}:null;
 }
 function resetAfter(id,field){
@@ -85,16 +91,24 @@ function valueCell(car,key){
  const values=valuesFor(car,key);
  return values.length?values.join(" / "):"Нет подтверждённых данных";
 }
-function scoreForUse(car,use){
- const data=car.spec||{};
- const consumption=Number(String(data.fuelConsumptionCombined||"").replace(",",".").match(/[0-9]+(?:\.[0-9]+)?/)?.[0]);
- const power=Number(String(data.power||"").match(/[0-9]+/)?.[0]);
- const acceleration=Number(String(data.acceleration||"").replace(",",".").match(/[0-9]+(?:\.[0-9]+)?/)?.[0]);
- if(use==="economy")return Number.isFinite(consumption)&&consumption>0?100-consumption*5:null;
- if(use==="dynamic")return power>0?Math.min(power/3,100)+(Number.isFinite(acceleration)?Math.max(0,20-acceleration*2):0):null;
- if(use==="city")return Number.isFinite(consumption)&&consumption>0?100-consumption*3:null;
- if(use==="travel")return data.bootVolume||data.fuelTank?1:null;
- return null;
+function metricValue(value){
+ const match=String(value||"").replace(",",".").match(/[0-9]+(?:\\.[0-9]+)?/);
+ return match?Number(match[0]):null;
+}
+function makeVerdict(a,b,use){
+ const av=a.spec||{},bv=b.spec||{};
+ if(use==="economy"||use==="city"){
+  const x=metricValue(use==="city"?(av.fuelConsumptionCity||av.fuelConsumptionCombined):(av.fuelConsumptionCombined||av.fuelConsumptionHighway));
+  const y=metricValue(use==="city"?(bv.fuelConsumptionCity||bv.fuelConsumptionCombined):(bv.fuelConsumptionCombined||bv.fuelConsumptionHighway));
+  if(x!==null&&y!==null&&x!==y)return (x<y?a:b).brand.name+" "+(x<y?a:b).model.name+" показывает меньший заявленный расход по выбранным версиям ("+Math.min(x,y)+" против "+Math.max(x,y)+"). Это сравнение только расхода, а не общей стоимости владения.";
+ }
+ if(use==="dynamic"){
+  const ap=metricValue(av.power),bp=metricValue(bv.power);
+  const aa=metricValue(av.acceleration),ba=metricValue(bv.acceleration);
+  if(ap!==null&&bp!==null&&ap!==bp)return (ap>bp?a:b).brand.name+" "+(ap>bp?a:b).model.name+" мощнее по указанным данным ("+Math.max(ap,bp)+" против "+Math.min(ap,bp)+"). Мощность сама по себе не определяет динамику и удовольствие от езды.";
+  if(aa!==null&&ba!==null&&aa!==ba)return (aa<ba?a:b).brand.name+" "+(aa<ba?a:b).model.name+" быстрее разгоняется до 100 км/ч по указанным данным.";
+ }
+ return "Пока недостаточно сопоставимых подтверждённых данных, чтобы честно выбрать победителя. Сравни комплектации, историю обслуживания, состояние конкретных экземпляров и цены обслуживания на своём рынке.";
 }
 function renderComparison(){
  const a=chosen.a||getSelected("a"),b=chosen.b||getSelected("b");
@@ -103,10 +117,7 @@ function renderComparison(){
  const rows=specsMap.map(([label,key])=>'<tr><th>'+label+'</th><td>'+esc(valueCell(a,key))+'</td><td>'+esc(valueCell(b,key))+'</td></tr>').join("");
  const engines=car=>'<ul>'+((car.gen.specifications||[]).map(s=>[s.engine,s.displacement,s.power,s.transmission].filter(Boolean).join(" · ")).filter(Boolean).map(x=>"<li>"+esc(x)+"</li>").join("")||"<li>Нет данных по версиям</li>")+'</ul>';
  const premium=key=>'<div class="compare-premium-grid">'+[a,b].map(car=>'<div><b>'+esc(car.brand.name+" "+car.model.name)+'</b>'+((listFor(car,key).length)?'<ul>'+listFor(car,key).map(x=>"<li>"+esc(x)+"</li>").join("")+'</ul>':'<p>Проверенные сведения пока не добавлены.</p>')+'</div>').join("")+'</div>';
- const sa=scoreForUse(a,use),sb=scoreForUse(b,use);
- let verdict="Пока недостаточно подтверждённых характеристик, чтобы честно выбрать победителя. Сравни комплектации, историю обслуживания и состояние конкретных экземпляров.";
- if(sa!==null&&sb!==null&&sa!==sb)verdict=(sa>sb?a:b).brand.name+" "+(sa>sb?a:b).model.name+" выглядит предпочтительнее по выбранному критерию на основании доступных числовых данных. Это предварительная подсказка, а не экспертная оценка надёжности.";
- else if(sa!==null&&sb!==null)verdict="По доступным числовым данным явного преимущества нет.";
+ const verdict=makeVerdict(a,b,use);
  $("#compareResults").innerHTML=
   '<div class="compare-results-head"><p class="eyebrow">РЕЗУЛЬТАТ СРАВНЕНИЯ</p><h2>'+esc(a.brand.name+" "+a.model.name+" · "+a.gen.code)+' <span>VS</span> '+esc(b.brand.name+" "+b.model.name+" · "+b.gen.code)+'</h2></div>'+
   '<div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>Параметр</th><th>'+esc(a.brand.name+" "+a.model.name)+'</th><th>'+esc(b.brand.name+" "+b.model.name)+'</th></tr></thead><tbody><tr><th>Поколение</th><td>'+esc(a.gen.code+" · "+a.gen.years)+'</td><td>'+esc(b.gen.code+" · "+b.gen.years)+'</td></tr><tr><th>Рынки</th><td>'+esc((a.gen.markets||[]).join(", ")||"Не указаны")+'</td><td>'+esc((b.gen.markets||[]).join(", ")||"Не указаны")+'</td></tr>'+rows+'</tbody></table></div>'+
