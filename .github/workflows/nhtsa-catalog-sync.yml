@@ -22,8 +22,10 @@ on:
 permissions:
   contents: write
 
+# Share the same concurrency group as the previous NHTSA-only sync so no two
+# workflows can write data/catalog.seed.json at the same time.
 concurrency:
-  group: vehicle-catalog-sync
+  group: nhtsa-catalog-sync
   cancel-in-progress: true
 
 jobs:
@@ -47,10 +49,15 @@ jobs:
       - name: Test admin API protections
         run: npm run test:admin
       - name: Discover new models from NHTSA vPIC
-        run: node scripts/sync-nhtsa-models.mjs
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/sync-nhtsa-models.mjs --dry-run
+          else
+            node scripts/sync-nhtsa-models.mjs
+          fi
       - name: Import global makes and models from VehiclesDB
         run: |
-          if [ "\${{ inputs.dry_run }}" = "true" ]; then
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
             node scripts/sync-vehiclesdb-catalog.mjs --dry-run
           else
             node scripts/sync-vehiclesdb-catalog.mjs
