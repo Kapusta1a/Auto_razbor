@@ -21,5 +21,9 @@ services:
         sync: false
       - key: ADMIN_SESSION_SECRET
         generateValue: true
+      - key: AUTORU_API_TOKEN
+        sync: false
+      - key: AUTORU_DATA_USAGE_APPROVED
+        value: "false"
       # For persistent catalog edits, configure CATALOG_FILE on a mounted disk.
       # Do not use the ephemeral filesystem for production catalog changes.
