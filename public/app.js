@@ -110,7 +110,7 @@ function showBrand(id) {
     <div class="model-list">${activeBrand.models.map(model => `
       <button class="model-card model-card-rich" data-model="${escapeHtml(model.id)}">
         <span class="model-card-image">${model.generations.find(gen => gen.images?.length)?.images?.[0] ? `<img src="${safeUrl(model.generations.find(gen => gen.images?.length).images[0].url)}" alt="${escapeHtml(activeBrand.name + " " + model.name)}" loading="lazy">` : `<span class="model-image-placeholder"><b>${escapeHtml(monogram(model.name))}</b></span>`}</span>
-        <span class="model-card-copy"><b>${escapeHtml(model.name)}</b><small>${model.generations.length} поколений</small><span class="model-years">${escapeHtml(yearRange(model.generations))}</span><span class="model-card-link">Смотреть модель <span aria-hidden="true">↗</span></span></span>
+        <span class="model-card-copy"><b>${escapeHtml(model.name)}</b><small>${model.generations.length ? model.generations.length + " поколений" : "Поколения уточняются"}</small><span class="model-years">${escapeHtml(yearRange(model.generations))}</span><span class="model-card-link">Смотреть модель <span aria-hidden="true">↗</span></span></span>
       </button>`).join("")}</div>
     <div id="modelDetails"></div>`;
   $("backBrands").addEventListener("click", closeDetails);
@@ -125,7 +125,7 @@ function showBrand(id) {
   );
   $("details").querySelectorAll(".model-card-rich").forEach((card, index) => {
     const model = activeBrand.models[index];
-    if (model && !model.generations.some(gen => gen.images?.length)) {
+    if (model && model.generations.length && !model.generations.some(gen => gen.images?.length)) {
       loadCommonsPhoto(card, activeBrand.name, model.name, {code:"", years:yearRange(model.generations)});
     }
   });
@@ -142,8 +142,8 @@ function showModel(id) {
         <div><p class="detail-kicker">КАРТОЧКА МОДЕЛИ</p><h3>${escapeHtml(activeBrand.name)} ${escapeHtml(activeModel.name)}</h3></div>
         <button class="favorite-btn ${isFavorite ? "is-favorite" : ""}" id="favoriteBtn" aria-label="Добавить в избранное">${isFavorite ? "★ В избранном" : "☆ В избранное"}</button>
       </div>
-      <p class="model-summary">Выбери поколение, чтобы посмотреть фотографии, характеристики и подробный разбор.</p>
-      <div class="generation-list">${activeModel.generations.map((gen, index) => {
+      <p class="model-summary">${activeModel.generations.length ? "Выбери поколение, чтобы посмотреть фотографии, характеристики и подробный разбор." : "Модель найдена в глобальном каталоге. Поколения и технические характеристики ещё проходят проверку."}</p>
+      <div class="generation-list">${activeModel.generations.length ? activeModel.generations.map((gen, index) => {
         const photo = gen.images?.[0];
         return `
         <button type="button" class="generation-card generation-card-rich generation-open" data-generation="${escapeHtml(gen.id)}">
@@ -156,7 +156,7 @@ function showModel(id) {
             <span class="generation-card-link">Открыть карточку <span aria-hidden="true">↗</span></span>
           </span>
         </button>`;
-      }).join("")}</div>
+      }).join("") : '<p class="data-note">Поколения будут добавлены после проверки официальных источников. Мы не подставляем неподтверждённые годы и характеристики.</p>'}</div>
       <p class="data-note">Характеристики зависят от рынка, года выпуска и комплектации. Для точного подбора запчастей сверяйте VIN и код двигателя.</p>
     </section>`;
   $("favoriteBtn").addEventListener("click", toggleFavorite);
