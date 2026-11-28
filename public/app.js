@@ -13,6 +13,16 @@ let activeBrand = null;
 let activeModel = null;
 let favorites = new Set(JSON.parse(localStorage.getItem("ar-favorites") || "[]"));
 const brandLogoCache = new Map();
+const brandLogoObserver = typeof IntersectionObserver === "function"
+  ? new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        brandLogoObserver.unobserve(entry.target);
+        const brand = catalog.brands.find(item => item.id === entry.target.dataset.brand);
+        if (brand) loadLogoIntoCard(entry.target, brand);
+      });
+    }, { rootMargin: "240px" })
+  : null;
 
 function setTelegramProfile(user) {
   const name = [user?.first_name, user?.last_name].filter(Boolean).join(" ") || user?.username || "Гость";
@@ -72,6 +82,7 @@ function allModels() {
 }
 
 function renderBrands(filter = $("search").value) {
+  if (brandLogoObserver) brandLogoObserver.disconnect();
   const q = filter.trim().toLocaleLowerCase("ru");
   const matches = catalog.brands.filter(brand => {
     const haystack = [brand.name, brand.country, ...brand.models.flatMap(model =>
@@ -85,15 +96,11 @@ function renderBrands(filter = $("search").value) {
       <span class="card-copy"><b>${escapeHtml(brand.name)}</b><small>${brand.models.length} моделей · ${escapeHtml(brand.country)}</small></span>
       <span class="card-arrow">↗</span>
     </button>`).join("") || '<p class="loading">Ничего не найдено. Попробуйте другую марку, модель или код поколения.</p>';
-    $("catalog").querySelectorAll("[data-brand]").forEach(btn => {
+    $("catalog").querySelectorAll("[data-brand]").forEach((btn, index) => {
     btn.addEventListener("click", () => showBrand(btn.dataset.brand));
     const brand = catalog.brands.find(item => item.id === btn.dataset.brand);
-    if (brand) loadBrandLogo(brand).then(logo => {
-      if (!logo || !btn.isConnected) return;
-      const mark = btn.querySelector(".brand-monogram");
-      if (mark) mark.innerHTML = '<img class="brand-logo-img" src="' + safeUrl(logo.url) + '" alt="' + escapeHtml(brand.name) + ' логотип" loading="lazy">';
-      btn.title = "Логотип: " + logo.license + " · " + logo.artist + " · Источник: Wikimedia Commons";
-    });
+    if (brand && brandLogoObserver) brandLogoObserver.observe(btn);
+    else if (brand && index < 12) loadLogoIntoCard(btn, brand);
   });
   $("count").textContent = q ? `${matches.length} марок найдено` : `${catalog.brands.length} марок`;
 }
@@ -290,6 +297,15 @@ async function loadBrandLogo(brand) {
     } catch { return null; }
   })();
   brandLogoCache.set(brand.id, task); return task;
+}
+
+function loadLogoIntoCard(btn, brand) {
+  loadBrandLogo(brand).then(logo => {
+    if (!logo || !btn.isConnected) return;
+    const mark = btn.querySelector(".brand-monogram");
+    if (mark) mark.innerHTML = '<img class="brand-logo-img" src="' + safeUrl(logo.url) + '" alt="' + escapeHtml(brand.name) + ' логотип" loading="lazy">';
+    btn.title = "Логотип: " + logo.license + " · " + logo.artist + " · Источник: Wikimedia Commons";
+  });
 }
 
 function monogram(name) { return String(name).replace(/[^A-Za-zА-Яа-я0-9]/g, "").slice(0, 2).toUpperCase(); }
