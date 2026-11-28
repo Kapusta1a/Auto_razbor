@@ -344,13 +344,27 @@
               "code": "XV80",
               "years": "2023–present",
               "markets": [
-                "Selected markets"
+                "США"
               ],
-              "specifications": [],
+              "specifications": [
+                {
+                  "market": "США",
+                  "variant": "2025 Camry LE, передний привод, гибрид",
+                  "engine": "2.5 л, бензиновый, 4-цилиндровый DOHC, в составе гибридной системы",
+                  "displacement": "2 487 см³",
+                  "fuel": "Бензин + электродвигатель (гибрид)",
+                  "power": "225 л.с. — суммарная мощность гибридной системы (FWD)",
+                  "torque": "ДВС: 221 Н·м (163 lb-ft); суммарный момент системы в брошюре не указан",
+                  "transmission": "Электронно управляемая бесступенчатая трансмиссия eCVT",
+                  "drivetrain": "Передний привод",
+                  "source": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2025/my25-camry-ebrochure.pdf",
+                  "sourceLabel": "Toyota USA — 2025 Camry eBrochure, раздел Specifications"
+                }
+              ],
               "images": [],
               "photoSearchUrl": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Toyota%20Camry%20XV80%202023%E2%80%93present",
               "researchUrl": "https://www.google.com/search?q=Toyota%20Camry%20XV80%202023%E2%80%93present%20official%20brochure%20technical%20specifications%20engine%20market",
-              "researchStatus": "needs-verification"
+              "researchStatus": "partially-sourced"
             }
           ]
         }
