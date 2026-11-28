@@ -12,6 +12,7 @@
     "validate:data": "node scripts/validate-catalog.mjs",
     "test:admin": "node scripts/test-admin-api.mjs",
     "sync:nhtsa": "node scripts/sync-nhtsa-models.mjs",
-    "test:nhtsa": "node scripts/test-nhtsa-import.mjs"
+    "test:nhtsa": "node scripts/test-nhtsa-import.mjs",
+    "test:nhtsa-specs": "node scripts/test-nhtsa-specs.mjs"
   }
 }
