@@ -6,8 +6,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CATALOG_PATH = path.join(ROOT, "data", "catalog.seed.json");
 const API = "https://vpic.nhtsa.dot.gov/api/vehicles";
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-const VEHICLE_TYPES = ["car", "multipurpose passenger vehicle"];
-const SAMPLE_YEARS = [1996, 2000, 2005, 2010, 2015, 2020, 2023, 2024, 2025, new Date().getFullYear()];
+const SAMPLE_YEARS = [1996, 2010, 2020, new Date().getFullYear()];
 
 export function isPassengerVehicleType(value) {
   const type = String(value || "").toLowerCase();
@@ -132,22 +131,25 @@ async function main() {
     const supportedTypes = (typePayload.Results || [])
       .map(item => item.VehicleTypeName || item.VehicleType || "")
       .filter(isPassengerVehicleType);
-    if (!supportedTypes.length) {
+    const vehicleTypeQueries = [];
+    if (supportedTypes.some(type => String(type).toLowerCase().includes("passenger car"))) vehicleTypeQueries.push("car");
+    if (supportedTypes.some(type => String(type).toLowerCase().includes("multipurpose passenger vehicle"))) vehicleTypeQueries.push("multipurpose passenger vehicle");
+    if (!vehicleTypeQueries.length) {
       modelRowsByMakeId.set(makeId, []);
-      await sleep(250);
+      await sleep(350);
       continue;
     }
 
     const uniqueRows = new Map();
     for (const year of [...new Set(SAMPLE_YEARS)]) {
-      for (const vehicleType of VEHICLE_TYPES) {
+      for (const vehicleType of vehicleTypeQueries) {
         const payload = await fetchJson(`${API}/GetModelsForMakeIdYear/makeId/${encodeURIComponent(makeId)}/modelyear/${year}/vehicletype/${encodeURIComponent(vehicleType)}?format=json`);
         for (const row of payload.Results || []) {
           const key = normalize(row.Model_Name);
           if (key && !uniqueRows.has(key)) uniqueRows.set(key, row);
         }
         requestCount++;
-        await sleep(250);
+        await sleep(350);
       }
     }
     modelRowsByMakeId.set(makeId, [...uniqueRows.values()]);
