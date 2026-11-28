@@ -7,7 +7,7 @@ const CATALOG_PATH = path.join(ROOT, "data", "catalog.seed.json");
 const API = "https://vpic.nhtsa.dot.gov/api/vehicles";
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const VEHICLE_TYPES = ["car", "multipurpose passenger vehicle"];
-const SAMPLE_YEARS = [1996, 2000, 2005, 2010, 2015, 2020, 2023, new Date().getFullYear()];
+const SAMPLE_YEARS = [1996, 2000, 2005, 2010, 2015, 2020, 2023, 2024, 2025, new Date().getFullYear()];
 
 export function isPassengerVehicleType(value) {
   const type = String(value || "").toLowerCase();
@@ -124,10 +124,11 @@ async function main() {
     .map(brand => ({ brand, make: makeIndex.get(normalize(brand.name)) }))
     .filter(item => item.make);
 
-  let requestCount = 0;
+  let requestCount = 1;
   for (const { make } of matched) {
     const makeId = String(make.Make_ID);
     const typePayload = await fetchJson(`${API}/GetVehicleTypesForMakeId/${encodeURIComponent(makeId)}?format=json`);
+    requestCount++;
     const supportedTypes = (typePayload.Results || [])
       .map(item => item.VehicleTypeName || item.VehicleType || "")
       .filter(isPassengerVehicleType);
@@ -158,7 +159,7 @@ async function main() {
   console.log(JSON.stringify({
     source: "NHTSA vPIC",
     matchedBrands: result.matchedBrands,
-    nhtsaRequests: requestCount + 1,
+    nhtsaRequests: requestCount,
     addedModels: result.added,
     dryRun,
     report: result.report
