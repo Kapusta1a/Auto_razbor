@@ -18,11 +18,15 @@ export function toSlug(value) {
 }
 
 const COUNTRY_NAMES = {
-  ar: "Argentina", au: "Australia", ca: "Canada", ch: "Switzerland",
-  de: "Germany", es: "Spain", fi: "Finland", gb: "United Kingdom",
-  ie: "Ireland", il: "Israel", lu: "Luxembourg", my: "Malaysia",
-  nl: "Netherlands", no: "Norway", nz: "New Zealand", th: "Thailand",
-  ua: "Ukraine", us: "United States", jp: "Japan", cz: "Czech Republic"
+  ar: "Argentina", au: "Australia", at: "Austria", be: "Belgium", br: "Brazil",
+  ca: "Canada", ch: "Switzerland", cn: "China", cz: "Czech Republic", de: "Germany",
+  es: "Spain", fi: "Finland", fr: "France", gb: "United Kingdom", hr: "Croatia",
+  hu: "Hungary", id: "Indonesia", ie: "Ireland", il: "Israel", in: "India",
+  it: "Italy", jp: "Japan", kr: "South Korea", lu: "Luxembourg", mx: "Mexico",
+  my: "Malaysia", nl: "Netherlands", no: "Norway", nz: "New Zealand", pl: "Poland",
+  pt: "Portugal", ro: "Romania", ru: "Russia", se: "Sweden", si: "Slovenia",
+  sk: "Slovakia", th: "Thailand", tr: "Türkiye", ua: "Ukraine", us: "United States",
+  za: "South Africa", tw: "Taiwan"
 };
 
 function uniqueId(base, used, suffix) {
