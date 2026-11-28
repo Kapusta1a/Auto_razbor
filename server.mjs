@@ -107,6 +107,53 @@ async function saveAdminCatalog(catalog) {
   await fs.promises.rename(temp, target);
 }
 
+const AUTORU_API_TOKEN = process.env.AUTORU_API_TOKEN || "";
+const AUTORU_DATA_USAGE_APPROVED = process.env.AUTORU_DATA_USAGE_APPROVED === "true";
+
+async function fetchAutoRuBreadcrumbs(lookups) {
+  if (!AUTORU_API_TOKEN) throw new Error("На сервере не задан AUTORU_API_TOKEN");
+  if (!AUTORU_DATA_USAGE_APPROVED) throw new Error("Синхронизация отключена: сначала получите письменное разрешение Auto.ru на нужный сценарий использования данных");
+  const url = new URL("https://apiauto.ru/1.0/search/cars/breadcrumbs");
+  for (const lookup of lookups) url.searchParams.append("bc_lookup", lookup);
+  const response = await fetch(url, {
+    headers: { "x-authorization": AUTORU_API_TOKEN, "accept": "application/json" },
+    signal: AbortSignal.timeout(20000)
+  });
+  if (response.status === 429) throw new Error("Auto.ru ограничил частоту запросов (HTTP 429). Повторите позже.");
+  if (!response.ok) throw new Error(`Auto.ru API вернул HTTP ${response.status}`);
+  const data = await response.json();
+  if (!data || !Array.isArray(data.breadcrumbs)) throw new Error("Auto.ru вернул неожиданный формат каталога");
+  return data;
+}
+
+function summarizeAutoRuBreadcrumbs(data) {
+  return {
+    status: data.status || "ok",
+    levels: data.breadcrumbs.map(item => ({
+      level: item.meta_level || "UNKNOWN",
+      count: Array.isArray(item.entities) ? item.entities.length : 0,
+      examples: (item.entities || []).slice(0, 5).map(entity => ({
+        id: entity.id || null,
+        name: entity.name || entity.tech_params?.human_name || null,
+        years: entity.super_gen ? {
+          from: entity.super_gen.year_from || null,
+          to: entity.super_gen.year_to || null
+        } : null,
+        technicalParameters: entity.tech_params ? {
+          engineType: entity.tech_params.engine_type || null,
+          displacementCc: entity.tech_params.displacement || null,
+          drive: entity.tech_params.gear_type || null,
+          transmission: entity.tech_params.transmission || null,
+          powerHp: entity.tech_params.power || null,
+          yearFrom: entity.tech_params.year_start || null,
+          yearTo: entity.tech_params.year_stop || null,
+          displayName: entity.tech_params.human_name || null
+        } : null
+      }))
+    }))
+  };
+}
+
 async function loadCatalogFromDisk() {
   const seedPath = path.resolve(ROOT, "data/catalog.seed.json");
   const target = path.resolve(process.env.CATALOG_FILE || seedPath);
@@ -250,6 +297,31 @@ const server = http.createServer(async (req, res) => {
     }
     if (req.method === "GET" && url.pathname === "/api/admin/session") {
       return json(res, 200, { authenticated: validAdminSession(req), configured: Boolean(ADMIN_PASSWORD && ADMIN_SESSION_SECRET) });
+    }
+    if (req.method === "GET" && url.pathname === "/api/admin/integrations/autoru/status") {
+      if (!requireAdmin(req, res)) return;
+      return json(res, 200, {
+        provider: "Auto.ru",
+        configured: Boolean(AUTORU_API_TOKEN),
+        usageApproved: AUTORU_DATA_USAGE_APPROVED,
+        ready: Boolean(AUTORU_API_TOKEN && AUTORU_DATA_USAGE_APPROVED),
+        endpoint: "/1.0/search/cars/breadcrumbs",
+        note: "Сначала проверка каталога; автоматическая запись в базу будет включаться только после проверки разрешений и сопоставления данных."
+      });
+    }
+    if (req.method === "POST" && url.pathname === "/api/admin/integrations/autoru/preview") {
+      if (!requireAdmin(req, res)) return;
+      const body = JSON.parse(await readBody(req, 16 * 1024));
+      const lookups = Array.isArray(body.bcLookup) ? body.bcLookup : [];
+      if (!lookups.length || lookups.length > 10 || lookups.some(value => typeof value !== "string" || !value.trim() || value.length > 300)) {
+        return json(res, 400, { error: "Передайте от 1 до 10 корректных bcLookup идентификаторов" });
+      }
+      const data = await fetchAutoRuBreadcrumbs(lookups.map(value => value.trim()));
+      return json(res, 200, {
+        preview: summarizeAutoRuBreadcrumbs(data),
+        imported: false,
+        note: "Это предварительный просмотр. Данные и изображения ещё не записывались в AUTO_RAZBOR."
+      });
     }
     if (req.method === "GET" && url.pathname === "/api/admin/catalog") {
       if (!requireAdmin(req, res)) return;
