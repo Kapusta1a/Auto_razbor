@@ -64,6 +64,13 @@ try {
   const unauthorized = await fetch(baseUrl + "/api/admin/catalog");
   assert.equal(unauthorized.status, 401, "Admin catalog must require a session");
 
+  const protectedNhtsa = await fetch(baseUrl + "/api/admin/integrations/nhtsa/decode-vin", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ vin: "19XFC1F3XLE000000", modelYear: 2020 })
+  });
+  assert.equal(protectedNhtsa.status, 401, "NHTSA VIN decoding must require an admin session");
+
   const login = await fetch(baseUrl + "/api/admin/login", {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -73,6 +80,18 @@ try {
   const setCookie = login.headers.get("set-cookie") || "";
   assert.match(setCookie, /ar_admin=/, "Login should issue the admin session cookie");
   const cookie = setCookie.split(";")[0];
+
+  const invalidVin = await fetch(baseUrl + "/api/admin/integrations/nhtsa/decode-vin", {
+    method: "POST",
+    headers: { cookie: setCookie.split(";")[0], "content-type": "application/json" },
+    body: JSON.stringify({ vin: "BAD*", modelYear: 2020 })
+  });
+  assert.equal(invalidVin.status, 400, "Invalid VIN must be rejected before external API calls");
+
+  const invalidYear = await fetch(baseUrl + "/api/admin/integrations/nhtsa/models-by-year?makeId=448&year=1990", {
+    headers: { cookie: setCookie.split(";")[0] }
+  });
+  assert.equal(invalidYear.status, 400, "Unsupported model year must be rejected before external API calls");
 
   const adminCatalogResponse = await fetch(baseUrl + "/api/admin/catalog", {
     headers: { cookie }
