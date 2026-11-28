@@ -3,6 +3,17 @@
 <body><header><a href="./index.html">← AUTO_RAZBOR</a><b>АДМИН-ПАНЕЛЬ</b><span id="status">Не выполнен вход</span></header>
 <main><section id="login" class="panel login"><p class="eyebrow">ЗАКРЫТЫЙ ДОСТУП</p><h1>Вход администратора</h1><p>Панель управления каталогом. Доступ только по паролю, заданному на сервере.</p><form id="loginForm"><label>Пароль администратора<input id="password" type="password" autocomplete="current-password" required></label><button>Войти</button></form><p id="loginMessage" class="message"></p></section>
 <section id="workspace" class="hidden"><div class="toolbar panel"><div><p class="eyebrow">УПРАВЛЕНИЕ БАЗОЙ</p><h1>Каталог AUTO_RAZBOR</h1><p id="stats">Загрузка…</p></div><div class="toolbar-actions"><button id="save" class="primary">Сохранить изменения</button><button id="logout" class="secondary">Выйти</button></div></div>
+<section class="panel source-tools">
+<p class="eyebrow">АВТОМАТИЧЕСКИЕ ИСТОЧНИКИ</p><h2>Сбор технических характеристик</h2>
+<p class="hint">Декодирование VIN помогает получить сведения о конкретной комплектации. Результат сначала показывается для проверки и не меняет каталог без твоего подтверждения.</p>
+<div class="source-grid">
+<form id="vinForm"><h3>Декодировать VIN</h3><label>VIN автомобиля<input id="vinInput" minlength="5" maxlength="17" required placeholder="Например, VIN с автомобиля"></label><label>Модельный год<input id="vinYear" type="number" min="1981" max="2035" required placeholder="2020"></label><button>Получить характеристики</button></form>
+<form id="modelsYearForm"><h3>Модели марки за год</h3><label>ID марки NHTSA<input id="nhtsaMakeId" type="number" min="1" required placeholder="Например, 448"></label><label>Модельный год<input id="modelsYear" type="number" min="1996" max="2035" required placeholder="2020"></label><button class="secondary">Найти модели</button></form>
+</div>
+<pre id="sourceResult" class="source-result">Результаты запросов появятся здесь.</pre>
+<button id="applyVinCandidate" class="primary" type="button" disabled>Добавить проверенную характеристику в выбранное поколение</button>
+<p class="hint">Для добавления нужно выбрать поколение, совпадающее по марке, модели и году. После добавления нажми «Сохранить изменения».</p>
+</section>
 <div class="columns"><aside class="panel navigator"><h2>Структура</h2><button id="addBrand" class="add">＋ Добавить марку</button><div id="tree"></div></aside>
 <section class="panel editor"><div id="empty"><h2>Выбери запись</h2><p>Добавь марку или выбери существующую слева. Изменения сохраняются на сервере после нажатия «Сохранить».</p></div>
 <form id="editForm" class="hidden"><div class="editor-head"><div><p id="type" class="eyebrow"></p><h2 id="heading">Редактирование</h2></div><button id="delete" type="button" class="danger">Удалить</button></div>
