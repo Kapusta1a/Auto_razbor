@@ -574,11 +574,48 @@
               "markets": [
                 "Global"
               ],
-              "specifications": [],
+              "specifications": [
+                {
+                  "market": "США",
+                  "variant": "328i Sedan, 2012, бензин",
+                  "engine": "N20B20O0, рядный 4-цилиндровый турбированный",
+                  "displacement": "1 997 см³",
+                  "fuel": "Бензин",
+                  "power": "240 л.с. (180 кВт)",
+                  "torque": "350 Н·м",
+                  "transmission": "Вариант трансмиссии зависит от комплектации; в источнике не уточнён",
+                  "drivetrain": "В источнике не уточнён",
+                  "length": "4 636 мм",
+                  "width": "1 811 мм",
+                  "height": "1 429 мм",
+                  "wheelbase": "2 810 мм",
+                  "bootVolume": "480 л",
+                  "source": "https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST1113%20F30%20Complete%20Vehicle.pdf",
+                  "sourceLabel": "BMW Group Technical Training — F30 Complete Vehicle, таблицы моделей и сравнение поколений"
+                },
+                {
+                  "market": "США",
+                  "variant": "335i Sedan, 2012, бензин",
+                  "engine": "N55B30M0, рядный 6-цилиндровый турбированный",
+                  "displacement": "2 979 см³",
+                  "fuel": "Бензин",
+                  "power": "300 л.с. (225 кВт)",
+                  "torque": "400 Н·м",
+                  "transmission": "Вариант трансмиссии зависит от комплектации; в источнике не уточнён",
+                  "drivetrain": "В источнике не уточнён",
+                  "length": "4 636 мм",
+                  "width": "1 811 мм",
+                  "height": "1 429 мм",
+                  "wheelbase": "2 810 мм",
+                  "bootVolume": "480 л",
+                  "source": "https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST1113%20F30%20Complete%20Vehicle.pdf",
+                  "sourceLabel": "BMW Group Technical Training — F30 Complete Vehicle, таблицы моделей и сравнение поколений"
+                }
+              ],
               "images": [],
               "photoSearchUrl": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=BMW%203%20Series%20F30%2FF31%2FF34%202011%E2%80%932019",
               "researchUrl": "https://www.google.com/search?q=BMW%203%20Series%20F30%2FF31%2FF34%202011%E2%80%932019%20official%20brochure%20technical%20specifications%20engine%20market",
-              "researchStatus": "needs-verification"
+              "researchStatus": "partially-sourced"
             },
             {
               "id": "bmw-3-g20",
@@ -4324,13 +4361,87 @@
               "code": "First generation",
               "years": "2015–present",
               "markets": [
-                "To be verified by market"
+                "Россия",
+                "Экспортные рынки (по спецификации LADA Export)"
               ],
-              "specifications": [],
+              "specifications": [
+                {
+                  "market": "Экспортные рынки (LADA Export)",
+                  "variant": "1.6 бензин, 106 л.с., 5-ступенчатая механика",
+                  "engine": "1.6 л, бензиновый, рядный 4-цилиндровый",
+                  "displacement": "1 596 см³",
+                  "fuel": "Бензин RON 95 (допускается RON 92)",
+                  "power": "106 л.с. (78 кВт) при 5 800 об/мин",
+                  "torque": "148 Н·м при 4 200 об/мин",
+                  "transmission": "5-ступенчатая механическая",
+                  "drivetrain": "Передний привод",
+                  "length": "4 440 мм",
+                  "width": "1 764 мм",
+                  "height": "1 496 мм",
+                  "groundClearance": "186 мм",
+                  "bootVolume": "480 л",
+                  "source": "https://lada-export.com/vesta/vesta-sedan/",
+                  "sourceLabel": "LADA Export — Vesta Sedan, официальная таблица технических характеристик"
+                },
+                {
+                  "market": "Экспортные рынки (LADA Export)",
+                  "variant": "1.6 бензин, 106 л.с., автоматическая трансмиссия",
+                  "engine": "1.6 л, бензиновый, рядный 4-цилиндровый",
+                  "displacement": "1 596 см³",
+                  "fuel": "Бензин RON 95 (допускается RON 92)",
+                  "power": "106 л.с. (78 кВт) при 5 800 об/мин",
+                  "torque": "148 Н·м при 4 200 об/мин",
+                  "transmission": "Автоматическая трансмиссия (AT в спецификации LADA Export)",
+                  "drivetrain": "Передний привод",
+                  "length": "4 440 мм",
+                  "width": "1 764 мм",
+                  "height": "1 496 мм",
+                  "groundClearance": "186 мм",
+                  "bootVolume": "480 л",
+                  "source": "https://lada-export.com/vesta/vesta-sedan/",
+                  "sourceLabel": "LADA Export — Vesta Sedan, официальная таблица технических характеристик"
+                },
+                {
+                  "market": "Экспортные рынки (LADA Export)",
+                  "variant": "1.8 бензин, 122 л.с., 6-ступенчатая механика",
+                  "engine": "1.8 л, бензиновый, рядный 4-цилиндровый",
+                  "displacement": "1 774 см³",
+                  "fuel": "Бензин RON 95 (допускается RON 92)",
+                  "power": "122 л.с. (90 кВт) при 5 900 об/мин",
+                  "torque": "170 Н·м при 3 700 об/мин",
+                  "transmission": "6-ступенчатая механическая",
+                  "drivetrain": "Передний привод",
+                  "length": "4 440 мм",
+                  "width": "1 764 мм",
+                  "height": "1 496 мм",
+                  "groundClearance": "171 мм",
+                  "bootVolume": "480 л",
+                  "source": "https://lada-export.com/vesta/vesta-sedan/",
+                  "sourceLabel": "LADA Export — Vesta Sedan, официальная таблица технических характеристик"
+                },
+                {
+                  "market": "Экспортные рынки (LADA Export)",
+                  "variant": "1.8 бензин, 122 л.с., автоматическая трансмиссия",
+                  "engine": "1.8 л, бензиновый, рядный 4-цилиндровый",
+                  "displacement": "1 774 см³",
+                  "fuel": "Бензин RON 95 (допускается RON 92)",
+                  "power": "122 л.с. (90 кВт) при 5 900 об/мин",
+                  "torque": "170 Н·м при 3 700 об/мин",
+                  "transmission": "Автоматическая трансмиссия (AT в спецификации LADA Export)",
+                  "drivetrain": "Передний привод",
+                  "length": "4 440 мм",
+                  "width": "1 764 мм",
+                  "height": "1 496 мм",
+                  "groundClearance": "171 мм",
+                  "bootVolume": "480 л",
+                  "source": "https://lada-export.com/vesta/vesta-sedan/",
+                  "sourceLabel": "LADA Export — Vesta Sedan, официальная таблица технических характеристик"
+                }
+              ],
               "images": [],
               "photoSearchUrl": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Lada%20Vesta%20First%20generation%202015%E2%80%93present",
               "researchUrl": "https://www.google.com/search?q=Lada%20Vesta%20First%20generation%202015%E2%80%93present%20official%20brochure%20technical%20specifications%20engine%20market",
-              "researchStatus": "needs-verification"
+              "researchStatus": "partially-sourced"
             }
           ]
         }
