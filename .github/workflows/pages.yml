@@ -45,7 +45,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp public/index.html public/style.css public/app.js public/config.js public/generation.html public/generation.js _site/
+          cp public/index.html public/style.css public/app.js public/config.js public/generation.html public/generation.js public/compare.html public/compare.js _site/
           cp data/catalog.seed.json _site/catalog.json
           touch _site/.nojekyll
       - name: Upload Pages artifact
