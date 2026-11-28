@@ -19,16 +19,15 @@ function setOptions(select,items,placeholder){select.innerHTML=option(placeholde
 function picker(id){return document.querySelector('[data-car="'+id+'"]');}
 function getField(id,name){return picker(id).querySelector('[data-field="'+name+'"]');}
 function getSelected(id){
- const p=picker(id),brand=catalog.brands.find(x=>x.id===getField(id,"brand").value);
+ const brand=catalog.brands.find(x=>x.id===getField(id,"brand").value);
  const model=brand?.models.find(x=>x.id===getField(id,"model").value);
  const gen=model?.generations.find(x=>x.id===getField(id,"generation").value);
  const versions=gen?.specifications||[];
  const engineValue=getField(id,"engine").value,gearValue=getField(id,"gearbox").value;
  const engineSpec=engineValue!==""?versions[Number(engineValue)]:null;
+ const candidates=engineSpec?versions.filter(v=>v.engine===engineSpec.engine):versions;
  const gearSpec=gearValue!==""?versions[Number(gearValue)]:null;
- const spec=engineSpec&&gearSpec
-   ?(versions.find(v=>v.engine===engineSpec.engine&&v.transmission===gearSpec.transmission)||engineSpec)
-   :(engineSpec||gearSpec||null);
+ const spec=gearSpec&&candidates.includes(gearSpec)?gearSpec:(engineSpec||null);
  return brand&&model&&gen?{brand,model,gen,spec}:null;
 }
 function resetAfter(id,field){
@@ -63,7 +62,16 @@ function initPicker(id){
   getField(id,"gearbox").disabled=!versions.length;
   updateReady(id);
  });
- ["engine","gearbox"].forEach(name=>getField(id,name).addEventListener("change",()=>updateReady(id)));
+ getField(id,"engine").addEventListener("change",()=>{
+  const selected=getField(id,"engine").value;
+  const versions=getSelectedFromPartial(id)?.gen.specifications||[];
+  const gearbox=getField(id,"gearbox");
+  const matches=versions.map((s,i)=>({s,i})).filter(({s})=>selected===""||s.engine===versions[Number(selected)]?.engine);
+  setOptions(gearbox,matches.map(({s,i})=>({label:s.transmission||"КПП не указана · версия "+(i+1),value:String(i)})),"Любая коробка");
+  gearbox.disabled=!matches.length;
+  updateReady(id);
+ });
+ getField(id,"gearbox").addEventListener("change",()=>updateReady(id));
 }
 function getSelectedFromPartial(id){
  const brand=catalog.brands.find(x=>x.id===getField(id,"brand").value);
@@ -129,11 +137,24 @@ function renderComparison(){
  $("#compareResults").hidden=false;
  $("#compareResults").scrollIntoView({behavior:"smooth",block:"start"});
 }
+const API_BASE_URL=(()=>{
+ let value=String(window.AUTO_RAZBOR_API_BASE||"").trim();
+ while(value.endsWith("/"))value=value.slice(0,-1);
+ return value;
+})();
+const apiUrl=path=>API_BASE_URL?API_BASE_URL+path:path;
 async function start(){
  try{
-  let r=await fetch("/api/catalog");if(!r.ok)r=await fetch("./catalog.json");if(!r.ok)throw Error("catalog");
-  catalog=await r.json();initPicker("a");initPicker("b");
+  let r=await fetch(apiUrl("/api/catalog"));
+  if(!r.ok&&!API_BASE_URL)r=await fetch("./catalog.json");
+  if(!r.ok)throw Error("catalog");
+  catalog=await r.json();
+  if(!Array.isArray(catalog.brands))throw Error("invalid catalog");
+  initPicker("a");initPicker("b");
   $("#compareButton").addEventListener("click",renderComparison);
- }catch{$(".compare-selectors").innerHTML='<p class="pending-data">Не удалось загрузить каталог. Вернись позже и попробуй снова.</p>';}
+ }catch(error){
+  console.error("AUTO_RAZBOR comparison catalog:",error);
+  $(".compare-selectors").innerHTML='<p class="pending-data">Не удалось загрузить каталог. Вернись позже и попробуй снова.</p>';
+ }
 }
 start();
