@@ -30,6 +30,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Test NHTSA importer
+        run: npm run test:nhtsa
       - name: Discover new models from NHTSA vPIC
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
