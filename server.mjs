@@ -313,8 +313,8 @@ const server = http.createServer(async (req, res) => {
       if (!requireAdmin(req, res)) return;
       const body = JSON.parse(await readBody(req, 16 * 1024));
       const lookups = Array.isArray(body.bcLookup) ? body.bcLookup : [];
-      if (!lookups.length || lookups.length > 10 || lookups.some(value => typeof value !== "string" || !value.trim() || value.length > 300)) {
-        return json(res, 400, { error: "Передайте от 1 до 10 корректных bcLookup идентификаторов" });
+      if (lookups.length > 10 || lookups.some(value => typeof value !== "string" || !value.trim() || value.length > 300)) {
+        return json(res, 400, { error: "Передайте не более 10 корректных bcLookup идентификаторов или пустой список для списка марок" });
       }
       const data = await fetchAutoRuBreadcrumbs(lookups.map(value => value.trim()));
       return json(res, 200, {
