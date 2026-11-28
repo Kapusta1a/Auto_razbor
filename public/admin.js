@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id);let catalog=null,selected=null;
+const $=id=>document.getElementById(id);let catalog=null,selected=null,vinCandidate=null;
 async function api(url,options={}){const r=await fetch(url,{credentials:"same-origin",...options,headers:{"content-type":"application/json",...(options.headers||{})}});let data={};try{data=await r.json()}catch{}if(!r.ok)throw new Error(data.error||"Ошибка запроса");return data}
 function idify(s){return String(s||"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
 function stats(){const models=catalog.brands.reduce((n,b)=>n+b.models.length,0),gens=catalog.brands.reduce((n,b)=>n+b.models.reduce((m,x)=>m+x.generations.length,0),0);$("stats").textContent=catalog.brands.length+" марок · "+models+" моделей · "+gens+" поколений"}
@@ -17,4 +17,37 @@ $("loginForm").onsubmit=async e=>{e.preventDefault();$("loginMessage").textConte
 $("addBrand").onclick=addBrand;$("editForm").onsubmit=e=>{e.preventDefault();try{saveEditor()}catch(err){$("editorMessage").textContent=err.message}};
 $("save").onclick=async()=>{try{if(selected)saveEditor();const r=await api("/api/admin/catalog",{method:"PUT",body:JSON.stringify(catalog)});$("editorMessage").textContent="Сохранено на сервере. Марок: "+r.brands+"."}catch(e){$("editorMessage").textContent="Не удалось сохранить: "+e.message}};
 $("delete").onclick=()=>{if(!selected||!confirm("Точно удалить эту запись? Действие нельзя отменить после сохранения."))return;const {type,id}=selected;if(type==="brand")catalog.brands=catalog.brands.filter(x=>x.id!==id);else if(type==="model"){for(const b of catalog.brands)b.models=b.models.filter(x=>x.id!==id)}else for(const b of catalog.brands)for(const m of b.models)m.generations=m.generations.filter(x=>x.id!==id);selected=null;$("editForm").classList.add("hidden");$("empty").classList.remove("hidden");renderTree();stats()};
+
+function showSourceResult(value){$("sourceResult").textContent=JSON.stringify(value,null,2)}
+$("vinForm").onsubmit=async e=>{e.preventDefault();vinCandidate=null;$("applyVinCandidate").disabled=true;showSourceResult({status:"Запрос к NHTSA…"});try{const result=await api("/api/admin/integrations/nhtsa/decode-vin",{method:"POST",body:JSON.stringify({vin:$("vinInput").value.trim().toUpperCase(),modelYear:Number($("vinYear").value)})});vinCandidate=result;showSourceResult(result)}catch(error){showSourceResult({error:error.message})}};
+$("modelsYearForm").onsubmit=async e=>{e.preventDefault();showSourceResult({status:"Поиск моделей…"});try{const params=new URLSearchParams({makeId:$("nhtsaMakeId").value,year:$("modelsYear").value});const result=await api("/api/admin/integrations/nhtsa/models-by-year?"+params.toString());showSourceResult(result)}catch(error){showSourceResult({error:error.message})}};
+$("applyVinCandidate").onclick=()=>{
+  if(!vinCandidate?.candidate||vinCandidate.status!=="decoded")return;
+  if(!selected||selected.type!=="generation"){alert("Сначала выбери поколение в дереве каталога.");return}
+  const generation=find("generation",selected.id);
+  let ownerBrand=null,ownerModel=null;
+  for(const brand of catalog.brands)for(const model of brand.models)if(model.generations.some(item=>item.id===generation.id)){ownerBrand=brand;ownerModel=model}
+  const candidate=vinCandidate.candidate;
+  const norm=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+  if(!ownerBrand||!ownerModel||norm(ownerBrand.name)!==norm(candidate.make)||norm(ownerModel.name)!==norm(candidate.model)){alert("Марка или модель VIN не совпадает с выбранной записью. Выбери подходящее поколение.");return}
+  const years=(String(generation.years||"").match(/(?:19|20)\d{2}/g)||[]).map(Number);
+  if(!years.length||candidate.modelYear<Math.min(...years)||candidate.modelYear>Math.max(...years)){alert("Год VIN не попадает в годы выбранного поколения. Проверь поколение и его годы.");return}
+  const spec={market:candidate.market,variant:candidate.variant};
+  if(candidate.engine)spec.engine=candidate.engine;
+  if(candidate.displacementL)spec.displacement=String(candidate.displacementL).replace(".",",")+" л";
+  if(candidate.powerHp)spec.power=String(candidate.powerHp)+" л.с.";
+  if(candidate.fuel)spec.fuel=candidate.fuel;
+  if(candidate.transmission)spec.transmission=candidate.transmission;
+  if(candidate.drivetrain)spec.drivetrain=candidate.drivetrain;
+  if(candidate.bodyClass)spec.bodyStyle=candidate.bodyClass;
+  spec.source=vinCandidate.sourceUrl;
+  spec.sourceLabel="NHTSA vPIC VIN Decoder · модельный год "+candidate.modelYear+" · требуется редакторская проверка";
+  generation.specifications=Array.isArray(generation.specifications)?generation.specifications:[];
+  generation.specifications.push(spec);
+  generation.researchStatus="needs-verification";
+  select("generation",generation.id);
+  $("editorMessage").textContent="Кандидат добавлен в редактор. Проверь характеристики и нажми «Сохранить изменения».";
+  $("applyVinCandidate").disabled=true;
+  showSourceResult({addedToEditor:true,specification:spec,note:"Изменения пока не сохранены на сервере."});
+};
 $("logout").onclick=async()=>{try{await api("/api/admin/logout",{method:"POST"})}finally{location.reload()}};boot();
