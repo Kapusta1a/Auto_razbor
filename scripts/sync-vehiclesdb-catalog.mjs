@@ -137,7 +137,7 @@ export function mergeVehiclesDbCatalog(catalog, makes, models, version = "unknow
       addedBrands++;
     } else {
       brand.externalSources = brand.externalSources || {};
-      brand.externalSources.vehiclesDb = {
+      const brandMetadata = {
         provider: "VehiclesDB",
         datasetVersion: version,
         sourceMakeId: make.id || null,
@@ -146,6 +146,9 @@ export function mergeVehiclesDbCatalog(catalog, makes, models, version = "unknow
         evidencedMarkets: Array.isArray(make.countries) ? make.countries : [],
         sourceUrl: "https://github.com/vehiclesdb/vehiclesdb"
       };
+      if (JSON.stringify(brand.externalSources.vehiclesDb || null) !== JSON.stringify(brandMetadata)) {
+        brand.externalSources.vehiclesDb = brandMetadata;
+      }
     }
 
     const known = new Map();
@@ -163,12 +166,18 @@ export function mergeVehiclesDbCatalog(catalog, makes, models, version = "unknow
         skippedModels++;
         continue;
       }
-      const metadata = sourceMetadata(make, sourceModel, version, retrievedAt);
       const existing = known.get(modelKey);
+      const previousMetadata = existing && existing.externalSources && existing.externalSources.vehiclesDb;
+      const stableRetrievedAt = previousMetadata && previousMetadata.datasetVersion === version
+        ? (previousMetadata.retrievedAt || retrievedAt)
+        : retrievedAt;
+      const metadata = sourceMetadata(make, sourceModel, version, stableRetrievedAt);
       if (existing) {
         existing.externalSources = existing.externalSources || {};
-        existing.externalSources.vehiclesDb = metadata;
-        linkedModels++;
+        if (JSON.stringify(previousMetadata || null) !== JSON.stringify(metadata)) {
+          existing.externalSources.vehiclesDb = metadata;
+          linkedModels++;
+        }
         continue;
       }
 
@@ -190,6 +199,10 @@ export function mergeVehiclesDbCatalog(catalog, makes, models, version = "unknow
   }
 
   catalog.externalDataSources = catalog.externalDataSources || {};
+  const previousCatalogSource = catalog.externalDataSources.vehiclesDb;
+  const catalogRetrievedAt = previousCatalogSource && previousCatalogSource.datasetVersion === version
+    ? (previousCatalogSource.retrievedAt || retrievedAt)
+    : retrievedAt;
   catalog.externalDataSources.vehiclesDb = {
     provider: "VehiclesDB",
     datasetVersion: version,
@@ -198,7 +211,7 @@ export function mergeVehiclesDbCatalog(catalog, makes, models, version = "unknow
     attributionUrl: "https://vehiclesdb.com",
     upstreamNoticesUrl: "https://github.com/vehiclesdb/vehiclesdb/blob/main/ATTRIBUTION.md",
     repository: "https://github.com/vehiclesdb/vehiclesdb",
-    retrievedAt
+    retrievedAt: catalogRetrievedAt
   };
 
   return {
