@@ -6,6 +6,13 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CATALOG_PATH = path.join(ROOT, "data", "catalog.seed.json");
 const API = "https://vpic.nhtsa.dot.gov/api/vehicles";
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const VEHICLE_TYPES = ["car", "multipurpose passenger vehicle"];
+const SAMPLE_YEARS = [1996, 2000, 2005, 2010, 2015, 2020, 2023, new Date().getFullYear()];
+
+export function isPassengerVehicleType(value) {
+  const type = String(value || "").toLowerCase();
+  return type.includes("passenger car") || type.includes("multipurpose passenger vehicle");
+}
 
 function normalize(value) {
   return String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
@@ -47,6 +54,14 @@ export function mergeNhtsaModels(catalog, makes, modelRowsByMakeId, retrievedAt 
   }
   let added = 0;
   let matchedBrands = 0;
+  const usedIds = new Set();
+  for (const existingBrand of catalog.brands || []) {
+    if (existingBrand.id) usedIds.add(existingBrand.id);
+    for (const existingModel of existingBrand.models || []) {
+      if (existingModel.id) usedIds.add(existingModel.id);
+      for (const generation of existingModel.generations || []) if (generation.id) usedIds.add(generation.id);
+    }
+  }
   const report = [];
 
   for (const brand of catalog.brands || []) {
@@ -64,9 +79,11 @@ export function mergeNhtsaModels(catalog, makes, modelRowsByMakeId, retrievedAt 
       let id = slug(brand.id + "-" + name);
       if (!id) continue;
       const base = id;
+      if (usedIds.has(id)) id = base + "-model";
       let suffix = 2;
-      const usedIds = new Set((brand.models || []).map(model => model.id));
-      while (usedIds.has(id)) id = base + "-" + suffix++;
+      const uniqueBase = id;
+      while (usedIds.has(id)) id = uniqueBase + "-" + suffix++;
+      usedIds.add(id);
       const model = {
         id,
         name,
@@ -107,17 +124,41 @@ async function main() {
     .map(brand => ({ brand, make: makeIndex.get(normalize(brand.name)) }))
     .filter(item => item.make);
 
-  for (let index = 0; index < matched.length; index++) {
-    const { make } = matched[index];
-    const payload = await fetchJson(`${API}/GetModelsForMakeId/${encodeURIComponent(make.Make_ID)}?format=json`);
-    modelRowsByMakeId.set(String(make.Make_ID), payload.Results || []);
-    if (index < matched.length - 1) await sleep(350);
+  let requestCount = 0;
+  for (const { make } of matched) {
+    const makeId = String(make.Make_ID);
+    const typePayload = await fetchJson(`${API}/GetVehicleTypesForMakeId/${encodeURIComponent(makeId)}?format=json`);
+    const supportedTypes = (typePayload.Results || [])
+      .map(item => item.VehicleTypeName || item.VehicleType || "")
+      .filter(isPassengerVehicleType);
+    if (!supportedTypes.length) {
+      modelRowsByMakeId.set(makeId, []);
+      await sleep(250);
+      continue;
+    }
+
+    const uniqueRows = new Map();
+    for (const year of [...new Set(SAMPLE_YEARS)]) {
+      for (const vehicleType of VEHICLE_TYPES) {
+        const payload = await fetchJson(`${API}/GetModelsForMakeIdYear/makeId/${encodeURIComponent(makeId)}/modelyear/${year}/vehicletype/${encodeURIComponent(vehicleType)}?format=json`);
+        for (const row of payload.Results || []) {
+          const key = normalize(row.Model_Name);
+          if (key && !uniqueRows.has(key)) uniqueRows.set(key, row);
+        }
+        requestCount++;
+        await sleep(250);
+      }
+    }
+    modelRowsByMakeId.set(makeId, [...uniqueRows.values()]);
+    requestCount++;
+    await sleep(250);
   }
 
   const result = mergeNhtsaModels(catalog, makesPayload.Results, modelRowsByMakeId);
   console.log(JSON.stringify({
     source: "NHTSA vPIC",
     matchedBrands: result.matchedBrands,
+    nhtsaRequests: requestCount + 1,
     addedModels: result.added,
     dryRun,
     report: result.report
