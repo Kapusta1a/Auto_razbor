@@ -1,10 +1,12 @@
-name: NHTSA catalog sync
+name: Vehicle catalog sync
 
 on:
   push:
     branches: [main]
     paths:
       - "scripts/sync-nhtsa-models.mjs"
+      - "scripts/sync-vehiclesdb-catalog.mjs"
+      - "scripts/test-vehiclesdb-import.mjs"
       - ".github/workflows/nhtsa-catalog-sync.yml"
       - "package.json"
   schedule:
@@ -21,7 +23,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: nhtsa-catalog-sync
+  group: vehicle-catalog-sync
   cancel-in-progress: true
 
 jobs:
@@ -40,14 +42,18 @@ jobs:
         run: npm run test:nhtsa
       - name: Test NHTSA VIN specification mapping
         run: npm run test:nhtsa-specs
+      - name: Test VehiclesDB importer
+        run: npm run test:vehiclesdb
       - name: Test admin API protections
         run: npm run test:admin
       - name: Discover new models from NHTSA vPIC
+        run: node scripts/sync-nhtsa-models.mjs
+      - name: Import global makes and models from VehiclesDB
         run: |
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
-            node scripts/sync-nhtsa-models.mjs --dry-run
+          if [ "\${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/sync-vehiclesdb-catalog.mjs --dry-run
           else
-            node scripts/sync-nhtsa-models.mjs
+            node scripts/sync-vehiclesdb-catalog.mjs
           fi
       - name: Validate catalog
         if: inputs.dry_run != 'true'
@@ -62,5 +68,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/catalog.seed.json
-          git commit -m "chore(catalog): sync NHTSA model directory"
+          git commit -m "chore(catalog): sync global vehicle makes and models"
           git push
