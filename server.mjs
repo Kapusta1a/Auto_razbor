@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
+import { normalizeNhtsaVinResult } from "./lib/nhtsa-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3000);
@@ -332,6 +333,41 @@ const server = http.createServer(async (req, res) => {
         name: item.Model_Name || null
       })).filter(item => item.name);
       return json(res, 200, { source: "NHTSA vPIC", make, count: models.length, models });
+    }
+    if (req.method === "GET" && url.pathname === "/api/admin/integrations/nhtsa/models-by-year") {
+      if (!requireAdmin(req, res)) return;
+      const makeId = Number(url.searchParams.get("makeId"));
+      const year = Number(url.searchParams.get("year"));
+      if (!Number.isInteger(makeId) || makeId <= 0) return json(res, 400, { error: "Укажите корректный makeId" });
+      if (!Number.isInteger(year) || year < 1996 || year > new Date().getFullYear() + 2) {
+        return json(res, 400, { error: "Год должен быть от 1996 до текущего года + 2" });
+      }
+      const data = await fetchNhtsa(`GetModelsForMakeIdYear/makeId/${makeId}/modelyear/${year}?format=json`);
+      const models = data.Results.map(item => ({
+        id: item.Model_ID ?? null,
+        name: item.Model_Name || null,
+        vehicleType: item.VehicleTypeName || null
+      })).filter(item => item.name);
+      return json(res, 200, { source: "NHTSA vPIC", market: "USA-focused", makeId, year, count: models.length, models });
+    }
+    if (req.method === "POST" && url.pathname === "/api/admin/integrations/nhtsa/decode-vin") {
+      if (!requireAdmin(req, res)) return;
+      const body = JSON.parse(await readBody(req, 8 * 1024));
+      const vin = String(body.vin || "").trim().toUpperCase();
+      const year = Number(body.modelYear);
+      if (!/^[A-HJ-NPR-Z0-9]{5,17}$/.test(vin)) return json(res, 400, { error: "VIN должен содержать от 5 до 17 допустимых символов" });
+      if (!Number.isInteger(year) || year < 1981 || year > new Date().getFullYear() + 2) {
+        return json(res, 400, { error: "Укажите корректный модельный год" });
+      }
+      const data = await fetchNhtsa(`DecodeVinValuesExtended/${encodeURIComponent(vin)}?format=json&modelyear=${year}`);
+      const row = data.Results?.[0];
+      if (!row) return json(res, 502, { error: "NHTSA не вернул результат декодирования" });
+      const decoded = normalizeNhtsaVinResult(row, vin, year);
+      return json(res, 200, {
+        ...decoded,
+        imported: false,
+        note: "Это кандидат характеристик конкретного VIN. Он не добавлен в каталог автоматически: сначала проверьте соответствие поколения, рынка и комплектации."
+      });
     }
     if (req.method === "GET" && url.pathname === "/api/admin/integrations/autoru/status") {
       if (!requireAdmin(req, res)) return;
