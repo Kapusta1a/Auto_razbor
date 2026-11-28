@@ -107,6 +107,21 @@ async function saveAdminCatalog(catalog) {
   await fs.promises.rename(temp, target);
 }
 
+const nhtsaCache = new Map();
+async function fetchNhtsa(pathname) {
+  const cached = nhtsaCache.get(pathname);
+  if (cached && cached.expiresAt > Date.now()) return cached.data;
+  const response = await fetch(`https://vpic.nhtsa.dot.gov/api/vehicles/${pathname}`, {
+    headers: { "accept": "application/json" },
+    signal: AbortSignal.timeout(20000)
+  });
+  if (!response.ok) throw new Error(`NHTSA vPIC вернул HTTP ${response.status}`);
+  const data = await response.json();
+  if (!data || !Array.isArray(data.Results)) throw new Error("NHTSA vPIC вернул неожиданный формат");
+  nhtsaCache.set(pathname, { data, expiresAt: Date.now() + 60 * 60 * 1000 });
+  return data;
+}
+
 const AUTORU_API_TOKEN = process.env.AUTORU_API_TOKEN || "";
 const AUTORU_DATA_USAGE_APPROVED = process.env.AUTORU_DATA_USAGE_APPROVED === "true";
 
@@ -297,6 +312,26 @@ const server = http.createServer(async (req, res) => {
     }
     if (req.method === "GET" && url.pathname === "/api/admin/session") {
       return json(res, 200, { authenticated: validAdminSession(req), configured: Boolean(ADMIN_PASSWORD && ADMIN_SESSION_SECRET) });
+    }
+    if (req.method === "GET" && url.pathname === "/api/admin/integrations/nhtsa/makes") {
+      if (!requireAdmin(req, res)) return;
+      const data = await fetchNhtsa("GetAllMakes?format=json");
+      const makes = data.Results.map(item => ({
+        id: item.Make_ID ?? null,
+        name: item.Make_Name || null
+      })).filter(item => item.name);
+      return json(res, 200, { source: "NHTSA vPIC", count: makes.length, makes });
+    }
+    if (req.method === "GET" && url.pathname === "/api/admin/integrations/nhtsa/models") {
+      if (!requireAdmin(req, res)) return;
+      const make = String(url.searchParams.get("make") || "").trim();
+      if (!make || make.length > 100) return json(res, 400, { error: "Укажите марку в параметре make" });
+      const data = await fetchNhtsa(`GetModelsForMake/${encodeURIComponent(make)}?format=json`);
+      const models = data.Results.map(item => ({
+        id: item.Model_ID ?? null,
+        name: item.Model_Name || null
+      })).filter(item => item.name);
+      return json(res, 200, { source: "NHTSA vPIC", make, count: models.length, models });
     }
     if (req.method === "GET" && url.pathname === "/api/admin/integrations/autoru/status") {
       if (!requireAdmin(req, res)) return;
