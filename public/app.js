@@ -345,13 +345,35 @@ async function loadCommonsPhoto(card, brandName, modelName, gen) {
     if (!response.ok) throw new Error("Commons API unavailable");
     const payload = await response.json();
     const pages = Object.values(payload.query?.pages || {});
-    const candidate = pages.find(page => {
+    const normalize = value => String(value || "").normalize("NFKD").toLowerCase().replace(/[^a-z0-9а-яё]+/g, "");
+    const brandKey = normalize(brandName), modelKey = normalize(modelName);
+    const codeKey = normalize(gen.code), yearKey = normalize(year);
+    const candidate = pages.filter(page => {
       const meta = page.imageinfo?.[0]?.extmetadata || {};
-      const license = meta.LicenseShortName?.value || meta.UsageTerms?.value || "";
+      const license = String(meta.LicenseShortName?.value || meta.UsageTerms?.value || "");
+      const licenseKey = license.toLowerCase();
       const artist = meta.Artist?.value || meta.Credit?.value || "";
-      const url = page.imageinfo?.[0]?.thumburl || page.imageinfo?.[0]?.url;
-      return url && license && artist && !/unknown|no license|без лицензии/i.test(license);
-    });
+      const info = page.imageinfo?.[0];
+      const url = info?.thumburl || info?.url;
+      const titleKey = normalize(page.title);
+      const modelMatch = modelKey.length >= 3 && titleKey.includes(modelKey);
+      const contextMatch = (brandKey && titleKey.includes(brandKey))
+        || (codeKey && titleKey.includes(codeKey))
+        || (yearKey && titleKey.includes(yearKey));
+      const reusableLicense = /(public domain|cc0|cc-zero|cc by(?:-sa|-nd)?(?:\\s|$)|cc-by(?:-sa|-nd)?(?:\\s|$))/i.test(licenseKey)
+        && !/(non.?commercial|\\bNC\\b)/i.test(licenseKey);
+      return url && info?.descriptionurl && modelMatch && contextMatch
+        && reusableLicense && artist && !/unknown|no license|без лицензии/i.test(licenseKey);
+    }).sort((a, b) => {
+      const score = page => {
+        const titleKey = normalize(page.title);
+        return (brandKey && titleKey.includes(brandKey) ? 4 : 0)
+          + (codeKey && titleKey.includes(codeKey) ? 3 : 0)
+          + (yearKey && titleKey.includes(yearKey) ? 2 : 0)
+          + (modelKey && titleKey.includes(modelKey) ? 5 : 0);
+      };
+      return score(b) - score(a);
+    })[0];
     if (!candidate || !card.isConnected) return;
     const info = candidate.imageinfo[0], meta = info.extmetadata || {};
     const value = key => String(meta[key]?.value || "").replace(/<[^>]*>/g, "").trim();
