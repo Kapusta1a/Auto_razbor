@@ -28,7 +28,7 @@ function setTelegramProfile(user) {
   const name = [user?.first_name, user?.last_name].filter(Boolean).join(" ") || user?.username || "Гость";
   $("profileName").textContent = name;
   $("profileTitle").textContent = user?.first_name ? "Профиль" : "Профиль гостя";
-  const initials = name === "Гость" ? "?" : name.trim().split(/\\s+/).slice(0,2).map(part => part[0]).join("").toUpperCase();
+  const initials = name === "Гость" ? "?" : name.trim().split(/\s+/).slice(0,2).map(part => part[0]).join("").toUpperCase();
   ["profileAvatar","profileAvatarLarge"].forEach(id => {
     const host = $(id);
     if (!host) return;
@@ -360,8 +360,8 @@ async function loadCommonsPhoto(card, brandName, modelName, gen) {
       const contextMatch = (brandKey && titleKey.includes(brandKey))
         || (codeKey && titleKey.includes(codeKey))
         || (yearKey && titleKey.includes(yearKey));
-      const reusableLicense = /(public domain|cc0|cc-zero|cc by(?:-sa|-nd)?(?:\\s|$)|cc-by(?:-sa|-nd)?(?:\\s|$))/i.test(licenseKey)
-        && !/(non.?commercial|\\bNC\\b)/i.test(licenseKey);
+      const reusableLicense = /(public domain|cc0|cc-zero|cc by(?:-sa|-nd)?(?:\s|$)|cc-by(?:-sa|-nd)?(?:\s|$))/i.test(licenseKey)
+        && !/(non.?commercial|\bNC\b)/i.test(licenseKey);
       return url && info?.descriptionurl && modelMatch && contextMatch
         && reusableLicense && artist && !/unknown|no license|без лицензии/i.test(licenseKey);
     }).sort((a, b) => {
