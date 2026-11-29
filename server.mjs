@@ -436,8 +436,15 @@ async function handleWebhook(req, res) {
     await telegram("sendMessage", { chat_id: chatId, text: "Нажмите кнопку «Открыть AUTO_RAZBOR» в меню бота или отправьте /start." });
   } else if (chatId && text === "/terms") {
     await telegram("sendMessage", { chat_id: chatId, text: "AUTO_RAZBOR PRO предоставляет доступ к экспертным материалам на 30 дней за указанное в счёте количество Telegram Stars. Подписка автоматически продлевается каждые 30 дней, пока её не отменить в настройках Telegram. Цифровой доступ предоставляется после подтверждения успешного платежа. По вопросам условий и возврата: /paysupport." });
-  } else if (chatId && text === "/paysupport") {
-    await telegram("sendMessage", { chat_id: chatId, text: "Поддержка оплат AUTO_RAZBOR PRO: напишите сюда, приложив дату платежа и номер квитанции Telegram. Не отправляйте коды входа или пароли." });
+  } else if (chatId && text.startsWith("/paysupport")) {
+    const supportChatId = process.env.PAYMENTS_SUPPORT_CHAT_ID || "";
+    if (supportChatId) {
+      await telegram("sendMessage", { chat_id: supportChatId, text: "Запрос поддержки AUTO_RAZBOR PRO от пользователя Telegram ID " + message.from.id });
+      await telegram("forwardMessage", { chat_id: supportChatId, from_chat_id: chatId, message_id: message.message_id });
+      await telegram("sendMessage", { chat_id: chatId, text: "Запрос передан в поддержку. Не отправляйте коды входа, пароли или данные банковских карт." });
+    } else {
+      await telegram("sendMessage", { chat_id: chatId, text: "Поддержка платежей пока не настроена владельцем AUTO_RAZBOR. Пожалуйста, попробуйте позже. Не отправляйте коды входа или пароли." });
+    }
   }
   json(res, 200, { ok: true });
 }
