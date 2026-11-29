@@ -41,6 +41,7 @@
 2. В настройках Web Service добавить переменную `DATABASE_URL` со значением URL базы. Не помещать URL в GitHub.
 3. Установить `PRO_PRICE_STARS` — количество Stars за 30 дней. Сейчас значение по умолчанию **100 Stars**; изменить можно в Render Environment.
 4. Убедиться, что `BOT_TOKEN` содержит токен именно `@AutoRazbor_Pro_Bot`.
+5. При необходимости указать `PAYMENTS_SUPPORT_CHAT_ID` — ID приватного чата администратора/службы поддержки. Команда `/paysupport` будет пересылать туда запросы пользователей. Без этой переменной бот сообщит, что поддержка ещё не настроена.
 5. Убедиться, что активный Telegram webhook указывает на `https://ВАШ-RENDER-ДОМЕН/webhook`, а `TELEGRAM_WEBHOOK_SECRET` совпадает с секретом webhook.
 6. В webhook должны быть разрешены обновления `message` и `pre_checkout_query`. Успешная оплата приходит внутри `message.successful_payment`.
 7. В `public/config.js` указать тот же Render URL в `window.AUTO_RAZBOR_API_BASE`, если Mini App открывается с GitHub Pages, а не с самого Render.
