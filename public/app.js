@@ -47,6 +47,87 @@ function setTelegramProfile(user) {
 function openProfile() { $("profileOverlay").hidden = false; document.body.classList.add("profile-open"); }
 function closeProfile() { $("profileOverlay").hidden = true; document.body.classList.remove("profile-open"); }
 
+async function loadProConfig() {
+  try {
+    const response = await fetch(apiUrl("/api/telegram/pro/config"));
+    if (!response.ok) return;
+    const config = await response.json();
+    const price = $("proPrice");
+    if (price && Number.isFinite(config.priceStars)) price.textContent = config.priceStars + " ⭐";
+  } catch { /* Keep the displayed default price while the API is unavailable. */ }
+}
+
+async function refreshProStatus() {
+  if (!telegramInitData) return false;
+  try {
+    const response = await fetch(apiUrl("/api/telegram/pro/status"), {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ initData: telegramInitData })
+    });
+    if (!response.ok) return false;
+    const status = await response.json();
+    proActive = Boolean(status.active);
+    const note = $("paymentNote");
+    if (note) {
+      note.textContent = proActive
+        ? "⭐ AUTO_RAZBOR PRO активен до " + new Date(status.expiresAt).toLocaleDateString("ru-RU") + ". Подписку можно продлить заранее."
+        : "Оплата проходит через Telegram Stars. Подписка автоматически продлевается каждые 30 дней; отменить автопродление можно в настройках Telegram.";
+    }
+    document.querySelectorAll("[data-buy-plan]").forEach(button => {
+      button.textContent = proActive ? "Продлить PRO" : "Оформить PRO";
+    });
+    return proActive;
+  } catch { return false; }
+}
+
+async function purchasePro(button) {
+  const note = $("paymentNote");
+  const showNote = message => { if (note) note.textContent = message; };
+  if (!telegramInitData || !tg) {
+    showNote("Для покупки открой AUTO_RAZBOR через Telegram-бота, чтобы Telegram мог подтвердить аккаунт.");
+    return;
+  }
+  const originalText = button?.textContent || "Оформить PRO";
+  if (button) { button.disabled = true; button.textContent = "Создаём счёт…"; }
+  try {
+    const response = await fetch(apiUrl("/api/telegram/pro/invoice"), {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ initData: telegramInitData })
+    });
+    const result = await response.json();
+    if (!response.ok || !result.invoiceUrl) throw new Error(result.error || "Не удалось создать счёт");
+    showNote("Счёт создан. Подтверди оплату в окне Telegram Stars.");
+    if (typeof tg.openInvoice !== "function") {
+      window.open(result.invoiceUrl, "_blank", "noopener");
+      showNote("Счёт открыт в Telegram. После оплаты вернись в приложение и обнови профиль.");
+      return;
+    }
+    tg.openInvoice(result.invoiceUrl, async paymentStatus => {
+      if (paymentStatus === "paid") {
+        showNote("Платёж получен Telegram. Проверяем активацию PRO…");
+        for (let attempt = 0; attempt < 6; attempt++) {
+          if (await refreshProStatus()) break;
+          await new Promise(resolve => setTimeout(resolve, 1200));
+        }
+        if (proActive) showNote("⭐ AUTO_RAZBOR PRO активирован! Все экспертные материалы доступны.");
+        else showNote("Telegram подтвердил оплату. Активация доступа обрабатывается — обнови профиль через несколько секунд.");
+      } else if (paymentStatus === "cancelled") {
+        showNote("Оплата отменена. Деньги не списаны.");
+      } else if (paymentStatus === "failed") {
+        showNote("Не удалось провести оплату. Попробуй ещё раз.");
+      } else if (paymentStatus === "pending") {
+        showNote("Платёж обрабатывается. Проверь статус немного позже.");
+      }
+    });
+  } catch (error) {
+    showNote(error.message || "Не удалось начать оплату. Попробуй позже.");
+  } finally {
+    if (button) { button.disabled = false; button.textContent = proActive ? "Продлить PRO" : originalText; }
+  }
+}
+
 async function applyCatalogEnrichment(target) {
   try {
     const response = await fetch("./catalog.enrichment.json?v=20261129");
