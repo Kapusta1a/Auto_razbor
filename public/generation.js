@@ -1,6 +1,8 @@
 const tg = window.Telegram?.WebApp;
 if (tg) { tg.ready(); tg.expand(); }
 const root = document.getElementById("generationContent");
+const API_BASE_URL = String(window.AUTO_RAZBOR_API_BASE || "").trim().replace(/\/+$/, "");
+const apiUrl = path => API_BASE_URL ? API_BASE_URL + path : path;
 const params = new URLSearchParams(location.search);
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = value => { try { const u=new URL(String(value||""),location.href); return ["https:","http:"].includes(u.protocol)?u.href:"#"; } catch { return "#"; } };
@@ -15,7 +17,10 @@ async function applyCatalogEnrichment(target) {
       for (const model of brand.models || []) {
         for (const generation of model.generations || []) {
           const patch = patches.get(generation.id);
-          if (patch) Object.assign(generation, patch);
+          if (patch) {
+            const { premiumContent, ...publicPatch } = patch;
+            Object.assign(generation, publicPatch);
+          }
         }
       }
     }
@@ -25,14 +30,38 @@ async function applyCatalogEnrichment(target) {
 
 async function start() {
   try {
-    let response = await fetch("/api/catalog");
-    if (!response.ok) response = await fetch("./catalog.json");
+    let response = await fetch(apiUrl("/api/catalog"));
+    if (!response.ok && !API_BASE_URL) response = await fetch("./catalog.json");
     if (!response.ok) throw new Error("catalog");
     const catalog = await applyCatalogEnrichment(await response.json());
     const brand = catalog.brands.find(x=>x.id===params.get("brand"));
     const model = brand?.models.find(x=>x.id===params.get("model"));
     const gen = model?.generations.find(x=>x.id===params.get("generation"));
     if (!brand || !model || !gen) throw new Error("generation");
+    const initData = tg?.initData || "";
+    if (initData) {
+      try {
+        const statusResponse = await fetch(apiUrl("/api/telegram/pro/status"), {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ initData })
+        });
+        if (statusResponse.ok) {
+          const status = await statusResponse.json();
+          if (status.active) {
+            const premiumResponse = await fetch(apiUrl("/api/telegram/pro/generation"), {
+              method: "POST",
+              headers: { "content-type": "application/json" },
+              body: JSON.stringify({ initData, generationId: gen.id })
+            });
+            if (premiumResponse.ok) {
+              const premiumResult = await premiumResponse.json();
+              gen.premiumContent = premiumResult.premiumContent || {};
+            }
+          }
+        }
+      } catch { /* Without server confirmation, premium sections stay locked. */ }
+    }
     document.title = brand.name+" "+model.name+" "+gen.code+" — AUTO_RAZBOR";
     render(brand,model,gen);
     if (!gen.images?.length) loadCommonsPhoto(brand.name,model.name,gen);
@@ -75,7 +104,7 @@ function render(brand,model,gen) {
     </div>`:`
     <div class="premium-lock"><div class="lock-icon">✦</div><h3>Полный разбор поколения — в подписке</h3>
       <p>Типичные неисправности и слабые места, лучшие и проблемные двигатели, плюсы и минусы, ресурс узлов, чек-лист осмотра и советы перед покупкой.</p>
-      <a class="subscribe-cta" href="./index.html#subscriptions" style="display:inline-block;text-decoration:none">Посмотреть подписки</a>
+      <a class="subscribe-cta" href="./index.html?openSubscriptions=1#subscriptions" style="display:inline-block;text-decoration:none">Посмотреть подписки</a>
       <small>Подробные материалы добавляются после проверки источников. Непроверенные советы не выдаём за факты.</small>
     </div>`;
   root.innerHTML=`
