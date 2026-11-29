@@ -88,6 +88,10 @@ async function purchasePro(button) {
     showNote("Для покупки открой AUTO_RAZBOR через Telegram-бота, чтобы Telegram мог подтвердить аккаунт.");
     return;
   }
+  if (!$("proTermsAccepted")?.checked) {
+    showNote("Перед оплатой прочитай условия командой /terms в боте и отметь согласие с условиями.");
+    return;
+  }
   const originalText = button?.textContent || "Оформить PRO";
   if (button) { button.disabled = true; button.textContent = "Создаём счёт…"; }
   try {
