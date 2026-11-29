@@ -173,8 +173,9 @@ function summarizeAutoRuBreadcrumbs(data) {
 async function loadCatalogFromDisk() {
   const seedPath = path.resolve(ROOT, "data/catalog.seed.json");
   const target = path.resolve(process.env.CATALOG_FILE || seedPath);
+  let catalog;
   try {
-    return JSON.parse(await fs.promises.readFile(target, "utf8"));
+    catalog = JSON.parse(await fs.promises.readFile(target, "utf8"));
   } catch (error) {
     if (error.code !== "ENOENT" || target === seedPath) throw error;
     await fs.promises.mkdir(path.dirname(target), { recursive: true });
@@ -183,8 +184,25 @@ async function loadCatalogFromDisk() {
     } catch (copyError) {
       if (copyError.code !== "EEXIST") throw copyError;
     }
-    return JSON.parse(await fs.promises.readFile(target, "utf8"));
+    catalog = JSON.parse(await fs.promises.readFile(target, "utf8"));
   }
+
+  const enrichmentPath = path.resolve(ROOT, "data/catalog.enrichment.json");
+  try {
+    const enrichment = JSON.parse(await fs.promises.readFile(enrichmentPath, "utf8"));
+    const patches = new Map((enrichment.generations || []).map(item => [item.id, item]));
+    for (const brand of catalog.brands || []) {
+      for (const model of brand.models || []) {
+        for (const generation of model.generations || []) {
+          const patch = patches.get(generation.id);
+          if (patch) Object.assign(generation, patch);
+        }
+      }
+    }
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+  return catalog;
 }
 
 
