@@ -4,7 +4,7 @@
 - Mini App: поиск марок, список моделей и поколений.
 - API каталога: `GET /api/catalog`.
 - Проверка подписи Telegram WebApp `initData`: `POST /api/telegram/auth`.
-- Базовый webhook для команд `/start` и `/help` (его нельзя включать, пока не перенесена логика действующего бота).
+- Webhook для команд `/start`, `/help`, `/terms`, `/paysupport`, а также платёжных обновлений Telegram Stars.
 - Отдельные флаги для настройки кнопки Mini App и webhook.
 
 ## Важное правило: не ломать работающего бота
@@ -42,9 +42,9 @@
 3. Установить `PRO_PRICE_STARS` — количество Stars за 30 дней. Сейчас значение по умолчанию **100 Stars**; изменить можно в Render Environment.
 4. Убедиться, что `BOT_TOKEN` содержит токен именно `@AutoRazbor_Pro_Bot`.
 5. При необходимости указать `PAYMENTS_SUPPORT_CHAT_ID` — ID приватного чата администратора/службы поддержки. Команда `/paysupport` будет пересылать туда запросы пользователей. Без этой переменной бот сообщит, что поддержка ещё не настроена.
-5. Убедиться, что активный Telegram webhook указывает на `https://ВАШ-RENDER-ДОМЕН/webhook`, а `TELEGRAM_WEBHOOK_SECRET` совпадает с секретом webhook.
-6. В webhook должны быть разрешены обновления `message` и `pre_checkout_query`. Успешная оплата приходит внутри `message.successful_payment`.
-7. В `public/config.js` указать тот же Render URL в `window.AUTO_RAZBOR_API_BASE`, если Mini App открывается с GitHub Pages, а не с самого Render.
+6. Убедиться, что активный Telegram webhook указывает на `https://ВАШ-RENDER-ДОМЕН/webhook`, а `TELEGRAM_WEBHOOK_SECRET` совпадает с секретом webhook.
+7. В webhook должны быть разрешены обновления `message` и `pre_checkout_query`. Успешная оплата приходит внутри `message.successful_payment`.
+8. В `public/config.js` указать тот же Render URL в `window.AUTO_RAZBOR_API_BASE`, если Mini App открывается с GitHub Pages, а не с самого Render.
 
 После первого запроса оплаты сервер автоматически создаст таблицы `arpro_subscriptions`, `arpro_payments` и `arpro_generation_content`. Если `DATABASE_URL` не задан, создание счёта и проверка статуса будут отключены — приложение не примет оплату без надёжного хранения.
 
