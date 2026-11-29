@@ -164,6 +164,7 @@ async function init() {
     renderBrands();
     const initData = tg?.initData;
     if (initData) {
+      telegramInitData = initData;
       try {
         const auth = await fetch(apiUrl("/api/telegram/auth"), {
           method: "POST",
@@ -175,6 +176,8 @@ async function init() {
           setTelegramProfile({ ...(tg?.initDataUnsafe?.user || {}), ...(result.user || {}) });
         } else setTelegramProfile(tg?.initDataUnsafe?.user);
       } catch { setTelegramProfile(tg?.initDataUnsafe?.user); }
+      await loadProConfig();
+      await refreshProStatus();
     }
   } catch {
     $("catalog").innerHTML = '<p class="loading">Не удалось загрузить каталог. Попробуйте обновить приложение.</p>';
@@ -526,8 +529,7 @@ $("search").addEventListener("input", () => {
 });
 document.querySelectorAll("[data-buy-plan]").forEach(button => {
   button.addEventListener("click", () => {
-    const note = $("paymentNote");
-    if (note) note.textContent = "Тариф выбран: " + button.dataset.buyPlan + ". Приём оплаты ещё не подключён — деньги не списываются. Следующим шагом настроим оплату Telegram Stars и автоматическую выдачу доступа.";
+    purchasePro(button);
     $("paymentNote").scrollIntoView({behavior:"smooth",block:"nearest"});
   });
 });
