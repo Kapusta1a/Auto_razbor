@@ -430,3 +430,8 @@ function activateMainTab(tab) {
 document.querySelectorAll("[data-main-tab]").forEach(button => {
   button.addEventListener("click", () => activateMainTab(button.dataset.mainTab));
 });
+const pageParams = new URLSearchParams(location.search);
+if (pageParams.get("openSubscriptions") === "1") {
+  openProfile();
+  requestAnimationFrame(() => $("subscriptions")?.scrollIntoView({behavior:"smooth",block:"start"}));
+}
