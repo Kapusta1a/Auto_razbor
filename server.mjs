@@ -296,6 +296,11 @@ async function ensurePaymentsSchema() {
         created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
       );
       CREATE INDEX IF NOT EXISTS arpro_payments_user_id_idx ON arpro_payments(user_id);
+      CREATE TABLE IF NOT EXISTS arpro_generation_content (
+        generation_id TEXT PRIMARY KEY,
+        content JSONB NOT NULL,
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+      );
     `);
   }
   await paymentSchemaPromise;
@@ -581,6 +586,43 @@ const server = http.createServer(async (req, res) => {
       await saveAdminCatalog(body);
       return json(res, 200, { ok: true, brands: body.brands.length });
     }
+    if (req.method === "GET" && url.pathname === "/api/admin/premium-content") {
+      if (!requireAdmin(req, res)) return;
+      const generationId = String(url.searchParams.get("generationId") || "");
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(generationId)) return json(res, 400, { error: "Укажите корректный generationId" });
+      await ensurePaymentsSchema();
+      const result = await db.query("SELECT content, updated_at FROM arpro_generation_content WHERE generation_id = $1", [generationId]);
+      return json(res, 200, { generationId, premiumContent: result.rows[0]?.content || {}, updatedAt: result.rows[0]?.updated_at || null });
+    }
+    if (req.method === "PUT" && url.pathname === "/api/admin/premium-content") {
+      if (!requireAdmin(req, res)) return;
+      const body = JSON.parse(await readBody(req, 128 * 1024));
+      const generationId = String(body.generationId || "");
+      const content = body.premiumContent;
+      const allowedKeys = ["weaknesses", "bestEngines", "worstEngines", "pros", "cons", "buyingTips"];
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(generationId) || !content || typeof content !== "object" || Array.isArray(content)) {
+        return json(res, 400, { error: "Неверный generationId или premiumContent" });
+      }
+      const clean = {};
+      for (const key of allowedKeys) {
+        const items = content[key] ?? [];
+        if (!Array.isArray(items) || items.length > 100 || items.some(item => typeof item !== "string" || !item.trim() || item.length > 2000)) {
+          return json(res, 400, { error: "Каждый раздел должен быть списком текстовых пунктов (до 100 пунктов по 2000 символов)" });
+        }
+        clean[key] = items.map(item => item.trim());
+      }
+      const catalog = await loadCatalogFromDisk();
+      const exists = (catalog.brands || []).some(brand => (brand.models || []).some(model => (model.generations || []).some(item => item.id === generationId)));
+      if (!exists) return json(res, 404, { error: "Поколение не найдено в каталоге" });
+      await ensurePaymentsSchema();
+      await db.query(
+        `INSERT INTO arpro_generation_content (generation_id, content, updated_at)
+         VALUES ($1, $2::jsonb, NOW())
+         ON CONFLICT (generation_id) DO UPDATE SET content = EXCLUDED.content, updated_at = NOW()`,
+        [generationId, JSON.stringify(clean)]
+      );
+      return json(res, 200, { ok: true, generationId });
+    }
     if (req.method === "GET" && url.pathname === "/api/telegram/pro/config") {
       return json(res, 200, { priceStars: PRO_PRICE_STARS, periodDays: 30, currency: "XTR" });
     }
@@ -615,13 +657,10 @@ const server = http.createServer(async (req, res) => {
       const generationId = String(body.generationId || "");
       if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(generationId)) return json(res, 400, { error: "Неверный ID поколения" });
       const catalog = await loadCatalogFromDisk();
-      for (const brand of catalog.brands || []) {
-        for (const model of brand.models || []) {
-          const generation = (model.generations || []).find(item => item.id === generationId);
-          if (generation) return json(res, 200, { premiumContent: generation.premiumContent || {}, expiresAt: status.expiresAt });
-        }
-      }
-      return json(res, 404, { error: "Поколение не найдено" });
+      const exists = (catalog.brands || []).some(brand => (brand.models || []).some(model => (model.generations || []).some(item => item.id === generationId)));
+      if (!exists) return json(res, 404, { error: "Поколение не найдено" });
+      const result = await db.query("SELECT content FROM arpro_generation_content WHERE generation_id = $1", [generationId]);
+      return json(res, 200, { premiumContent: result.rows[0]?.content || {}, expiresAt: status.expiresAt });
     }
     if (req.method === "POST" && url.pathname === "/api/telegram/auth") {
       const body = JSON.parse(await readBody(req, 32 * 1024));
