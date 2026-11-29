@@ -45,12 +45,30 @@ function setTelegramProfile(user) {
 function openProfile() { $("profileOverlay").hidden = false; document.body.classList.add("profile-open"); }
 function closeProfile() { $("profileOverlay").hidden = true; document.body.classList.remove("profile-open"); }
 
+async function applyCatalogEnrichment(target) {
+  try {
+    const response = await fetch("./catalog.enrichment.json?v=20261129");
+    if (!response.ok) return target;
+    const enrichment = await response.json();
+    const patches = new Map((enrichment.generations || []).map(item => [item.id, item]));
+    for (const brand of target.brands || []) {
+      for (const model of brand.models || []) {
+        for (const generation of model.generations || []) {
+          const patch = patches.get(generation.id);
+          if (patch) Object.assign(generation, patch);
+        }
+      }
+    }
+  } catch { /* Optional enrichment: keep the base catalog available. */ }
+  return target;
+}
+
 async function init() {
   try {
     let response = await fetch(apiUrl("/api/catalog"));
     if (!response.ok && !API_BASE_URL) response = await fetch("./catalog.json");
     if (!response.ok) throw new Error("catalog");
-    catalog = await response.json();
+    catalog = await applyCatalogEnrichment(await response.json());
     const stats = catalog.brands.reduce((a, b) => {
       a.models += b.models.length;
       a.generations += b.models.reduce((n, m) => n + m.generations.length, 0);
