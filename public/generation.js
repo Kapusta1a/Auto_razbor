@@ -122,13 +122,30 @@ async function loadCommonsPhoto(brand,model,gen) {
   try {
     const r=await fetch(url); if(!r.ok)throw new Error();
     const pages=Object.values((await r.json()).query?.pages||{});
+    const normalize=value=>String(value||"").normalize("NFKD").toLowerCase().replace(/[^a-z0-9а-яё]+/g,"");
+    const brandKey=normalize(brand),modelKey=normalize(model),codeKey=normalize(gen.code),yearKey=normalize(year);
+    const relevant=pages.filter(page=>{
+      const info=page.imageinfo?.[0],meta=info?.extmetadata||{};
+      const license=String(meta.LicenseShortName?.value||meta.UsageTerms?.value||"");
+      const licenseKey=license.toLowerCase(),titleKey=normalize(page.title);
+      const modelMatch=modelKey.length>=3&&titleKey.includes(modelKey);
+      const contextMatch=(brandKey&&titleKey.includes(brandKey))||(codeKey&&titleKey.includes(codeKey))||(yearKey&&titleKey.includes(yearKey));
+      const reusableLicense=/(public domain|cc0|cc-zero|cc by(?:-sa|-nd)?(?:\\s|$)|cc-by(?:-sa|-nd)?(?:\\s|$))/i.test(licenseKey)
+        &&!/(non.?commercial|\\bNC\\b)/i.test(licenseKey);
+      return modelMatch&&contextMatch&&(info?.thumburl||info?.url)&&info?.descriptionurl
+        &&(meta.Artist?.value||meta.Credit?.value)&&reusableLicense;
+    }).sort((a,b)=>{
+      const score=page=>{
+        const titleKey=normalize(page.title);
+        return (modelKey&&titleKey.includes(modelKey)?5:0)+(brandKey&&titleKey.includes(brandKey)?4:0)
+          +(codeKey&&titleKey.includes(codeKey)?3:0)+(yearKey&&titleKey.includes(yearKey)?2:0);
+      };
+      return score(b)-score(a);
+    });
     const seen=new Set();
-    const items=pages.map(p=>p.imageinfo?.[0]).filter(info=>{
-      const m=info?.extmetadata||{};
-      const imageUrl=info?.thumburl||info?.url;
-      if(!imageUrl||!info.descriptionurl||!m.LicenseShortName?.value||!m.Artist?.value||seen.has(info.descriptionurl))return false;
-      seen.add(info.descriptionurl);
-      return true;
+    const items=relevant.map(page=>page.imageinfo?.[0]).filter(info=>{
+      if(!info||seen.has(info.descriptionurl))return false;
+      seen.add(info.descriptionurl);return true;
     }).slice(0,4);
     if(!items.length){host.innerHTML='<p class="pending-data">Фото с подтверждённой лицензией пока не найдено. <a href="'+safe(gen.photoSearchUrl)+'" target="_blank" rel="noopener">Посмотреть варианты ↗</a></p>';return;}
     const clean=(m,k)=>String(m[k]?.value||"").replace(/<[^>]*>/g,"").trim();
