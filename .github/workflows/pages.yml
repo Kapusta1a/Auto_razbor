@@ -6,6 +6,7 @@ on:
     paths:
       - "public/**"
       - "data/catalog.seed.json"
+      - "data/catalog.enrichment.json"
       - ".github/workflows/pages.yml"
       - "server.mjs"
       - "scripts/**"
@@ -47,6 +48,7 @@ jobs:
           mkdir -p _site
           cp public/index.html public/style.css public/app.js public/config.js public/generation.html public/generation.js public/compare.html public/compare.js _site/
           cp data/catalog.seed.json _site/catalog.json
+          cp data/catalog.enrichment.json _site/catalog.enrichment.json
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
