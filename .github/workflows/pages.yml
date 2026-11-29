@@ -39,6 +39,8 @@ jobs:
         run: |
           node --check server.mjs
           node --check public/admin.js
+          node --check public/app.js
+          node --check public/compare.js
           node --check public/config.js
           node --check public/generation.js
           npm run validate:data
