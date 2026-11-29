@@ -11,6 +11,10 @@ services:
     envVars:
       - key: BOT_TOKEN
         sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: PRO_PRICE_STARS
+        value: "100"
       - key: TELEGRAM_WEBHOOK_SECRET
         generateValue: true
       - key: INIT_DATA_MAX_AGE
