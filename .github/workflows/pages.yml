@@ -35,6 +35,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Install backend dependencies
+        run: npm install
       - name: Validate backend and catalog
         run: |
           node --check server.mjs
