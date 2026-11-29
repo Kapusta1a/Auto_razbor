@@ -360,7 +360,7 @@ async function loadCommonsPhoto(card, brandName, modelName, gen) {
   const host = card.querySelector(".generation-card-image, .model-card-image");
   if (!host || card.dataset.photoLookup === "done") return;
   card.dataset.photoLookup = "done";
-  const yearMatch = String(gen.years || "").match(/(?:19|20)\\d{2}/);
+  const yearMatch = String(gen.years || "").match(/(?:19|20)\d{2}/);
   const year = yearMatch ? yearMatch[0] : "";
   const terms = [brandName, modelName, gen.code, year].filter(Boolean).join(" ");
   const endpoint = new URL("https://commons.wikimedia.org/w/api.php");
