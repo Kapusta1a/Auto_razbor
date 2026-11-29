@@ -154,7 +154,7 @@ function showBrand(id) {
     <div class="model-list">${activeBrand.models.map(model => `
       <button class="model-card model-card-rich" data-model="${escapeHtml(model.id)}">
         <span class="model-card-image">${model.generations.find(gen => gen.images?.length)?.images?.[0] ? `<img src="${safeUrl(model.generations.find(gen => gen.images?.length).images[0].url)}" alt="${escapeHtml(activeBrand.name + " " + model.name)}" loading="lazy">` : `<span class="model-image-placeholder"><b>${escapeHtml(monogram(model.name))}</b></span>`}</span>
-        <span class="model-card-copy"><b>${escapeHtml(model.name)}</b><small>${model.generations.length ? model.generations.length + " поколений" : "Поколения уточняются"}</small><span class="model-years">${escapeHtml(yearRange(model.generations))}</span><span class="model-card-link">Смотреть модель <span aria-hidden="true">↗</span></span></span>
+        <span class="model-card-copy"><b>${escapeHtml(model.name)}</b><small>${model.generations.length ? model.generations.length + " поколений" : "Поколения уточняются"}</small><span class="model-years">${escapeHtml(yearRange(model.generations))}</span>${(() => { const codes = model.externalSources?.vehiclesDb?.availableMarkets || []; const labels = codes.slice(0, 3).map(marketLabel); return codes.length ? `<small class="model-years">В базе отмечены рынки: ${escapeHtml(labels.join(", "))}${codes.length > 3 ? " +" + (codes.length - 3) : ""}</small>` : model.researchStatus === "needs-verification" ? "<small class=\"model-years\">Поколения и версии проверяются</small>" : ""; })()}<span class="model-card-link">Смотреть модель <span aria-hidden="true">↗</span></span></span>
       </button>`).join("")}</div>
     <div id="modelDetails"></div>`;
   $("backBrands").addEventListener("click", closeDetails);
@@ -283,6 +283,16 @@ function yearRange(generations) {
   if (!generations.length) return "Годы не указаны";
   const years = generations.map(g => g.years).filter(Boolean);
   return years.length ? years[0].split(/[–-]/)[0] + " — " + years[years.length - 1].split(/[–-]/).pop() : "Годы не указаны";
+}
+const regionNames = (() => {
+  try { return new Intl.DisplayNames(["ru"], {type:"region"}); }
+  catch { return null; }
+})();
+function marketLabel(code) {
+  const value = String(code || "").toUpperCase();
+  if (!value) return "";
+  try { return regionNames?.of(value) || value; }
+  catch { return value; }
 }
 async function loadBrandLogo(brand) {
   if (brandLogoCache.has(brand.id)) return brandLogoCache.get(brand.id);
