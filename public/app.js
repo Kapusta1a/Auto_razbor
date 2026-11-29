@@ -11,6 +11,8 @@ const apiUrl = (path) => API_BASE_URL ? `${API_BASE_URL}${path}` : path;
 let catalog = { brands: [] };
 let activeBrand = null;
 let activeModel = null;
+let telegramInitData = "";
+let proActive = false;
 let favorites = new Set(JSON.parse(localStorage.getItem("ar-favorites") || "[]"));
 const brandLogoCache = new Map();
 const brandLogoObserver = typeof IntersectionObserver === "function"
@@ -55,7 +57,10 @@ async function applyCatalogEnrichment(target) {
       for (const model of brand.models || []) {
         for (const generation of model.generations || []) {
           const patch = patches.get(generation.id);
-          if (patch) Object.assign(generation, patch);
+          if (patch) {
+            const { premiumContent, ...publicPatch } = patch;
+            Object.assign(generation, publicPatch);
+          }
         }
       }
     }
