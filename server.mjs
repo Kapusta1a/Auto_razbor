@@ -309,7 +309,7 @@ function createProPayload(userId, amount) {
 
 function verifyProPayload(payload, userId, amount) {
   if (typeof payload !== "string") return false;
-  const match = payload.match(/^arpro1:(\\d+):(\\d+):([a-f0-9]{24}):([a-f0-9]{64})$/);
+  const match = payload.match(/^arpro1:(\d+):(\d+):([a-f0-9]{24}):([a-f0-9]{64})$/);
   if (!match || match[1] !== String(userId) || Number(match[2]) !== Number(amount)) return false;
   const base = payload.split(":").slice(0, 4).join(":");
   const expected = crypto.createHmac("sha256", BOT_TOKEN).update(base).digest();
@@ -429,6 +429,10 @@ async function handleWebhook(req, res) {
     });
   } else if (chatId && text === "/help") {
     await telegram("sendMessage", { chat_id: chatId, text: "Нажмите кнопку «Открыть AUTO_RAZBOR» в меню бота или отправьте /start." });
+  } else if (chatId && text === "/terms") {
+    await telegram("sendMessage", { chat_id: chatId, text: "AUTO_RAZBOR PRO предоставляет доступ к экспертным материалам на 30 дней за указанное в счёте количество Telegram Stars. Подписка автоматически продлевается каждые 30 дней, пока её не отменить в настройках Telegram. Цифровой доступ предоставляется после подтверждения успешного платежа. По вопросам условий и возврата: /paysupport." });
+  } else if (chatId && text === "/paysupport") {
+    await telegram("sendMessage", { chat_id: chatId, text: "Поддержка оплат AUTO_RAZBOR PRO: напишите сюда, приложив дату платежа и номер квитанции Telegram. Не отправляйте коды входа или пароли." });
   }
   json(res, 200, { ok: true });
 }
@@ -457,7 +461,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === "GET" && url.pathname === "/health") return json(res, 200, { ok: true, app: "AUTO_RAZBOR" });
     if (req.method === "GET" && url.pathname === "/api/catalog") {
       const catalog = await loadCatalogFromDisk();
-      return json(res, 200, catalog);
+      return json(res, 200, stripPremiumContent(catalog));
     }
     if (req.method === "POST" && url.pathname === "/api/admin/login") {
       if (!ADMIN_PASSWORD || !ADMIN_SESSION_SECRET) return json(res, 503, { error: "Админ-доступ не настроен на сервере" });
