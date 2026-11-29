@@ -143,12 +143,29 @@ const API_BASE_URL=(()=>{
  return value;
 })();
 const apiUrl=path=>API_BASE_URL?API_BASE_URL+path:path;
+async function applyCatalogEnrichment(target){
+ try{
+  const response=await fetch("./catalog.enrichment.json?v=20261129");
+  if(!response.ok)return target;
+  const enrichment=await response.json();
+  const patches=new Map((enrichment.generations||[]).map(item=>[item.id,item]));
+  for(const brand of target.brands||[]){
+   for(const model of brand.models||[]){
+    for(const generation of model.generations||[]){
+     const patch=patches.get(generation.id);
+     if(patch)Object.assign(generation,patch);
+    }
+   }
+  }
+ }catch{/* Keep the base catalog usable if optional enrichment is unavailable. */}
+ return target;
+}
 async function start(){
  try{
   let r=await fetch(apiUrl("/api/catalog"));
   if(!r.ok&&!API_BASE_URL)r=await fetch("./catalog.json");
   if(!r.ok)throw Error("catalog");
-  catalog=await r.json();
+  catalog=await applyCatalogEnrichment(await r.json());
   if(!Array.isArray(catalog.brands))throw Error("invalid catalog");
   initPicker("a");initPicker("b");
   $("#compareButton").addEventListener("click",renderComparison);
