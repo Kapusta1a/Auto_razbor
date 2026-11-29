@@ -130,8 +130,8 @@ async function loadCommonsPhoto(brand,model,gen) {
       const licenseKey=license.toLowerCase(),titleKey=normalize(page.title);
       const modelMatch=modelKey.length>=3&&titleKey.includes(modelKey);
       const contextMatch=(brandKey&&titleKey.includes(brandKey))||(codeKey&&titleKey.includes(codeKey))||(yearKey&&titleKey.includes(yearKey));
-      const reusableLicense=/(public domain|cc0|cc-zero|cc by(?:-sa|-nd)?(?:\\s|$)|cc-by(?:-sa|-nd)?(?:\\s|$))/i.test(licenseKey)
-        &&!/(non.?commercial|\\bNC\\b)/i.test(licenseKey);
+      const reusableLicense=/(public domain|cc0|cc-zero|cc by(?:-sa|-nd)?(?:\s|$)|cc-by(?:-sa|-nd)?(?:\s|$))/i.test(licenseKey)
+        &&!/(non.?commercial|\bNC\b)/i.test(licenseKey);
       return modelMatch&&contextMatch&&(info?.thumburl||info?.url)&&info?.descriptionurl
         &&(meta.Artist?.value||meta.Credit?.value)&&reusableLicense;
     }).sort((a,b)=>{
