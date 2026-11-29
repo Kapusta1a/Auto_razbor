@@ -5,12 +5,30 @@ const params = new URLSearchParams(location.search);
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = value => { try { const u=new URL(String(value||""),location.href); return ["https:","http:"].includes(u.protocol)?u.href:"#"; } catch { return "#"; } };
 
+async function applyCatalogEnrichment(target) {
+  try {
+    const response = await fetch("./catalog.enrichment.json?v=20261129");
+    if (!response.ok) return target;
+    const enrichment = await response.json();
+    const patches = new Map((enrichment.generations || []).map(item => [item.id, item]));
+    for (const brand of target.brands || []) {
+      for (const model of brand.models || []) {
+        for (const generation of model.generations || []) {
+          const patch = patches.get(generation.id);
+          if (patch) Object.assign(generation, patch);
+        }
+      }
+    }
+  } catch { /* Optional enrichment: keep the base catalog available. */ }
+  return target;
+}
+
 async function start() {
   try {
     let response = await fetch("/api/catalog");
     if (!response.ok) response = await fetch("./catalog.json");
     if (!response.ok) throw new Error("catalog");
-    const catalog = await response.json();
+    const catalog = await applyCatalogEnrichment(await response.json());
     const brand = catalog.brands.find(x=>x.id===params.get("brand"));
     const model = brand?.models.find(x=>x.id===params.get("model"));
     const gen = model?.generations.find(x=>x.id===params.get("generation"));
