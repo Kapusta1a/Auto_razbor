@@ -102,25 +102,44 @@ function allModels() {
 function renderBrands(filter = $("search").value) {
   if (brandLogoObserver) brandLogoObserver.disconnect();
   const q = filter.trim().toLocaleLowerCase("ru");
+  const modelMatchesFor = brand => q ? brand.models.filter(model => {
+    const haystack = [model.name, ...model.generations.flatMap(gen => [gen.code, gen.years, ...(gen.markets || [])])]
+      .join(" ").toLocaleLowerCase("ru");
+    return haystack.includes(q);
+  }) : [];
   const matches = catalog.brands.filter(brand => {
     const haystack = [brand.name, brand.country, ...brand.models.flatMap(model =>
       [model.name, ...model.generations.flatMap(gen => [gen.code, gen.years, ...(gen.markets || [])])]
     )].join(" ").toLocaleLowerCase("ru");
     return haystack.includes(q);
   });
-  $("catalog").innerHTML = matches.map(brand => `
+  const matchedModelCount = matches.reduce((sum, brand) => sum + modelMatchesFor(brand).length, 0);
+  const totals = catalog.brands.reduce((sum, brand) => {
+    sum.models += brand.models.length;
+    sum.generations += brand.models.reduce((count, model) => count + model.generations.length, 0);
+    return sum;
+  }, {models:0,generations:0});
+  $("catalog").innerHTML = matches.map(brand => {
+    const modelMatches = modelMatchesFor(brand);
+    const matchLine = modelMatches.length
+      ? `<small class="model-years">Совпадения: ${modelMatches.slice(0, 3).map(model => escapeHtml(model.name)).join(", ")}${modelMatches.length > 3 ? " +" + (modelMatches.length - 3) : ""}</small>`
+      : "";
+    return `
     <button class="brand-card" data-brand="${escapeHtml(brand.id)}">
       <span class="brand-monogram">${escapeHtml(monogram(brand.name))}</span>
-      <span class="card-copy"><b>${escapeHtml(brand.name)}</b><small>${brand.models.length} моделей · ${escapeHtml(brand.country)}</small></span>
+      <span class="card-copy"><b>${escapeHtml(brand.name)}</b><small>${brand.models.length} моделей · ${escapeHtml(brand.country)}</small>${matchLine}</span>
       <span class="card-arrow">↗</span>
-    </button>`).join("") || '<p class="loading">Ничего не найдено. Попробуйте другую марку, модель или код поколения.</p>';
-    $("catalog").querySelectorAll("[data-brand]").forEach((btn, index) => {
+    </button>`;
+  }).join("") || '<p class="loading">Ничего не найдено. Попробуйте другую марку, модель или код поколения.</p>';
+  $("catalog").querySelectorAll("[data-brand]").forEach((btn, index) => {
     btn.addEventListener("click", () => showBrand(btn.dataset.brand));
     const brand = catalog.brands.find(item => item.id === btn.dataset.brand);
     if (brand && brandLogoObserver) brandLogoObserver.observe(btn);
     else if (brand && index < 12) loadLogoIntoCard(btn, brand);
   });
-  $("count").textContent = q ? `${matches.length} марок найдено` : `${catalog.brands.length} марок`;
+  $("count").textContent = q
+    ? `${matches.length} марок · ${matchedModelCount} совпадений по моделям`
+    : `${catalog.brands.length} марок · ${totals.models} моделей · ${totals.generations} поколений`;
 }
 
 function showBrand(id) {
