@@ -2,6 +2,7 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import pg from "pg";
 import { fileURLToPath } from "node:url";
 import { normalizeNhtsaVinResult } from "./lib/nhtsa-specs.mjs";
 
@@ -12,6 +13,11 @@ const PUBLIC_URL = (process.env.RENDER_EXTERNAL_URL || "").replace(/\/$/, "");
 const WEBAPP_URL = process.env.WEBAPP_URL || PUBLIC_URL;
 const WEBHOOK_SECRET = process.env.TELEGRAM_WEBHOOK_SECRET || "";
 const MAX_AGE = Number(process.env.INIT_DATA_MAX_AGE || 86400);
+const DATABASE_URL = process.env.DATABASE_URL || "";
+const PRO_PRICE_STARS = Math.max(1, Math.min(100000, Number.parseInt(process.env.PRO_PRICE_STARS || "100", 10) || 100));
+const PRO_SUBSCRIPTION_PERIOD = 30 * 24 * 60 * 60;
+const db = DATABASE_URL ? new pg.Pool({ connectionString: DATABASE_URL, ssl: DATABASE_URL.includes("localhost") ? false : { rejectUnauthorized: false } }) : null;
+let paymentSchemaPromise = null;
 
 function stripTrailingSlashes(value) {
   let result = String(value || "").trim();
@@ -170,6 +176,15 @@ function summarizeAutoRuBreadcrumbs(data) {
   };
 }
 
+function stripPremiumContent(catalog) {
+  for (const brand of catalog.brands || []) {
+    for (const model of brand.models || []) {
+      for (const generation of model.generations || []) delete generation.premiumContent;
+    }
+  }
+  return catalog;
+}
+
 async function loadCatalogFromDisk() {
   const seedPath = path.resolve(ROOT, "data/catalog.seed.json");
   const target = path.resolve(process.env.CATALOG_FILE || seedPath);
@@ -257,13 +272,152 @@ async function telegram(method, payload) {
   if (!response.ok || !result.ok) throw new Error(result.description || `Telegram API error: ${method}`);
   return result.result;
 }
+ 
+async function ensurePaymentsSchema() {
+  if (!db) throw new Error("Платёжная база не настроена: добавьте DATABASE_URL в Render");
+  if (!paymentSchemaPromise) {
+    paymentSchemaPromise = db.query(`
+      CREATE TABLE IF NOT EXISTS arpro_subscriptions (
+        user_id BIGINT PRIMARY KEY,
+        expires_at TIMESTAMPTZ NOT NULL,
+        last_payment_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+        last_charge_id TEXT NOT NULL,
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+      );
+      CREATE TABLE IF NOT EXISTS arpro_payments (
+        charge_id TEXT PRIMARY KEY,
+        user_id BIGINT NOT NULL,
+        amount_stars INTEGER NOT NULL,
+        currency TEXT NOT NULL,
+        invoice_payload TEXT NOT NULL,
+        subscription_until TIMESTAMPTZ,
+        is_recurring BOOLEAN NOT NULL DEFAULT FALSE,
+        is_first_recurring BOOLEAN NOT NULL DEFAULT FALSE,
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+      );
+      CREATE INDEX IF NOT EXISTS arpro_payments_user_id_idx ON arpro_payments(user_id);
+    `);
+  }
+  await paymentSchemaPromise;
+}
+
+function createProPayload(userId, amount) {
+  const base = `arpro1:${userId}:${amount}:${crypto.randomBytes(12).toString("hex")}`;
+  const signature = crypto.createHmac("sha256", BOT_TOKEN).update(base).digest("hex");
+  return `${base}:${signature}`;
+}
+
+function verifyProPayload(payload, userId, amount) {
+  if (typeof payload !== "string") return false;
+  const match = payload.match(/^arpro1:(\\d+):(\\d+):([a-f0-9]{24}):([a-f0-9]{64})$/);
+  if (!match || match[1] !== String(userId) || Number(match[2]) !== Number(amount)) return false;
+  const base = payload.split(":").slice(0, 4).join(":");
+  const expected = crypto.createHmac("sha256", BOT_TOKEN).update(base).digest();
+  const actual = Buffer.from(match[4], "hex");
+  return actual.length === expected.length && crypto.timingSafeEqual(actual, expected);
+}
+
+async function getProStatus(userId) {
+  await ensurePaymentsSchema();
+  const result = await db.query("SELECT expires_at FROM arpro_subscriptions WHERE user_id = $1", [String(userId)]);
+  const expiresAt = result.rows[0]?.expires_at || null;
+  const active = Boolean(expiresAt && new Date(expiresAt).getTime() > Date.now());
+  return { active, expiresAt: expiresAt ? new Date(expiresAt).toISOString() : null, priceStars: PRO_PRICE_STARS, periodDays: 30 };
+}
+
+async function saveSuccessfulProPayment(message) {
+  const payment = message?.successful_payment;
+  const userId = message?.from?.id;
+  if (!payment || !Number.isSafeInteger(userId)) return false;
+  if (payment.currency !== "XTR" || !verifyProPayload(payment.invoice_payload, userId, payment.total_amount)) {
+    console.error("Rejected unverified AUTO_RAZBOR PRO payment update", { userId, currency: payment.currency });
+    return false;
+  }
+  const chargeId = String(payment.telegram_payment_charge_id || "");
+  if (!chargeId) throw new Error("Telegram payment is missing telegram_payment_charge_id");
+  await ensurePaymentsSchema();
+  const expirySeconds = Number(payment.subscription_expiration_date);
+  const expiresAt = Number.isFinite(expirySeconds) && expirySeconds > 0
+    ? new Date(expirySeconds * 1000)
+    : new Date(Date.now() + PRO_SUBSCRIPTION_PERIOD * 1000);
+  const client = await db.connect();
+  let inserted = false;
+  try {
+    await client.query("BEGIN");
+    const paymentInsert = await client.query(
+      `INSERT INTO arpro_payments
+        (charge_id, user_id, amount_stars, currency, invoice_payload, subscription_until, is_recurring, is_first_recurring)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8)
+       ON CONFLICT (charge_id) DO NOTHING
+       RETURNING charge_id`,
+      [chargeId, String(userId), payment.total_amount, payment.currency, payment.invoice_payload, expiresAt,
+        Boolean(payment.is_recurring), Boolean(payment.is_first_recurring)]
+    );
+    inserted = paymentInsert.rowCount > 0;
+    if (inserted) {
+      await client.query(
+        `INSERT INTO arpro_subscriptions (user_id, expires_at, last_payment_at, last_charge_id, updated_at)
+         VALUES ($1,$2,NOW(),$3,NOW())
+         ON CONFLICT (user_id) DO UPDATE SET
+           expires_at = GREATEST(arpro_subscriptions.expires_at, EXCLUDED.expires_at),
+           last_payment_at = NOW(),
+           last_charge_id = EXCLUDED.last_charge_id,
+           updated_at = NOW()`,
+        [String(userId), expiresAt, chargeId]
+      );
+    }
+    await client.query("COMMIT");
+  } catch (error) {
+    await client.query("ROLLBACK");
+    throw error;
+  } finally {
+    client.release();
+  }
+  if (inserted && message.chat?.id) {
+    await telegram("sendMessage", {
+      chat_id: message.chat.id,
+      text: "⭐ Оплата AUTO_RAZBOR PRO получена! Доступ к экспертным разборам активирован. Приятного пользования!"
+    });
+  }
+  return inserted;
+}
+
+async function answerProPreCheckout(query) {
+  let ok = false;
+  let errorMessage = "Не удалось проверить подписку. Попробуйте позже.";
+  try {
+    if (query.currency === "XTR" && verifyProPayload(query.invoice_payload, query.from?.id, query.total_amount)) {
+      await ensurePaymentsSchema();
+      ok = true;
+    } else {
+      errorMessage = "Счёт AUTO_RAZBOR PRO недействителен.";
+    }
+  } catch (error) {
+    errorMessage = "Оплата временно недоступна. Попробуйте позже.";
+    console.error("PRO pre-checkout validation failed:", error.message);
+  }
+  await telegram("answerPreCheckoutQuery", {
+    pre_checkout_query_id: query.id,
+    ok,
+    ...(!ok ? { error_message: errorMessage } : {})
+  });
+}
+
 
 async function handleWebhook(req, res) {
   if (!WEBHOOK_SECRET || req.headers["x-telegram-bot-api-secret-token"] !== WEBHOOK_SECRET) {
     return json(res, 403, { ok: false });
   }
   const update = JSON.parse(await readBody(req));
+  if (update.pre_checkout_query) {
+    await answerProPreCheckout(update.pre_checkout_query);
+    return json(res, 200, { ok: true });
+  }
   const message = update.message;
+  if (message?.successful_payment) {
+    await saveSuccessfulProPayment(message);
+    return json(res, 200, { ok: true });
+  }
   const chatId = message?.chat?.id;
   const text = message?.text || "";
   if (chatId && /^\/start(?:\s|$)/.test(text)) {
@@ -422,6 +576,48 @@ const server = http.createServer(async (req, res) => {
       const body = JSON.parse(await readBody(req, 12 * 1024 * 1024));
       await saveAdminCatalog(body);
       return json(res, 200, { ok: true, brands: body.brands.length });
+    }
+    if (req.method === "GET" && url.pathname === "/api/telegram/pro/config") {
+      return json(res, 200, { priceStars: PRO_PRICE_STARS, periodDays: 30, currency: "XTR" });
+    }
+    if (req.method === "POST" && url.pathname === "/api/telegram/pro/status") {
+      const body = JSON.parse(await readBody(req, 32 * 1024));
+      const user = validateInitData(body.initData);
+      if (!user) return json(res, 401, { error: "Откройте AUTO_RAZBOR через Telegram" });
+      return json(res, 200, await getProStatus(user.id));
+    }
+    if (req.method === "POST" && url.pathname === "/api/telegram/pro/invoice") {
+      const body = JSON.parse(await readBody(req, 32 * 1024));
+      const user = validateInitData(body.initData);
+      if (!user) return json(res, 401, { error: "Откройте AUTO_RAZBOR через Telegram" });
+      await ensurePaymentsSchema();
+      const payload = createProPayload(user.id, PRO_PRICE_STARS);
+      const invoiceUrl = await telegram("createInvoiceLink", {
+        title: "AUTO_RAZBOR PRO",
+        description: "Полный доступ к экспертным разборам автомобилей на 30 дней. Подписка автоматически продлевается раз в месяц; её можно отменить в настройках Telegram.",
+        payload,
+        currency: "XTR",
+        prices: [{ label: "AUTO_RAZBOR PRO · 30 дней", amount: PRO_PRICE_STARS }],
+        subscription_period: PRO_SUBSCRIPTION_PERIOD
+      });
+      return json(res, 200, { invoiceUrl, priceStars: PRO_PRICE_STARS, periodDays: 30 });
+    }
+    if (req.method === "POST" && url.pathname === "/api/telegram/pro/generation") {
+      const body = JSON.parse(await readBody(req, 32 * 1024));
+      const user = validateInitData(body.initData);
+      if (!user) return json(res, 401, { error: "Откройте AUTO_RAZBOR через Telegram" });
+      const status = await getProStatus(user.id);
+      if (!status.active) return json(res, 403, { error: "Активная подписка PRO не найдена" });
+      const generationId = String(body.generationId || "");
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(generationId)) return json(res, 400, { error: "Неверный ID поколения" });
+      const catalog = await loadCatalogFromDisk();
+      for (const brand of catalog.brands || []) {
+        for (const model of brand.models || []) {
+          const generation = (model.generations || []).find(item => item.id === generationId);
+          if (generation) return json(res, 200, { premiumContent: generation.premiumContent || {}, expiresAt: status.expiresAt });
+        }
+      }
+      return json(res, 404, { error: "Поколение не найдено" });
     }
     if (req.method === "POST" && url.pathname === "/api/telegram/auth") {
       const body = JSON.parse(await readBody(req, 32 * 1024));
