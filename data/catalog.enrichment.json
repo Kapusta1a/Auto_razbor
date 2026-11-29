@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "note": "Проверенные дополнения к поколениям. Этот файл накладывается на catalog.seed.json при загрузке, чтобы не переписывать большой синхронизируемый каталог.",
+  "generations": [
+    {
+      "id": "toyota-camry-xv40",
+      "markets": [
+        "Япония",
+        "США"
+      ],
+      "specifications": [
+        {
+          "market": "Япония",
+          "variant": "2.4G, седан, 2WD, 2006 (ACV40)",
+          "engine": "2AZ-FE, рядный 4-цилиндровый DOHC",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин",
+          "power": "167 PS (123 кВт) при 6 000 об/мин",
+          "transmission": "5-ступенчатый автомат (для 2WD; версия 4WD имела отдельную 4AT)",
+          "drivetrain": "Передний привод (FF)",
+          "length": "4 815 мм",
+          "width": "1 820 мм",
+          "height": "1 470 мм",
+          "wheelbase": "2 775 мм",
+          "curbWeight": "1 500 кг",
+          "source": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60002185/index.html",
+          "sourceLabel": "Toyota Motor Corporation — архив Camry ACV40, японская комплектация G, 30.01.2006"
+        },
+        {
+          "market": "США",
+          "variant": "2.4 бензин, седан, 5AT, модельный год 2007",
+          "engine": "2AZ-FE, рядный 4-цилиндровый VVT-i",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин",
+          "power": "158 hp при 6 000 об/мин",
+          "torque": "219 Н·м при 4 000 об/мин",
+          "transmission": "5-ступенчатый автомат",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "9,8 л/100 км (24 mpg, цикл EPA)",
+          "fuelConsumptionHighway": "7,1 л/100 км (33 mpg, цикл EPA)",
+          "length": "4 805 мм",
+          "width": "1 820 мм",
+          "height": "1 460 мм",
+          "wheelbase": "2 775 мм",
+          "source": "https://global.toyota/en/newsroom/corporate/25616832.html",
+          "sourceLabel": "Toyota Motor Corporation — официальный пресс-релиз Camry 2007, США",
+          "secondarySource": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2007-camry.pdf",
+          "secondarySourceLabel": "Руководство владельца Toyota Camry 2007 — идентификация двигателей и сервисные спецификации"
+        },
+        {
+          "market": "США",
+          "variant": "3.5 V6 бензин, седан, 6AT, модельный год 2007",
+          "engine": "2GR-FE, V6 DOHC Dual VVT-i",
+          "displacement": "3 456 см³",
+          "fuel": "Бензин",
+          "power": "268 hp при 6 200 об/мин",
+          "torque": "337 Н·м при 4 700 об/мин",
+          "transmission": "6-ступенчатый автомат",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "10,7 л/100 км (22 mpg, цикл EPA)",
+          "fuelConsumptionHighway": "7,6 л/100 км (31 mpg, цикл EPA)",
+          "length": "4 805 мм",
+          "width": "1 820 мм",
+          "height": "1 460 мм",
+          "wheelbase": "2 775 мм",
+          "source": "https://global.toyota/en/newsroom/corporate/25616832.html",
+          "sourceLabel": "Toyota Motor Corporation — официальный пресс-релиз Camry 2007, США",
+          "secondarySource": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2007-camry.pdf",
+          "secondarySourceLabel": "Руководство владельца Toyota Camry 2007 — идентификация двигателей и сервисные спецификации"
+        },
+        {
+          "market": "США",
+          "variant": "2.4 Hybrid, седан, модельный год 2007",
+          "engine": "2AZ-FXE, рядный 4-цилиндровый Atkinson + электромотор",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин + электротяга",
+          "power": "147 hp (ДВС); 192 hp — суммарная мощность системы",
+          "torque": "187 Н·м (ДВС); 270 Н·м (электромотор)",
+          "transmission": "Hybrid Synergy Drive, гибридная трансмиссия",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "5,5 л/100 км (43 mpg, цикл EPA)",
+          "fuelConsumptionHighway": "6,4 л/100 км (37 mpg, цикл EPA)",
+          "length": "4 805 мм",
+          "width": "1 820 мм",
+          "height": "1 460 мм",
+          "wheelbase": "2 775 мм",
+          "source": "https://global.toyota/en/newsroom/corporate/25616832.html",
+          "sourceLabel": "Toyota Motor Corporation — официальный пресс-релиз Camry Hybrid 2007, США"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Toyota_Camry_%28XV40%29_Washington_DC_Metro_Area%2C_USA_%286%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_(XV40)_Washington_DC_Metro_Area,_USA_(6).jpg",
+          "author": "OWS Photography",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "Toyota Camry XV40, США, фотография 2025 года"
+        }
+      ],
+      "researchUrl": "https://global.toyota/en/newsroom/corporate/25616832.html",
+      "researchStatus": "partially-sourced"
+    },
+    {
+      "id": "toyota-camry-xv50",
+      "markets": [
+        "США",
+        "Япония"
+      ],
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "2.5 бензин, седан, 6AT, модельный год 2012 (L/LE/SE/XLE)",
+          "engine": "2AR-FE, рядный 4-цилиндровый DOHC Dual VVT-i",
+          "displacement": "2 494 см³",
+          "fuel": "Неэтилированный бензин",
+          "power": "178 hp при 6 000 об/мин",
+          "torque": "230 Н·м (170 lb-ft) при 4 100 об/мин",
+          "transmission": "6-ступенчатый автомат ECT-i",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "9,4 л/100 км (25 mpg, цикл EPA)",
+          "fuelConsumptionHighway": "6,7 л/100 км (35 mpg, цикл EPA)",
+          "fuelConsumptionCombined": "8,4 л/100 км (28 mpg, цикл EPA)",
+          "length": "4 806 мм (189,2 дюйма)",
+          "width": "1 821 мм (71,7 дюйма)",
+          "height": "1 471 мм (57,9 дюйма)",
+          "wheelbase": "2 776 мм (109,3 дюйма)",
+          "fuelTank": "64,35 л",
+          "source": "https://pressroom.toyota.com/toyota-pricing-all-new-2012-camry-camry-hybrid/",
+          "sourceLabel": "Toyota Motor Sales USA — Camry 2012, 2.5L 2AR / 6AT, мощность и EPA",
+          "secondarySource": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2012-camry.pdf",
+          "secondarySourceLabel": "Руководство владельца Toyota Camry 2012 — 2AR-FE, 2 494 см³ и бак 64,35 л",
+          "tertiarySource": "https://global.toyota/en/newsroom/toyota/25536138.html",
+          "tertiarySourceLabel": "Toyota Motor Corporation — характеристики Camry 2012 для рынка США, габариты и привод"
+        },
+        {
+          "market": "США",
+          "variant": "3.5 V6 бензин, седан, 6AT, модельный год 2012 (SE/XLE)",
+          "engine": "2GR-FE, V6 DOHC Dual VVT-i",
+          "displacement": "3 456 см³",
+          "fuel": "Неэтилированный бензин",
+          "power": "268 hp при 6 200 об/мин",
+          "torque": "336 Н·м (248 lb-ft) при 4 700 об/мин",
+          "transmission": "6-ступенчатый автомат ECT-i",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "11,2 л/100 км (21 mpg, цикл EPA)",
+          "fuelConsumptionHighway": "7,8 л/100 км (30 mpg, цикл EPA)",
+          "fuelConsumptionCombined": "9,4 л/100 км (25 mpg, цикл EPA)",
+          "length": "4 806 мм (189,2 дюйма)",
+          "width": "1 821 мм (71,7 дюйма)",
+          "height": "1 471 мм (57,9 дюйма)",
+          "wheelbase": "2 776 мм (109,3 дюйма)",
+          "fuelTank": "64,35 л",
+          "source": "https://pressroom.toyota.com/toyota-pricing-all-new-2012-camry-camry-hybrid/",
+          "sourceLabel": "Toyota Motor Sales USA — Camry 2012, 3.5 V6 2GR / 6AT, мощность и EPA",
+          "secondarySource": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2012-camry.pdf",
+          "secondarySourceLabel": "Руководство владельца Toyota Camry 2012 — 2GR-FE, 3 456 см³ и бак 64,35 л",
+          "tertiarySource": "https://global.toyota/en/newsroom/toyota/25536138.html",
+          "tertiarySourceLabel": "Toyota Motor Corporation — характеристики Camry 2012 для рынка США, габариты и привод"
+        },
+        {
+          "market": "Япония",
+          "variant": "2.5 Hybrid, седан, 2WD, модельный год 2012",
+          "engine": "2AR-FXE, рядный 4-цилиндровый Atkinson + электромотор",
+          "displacement": "2 493 см³",
+          "fuel": "Бензин + электротяга",
+          "power": "160 PS (ДВС); 205 PS — суммарная мощность системы",
+          "torque": "213 Н·м (ДВС); 270 Н·м (электромотор)",
+          "transmission": "Toyota Hybrid System II (THS II) с редуктором",
+          "drivetrain": "Передний привод (FF)",
+          "fuelConsumptionCombined": "26,5 км/л (японский цикл 10·15); 23,4 км/л (JC08)",
+          "bootVolume": "440 л (VDA)",
+          "source": "https://global.toyota/en/newsroom/toyota/25092969.html",
+          "sourceLabel": "Toyota Motor Corporation — официальный запуск Camry Hybrid для Японии, 05.09.2011"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Toyota_Camry_XV-50_in_Russian_Federation_%28Rear%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_XV-50_in_Russian_Federation_(Rear).jpg",
+          "author": "SSE4",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": "Toyota Camry XV50, Россия, 2011, вид сзади"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Toyota_Camry_%28XV50%29_%28front%29%2C_Jakarta.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_(XV50)_(front),_Jakarta.jpg",
+          "author": "Sabung.hamster",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": "Toyota Camry XV50 2.5 G, Джакарта, Индонезия, 2014"
+        }
+      ],
+      "researchUrl": "https://global.toyota/en/newsroom/toyota/25536138.html",
+      "researchStatus": "partially-sourced"
+    }
+  ]
+}
