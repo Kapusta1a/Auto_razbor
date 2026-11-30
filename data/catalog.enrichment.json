@@ -194,6 +194,62 @@
       ],
       "researchUrl": "https://global.toyota/en/newsroom/toyota/25536138.html",
       "researchStatus": "partially-sourced"
+    },
+    {
+      "id": "toyota-camry-xv30",
+      "markets": [
+        "Япония"
+      ],
+      "specifications": [
+        {
+          "market": "Япония",
+          "variant": "2.4G, седан, 2WD, 2001 (ACV30)",
+          "engine": "2AZ-FE, рядный 4-цилиндровый DOHC VVT-i",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин",
+          "power": "159 PS (117 кВт) при 5 600 об/мин",
+          "torque": "220 Н·м при 4 000 об/мин",
+          "transmission": "4-ступенчатый автомат SuperECT",
+          "drivetrain": "Передний привод (FF)",
+          "fuelConsumptionCombined": "11,0 км/л (японский цикл 10·15)",
+          "length": "4 815 мм",
+          "width": "1 795 мм",
+          "height": "1 490 мм",
+          "wheelbase": "2 720 мм",
+          "curbWeight": "1 420 кг",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60002178/index.html",
+          "sourceLabel": "Toyota Motor Corporation — архив Camry ACV30, 2.4G 2WD, 27.09.2001",
+          "secondarySource": "https://global.toyota/jp/newsroom/toyota/21790110.html",
+          "secondarySourceLabel": "Toyota Motor Corporation — официальный пресс-релиз запуска Camry 2001: 2AZ-FE, 220 Н·м, SuperECT и расход 10·15"
+        },
+        {
+          "market": "Япония",
+          "variant": "2.4G, седан, 4WD, 2001 (ACV35)",
+          "engine": "2AZ-FE, рядный 4-цилиндровый DOHC VVT-i",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин",
+          "power": "159 PS (117 кВт) при 5 600 об/мин",
+          "torque": "220 Н·м при 4 000 об/мин",
+          "transmission": "4-ступенчатый автомат SuperECT",
+          "drivetrain": "Полный привод (4WD)",
+          "fuelConsumptionCombined": "10,2 км/л (японский цикл 10·15)",
+          "length": "4 815 мм",
+          "width": "1 795 мм",
+          "height": "1 500 мм",
+          "wheelbase": "2 720 мм",
+          "curbWeight": "1 520 кг",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60002178/index.html",
+          "sourceLabel": "Toyota Motor Corporation — архив Camry ACV35, 2.4G 4WD, 27.09.2001",
+          "secondarySource": "https://global.toyota/jp/newsroom/toyota/21790110.html",
+          "secondarySourceLabel": "Toyota Motor Corporation — официальный пресс-релиз запуска Camry 2001: 2AZ-FE, 220 Н·м, SuperECT и расход 10·15"
+        }
+      ],
+      "researchUrl": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60002178/index.html",
+      "researchStatus": "partially-sourced"
     }
   ]
 }
