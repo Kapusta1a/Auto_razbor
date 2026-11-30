@@ -39,6 +39,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Install server dependencies
+        run: npm install --no-package-lock --ignore-scripts
       - name: Test NHTSA importer
         run: npm run test:nhtsa
       - name: Test NHTSA VIN specification mapping
