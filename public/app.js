@@ -564,6 +564,7 @@ function activateMainTab(tab) {
     return;
   }
   if (tab === "news") { window.location.href = "./news.html"; return; }
+  if (tab === "video") { window.location.href = "./video.html"; return; }
   const section = upcomingTabs[tab];
   if (section) {
     $("comingSoonTitle").textContent = section.title;
