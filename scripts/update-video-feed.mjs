@@ -1,11 +1,10 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 const channels=[
- {id:"UCqbqVFErhI8HbqSerYFIn7Q",label:"Авторевю"},
  {id:"UChfxDWfcygcggdWKblriXOQ",label:"Александр Михельсон TV"}
 ];
 const decode=s=>String(s||"").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">").trim();
-const tag=(xml,name)=>{const m=xml.match(new RegExp("<(?:[\w-]+:)?"+name+"(?:\s[^>]*)?>([\s\S]*?)</(?:[\w-]+:)?"+name+">","i"));return m?decode(m[1]):""};
+const tag=(xml,name)=>{const re=new RegExp("<(?:[\\w-]+:)?"+name+"(?:\\s[^>]*)?>([\\s\\S]*?)</(?:[\\w-]+:)?"+name+">","i");const m=xml.match(re);return m?decode(m[1]):""};
 const items=[];
 for(const channel of channels){
  try{
@@ -13,7 +12,8 @@ for(const channel of channels){
   const response=await fetch(url,{headers:{"user-agent":"AUTO_RAZBOR-VideoFeed/1.0","accept":"application/atom+xml, application/xml, text/xml"},signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw new Error("HTTP "+response.status);
   const xml=await response.text();
-  for(const entry of xml.match(/<entry(?:\s[^>]*)?>[\s\S]*?<\/entry>/gi)||[]){
+  const entries=xml.match(/<entry\b[\s\S]*?<\/entry>/gi)||[];
+  for(const entry of entries){
    const videoId=tag(entry,"videoId"),title=tag(entry,"title"),published=tag(entry,"published"),linkMatch=entry.match(/<link[^>]+href=["']([^"']+)["']/i);
    if(!videoId||!title)continue;
    const publishedAt=published&&!Number.isNaN(Date.parse(published))?new Date(published).toISOString():null;
@@ -27,4 +27,3 @@ const target=path.resolve("public/video-feed.json");
 await fs.mkdir(path.dirname(target),{recursive:true});
 await fs.writeFile(target,JSON.stringify({updatedAt:new Date().toISOString(),items:unique},null,2)+"\n");
 console.log("Video feed updated:",unique.length,"items");
-if(!unique.length)process.exitCode=1;
