@@ -250,6 +250,60 @@
       ],
       "researchUrl": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60002178/index.html",
       "researchStatus": "partially-sourced"
+    },
+    {
+      "id": "vw-golf-mk8",
+      "markets": [
+        "Германия"
+      ],
+      "specifications": [
+        {
+          "market": "Германия",
+          "variant": "1.5 TSI 110 кВт / 150 PS, 6-ступенчатая механика MQ200, хэтчбек, стартовая спецификация 2019/2020",
+          "engine": "1.5 TSI EA211 evo, рядный 4-цилиндровый турбобензиновый, ACT",
+          "displacement": "1 498 см³",
+          "fuel": "Бензин",
+          "power": "150 PS (110 кВт) при 5 000–6 000 об/мин",
+          "torque": "250 Н·м при 1 500–3 500 об/мин",
+          "transmission": "6-ступенчатая механика MQ200",
+          "acceleration": "8,5 с (0–100 км/ч)",
+          "topSpeed": "224 км/ч",
+          "bootVolume": "380–1 237 л (сиденья подняты / сложены)",
+          "length": "4 284 мм",
+          "width": "1 789 мм",
+          "height": "1 456 мм",
+          "wheelbase": "2 636 мм",
+          "seats": "5",
+          "source": "https://www.volkswagen-newsroom.com/en/the-new-golf-international-vehicle-presentation-5609/download",
+          "sourceLabel": "Volkswagen AG — The new Golf, International vehicle presentation, ноябрь 2019: привод 1.5 TSI, динамика и технические данные, стр. 26 и 42",
+          "secondarySource": "https://www.volkswagen-newsroom.com/en/press-releases/the-compact-all-rounder-tsi-evo-engine-with-a-capacity-of-10-and-15-litres-6695",
+          "secondarySourceLabel": "Volkswagen Communications — семейство бензиновых двигателей TSI evo 1.0/1.5 л, 08.12.2020"
+        },
+        {
+          "market": "Германия",
+          "variant": "1.5 eTSI 110 кВт / 150 PS, 7-ступенчатая DSG DQ200, 48V mild-hybrid, хэтчбек, стартовая спецификация 2019/2020",
+          "engine": "1.5 TSI EA211 evo, рядный 4-цилиндровый турбобензиновый + 48-вольтовая система mild-hybrid",
+          "displacement": "1 498 см³",
+          "fuel": "Бензин, мягкий гибрид 48 В",
+          "power": "150 PS (110 кВт) при 5 000–6 000 об/мин",
+          "torque": "250 Н·м при 1 500–3 500 об/мин",
+          "transmission": "7-ступенчатая DSG DQ200",
+          "acceleration": "8,5 с (0–100 км/ч)",
+          "topSpeed": "224 км/ч",
+          "bootVolume": "380–1 237 л (сиденья подняты / сложены)",
+          "length": "4 284 мм",
+          "width": "1 789 мм",
+          "height": "1 456 мм",
+          "wheelbase": "2 636 мм",
+          "seats": "5",
+          "source": "https://www.volkswagen-newsroom.com/en/the-new-golf-international-vehicle-presentation-5609/download",
+          "sourceLabel": "Volkswagen AG — The new Golf, International vehicle presentation, ноябрь 2019: eTSI 48 В, DSG, динамика и технические данные, стр. 26–27 и 42",
+          "secondarySource": "https://www.volkswagen-newsroom.com/en/press-releases/the-compact-all-rounder-tsi-evo-engine-with-a-capacity-of-10-and-15-litres-6695",
+          "secondarySourceLabel": "Volkswagen Communications — семейство TSI evo и 48-вольтовые eTSI, 08.12.2020"
+        }
+      ],
+      "researchUrl": "https://www.volkswagen-newsroom.com/en/the-new-golf-international-vehicle-presentation-5609/download",
+      "researchStatus": "partially-sourced"
     }
   ]
 }
