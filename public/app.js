@@ -543,9 +543,7 @@ init();
 
 const upcomingTabs = {
   news: {title:"Автомобильные новости",description:"Новинки автопрома, премьеры, рестайлинги, новые двигатели и новости автомобильного рынка — готовим для тебя."},
-  photos: {title:"Фотогалерея",description:"Красивые автомобильные фотографии, подборки, обои и снимки машин пользователей появятся здесь."},
-  video: {title:"Видео",description:"Обзоры, тест-драйвы, проекты владельцев и автомобильные видео появятся в этом разделе."},
-  events: {title:"Автособытия",description:"Выставки, встречи, концерты, дрифт и соревнования — скоро здесь появится календарь мероприятий."}
+  video: {title:"Видео",description:"Обзоры, тест-драйвы, проекты владельцев и автомобильные видео появятся в этом разделе."}
 };
 function activateMainTab(tab) {
   document.querySelectorAll("[data-main-tab]").forEach(button => button.classList.toggle("is-active", button.dataset.mainTab === tab));
