@@ -563,6 +563,7 @@ function activateMainTab(tab) {
     window.scrollTo({top:0,behavior:"smooth"});
     return;
   }
+  if (tab === "news") { window.location.href = "./news.html"; return; }
   const section = upcomingTabs[tab];
   if (section) {
     $("comingSoonTitle").textContent = section.title;
