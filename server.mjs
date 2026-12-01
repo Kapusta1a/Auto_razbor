@@ -238,10 +238,15 @@ async function readBody(req, limit = 1024 * 1024) {
 }
 
 function validateInitData(initData) {
-  if (!BOT_TOKEN || typeof initData !== "string" || !initData) return null;
+  const reject = reason => {
+    console.warn("Telegram initData rejected:", reason);
+    return null;
+  };
+  if (!BOT_TOKEN) return reject("BOT_TOKEN is missing");
+  if (typeof initData !== "string" || !initData) return reject("initData is empty");
   const params = new URLSearchParams(initData);
   const receivedHash = params.get("hash");
-  if (!receivedHash || !/^[a-f0-9]{64}$/i.test(receivedHash)) return null;
+  if (!receivedHash || !/^[a-f0-9]{64}$/i.test(receivedHash)) return reject("hash is missing or malformed");
   params.delete("hash");
   params.delete("signature");
   const dataCheckString = [...params.entries()]
@@ -251,15 +256,17 @@ function validateInitData(initData) {
   const secretKey = crypto.createHmac("sha256", "WebAppData").update(BOT_TOKEN).digest();
   const expected = crypto.createHmac("sha256", secretKey).update(dataCheckString).digest();
   const actual = Buffer.from(receivedHash, "hex");
-  if (actual.length !== expected.length || !crypto.timingSafeEqual(actual, expected)) return null;
+  if (actual.length !== expected.length || !crypto.timingSafeEqual(actual, expected)) return reject("hash mismatch; check that BOT_TOKEN belongs to the launching bot");
   const authDate = Number(params.get("auth_date"));
-  if (!Number.isFinite(authDate) || authDate > Date.now() / 1000 + 60 || Date.now() / 1000 - authDate > MAX_AGE) return null;
+  if (!Number.isFinite(authDate)) return reject("auth_date is invalid");
+  if (authDate > Date.now() / 1000 + 60) return reject("auth_date is in the future");
+  if (Date.now() / 1000 - authDate > MAX_AGE) return reject("initData has expired");
   try {
     const user = JSON.parse(params.get("user") || "null");
-    if (!user || !Number.isSafeInteger(user.id)) return null;
+    if (!user || !Number.isSafeInteger(user.id)) return reject("Telegram user is missing or invalid");
     return { id: user.id, first_name: user.first_name || "", username: user.username || null, auth_date: authDate };
   } catch {
-    return null;
+    return reject("user JSON is malformed");
   }
 }
 
