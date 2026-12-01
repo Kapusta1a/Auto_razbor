@@ -1,6 +1,8 @@
 name: Deploy AUTO_RAZBOR preview to GitHub Pages
 
 on:
+  schedule:
+    - cron: "17 */6 * * *"
   push:
     branches: [main]
     paths:
@@ -37,6 +39,8 @@ jobs:
           node-version: 20
       - name: Install backend dependencies
         run: npm install
+      - name: Refresh automotive news feed
+        run: npm run update:news
       - name: Validate backend and catalog
         run: |
           node --check server.mjs
@@ -50,7 +54,8 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp public/index.html public/style.css public/app.js public/config.js public/generation.html public/generation.js public/compare.html public/compare.js _site/
+          cp public/index.html public/style.css public/app.js public/config.js public/generation.html public/generation.js public/compare.html public/compare.js public/news.html public/news.js public/news.css _site/
+          cp data/news-feed.json _site/news-feed.json
           cp data/catalog.seed.json _site/catalog.json
           cp data/catalog.enrichment.json _site/catalog.enrichment.json
           touch _site/.nojekyll
