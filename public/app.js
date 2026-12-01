@@ -577,7 +577,7 @@ document.querySelectorAll("[data-main-tab]").forEach(button => {
 });
 const pageParams = new URLSearchParams(location.search);
 const requestedTab = pageParams.get("tab");
-if (requestedTab && ["catalog","photos","video","events","profile"].includes(requestedTab)) activateMainTab(requestedTab);
+if (requestedTab && ["catalog","video","profile"].includes(requestedTab)) activateMainTab(requestedTab);
 if (pageParams.get("openSubscriptions") === "1") {
   activateMainTab("profile");
   requestAnimationFrame(() => $("subscriptions")?.scrollIntoView({behavior:"smooth",block:"start"}));
