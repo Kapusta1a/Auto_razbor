@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -41,6 +41,15 @@ jobs:
         run: npm install
       - name: Refresh automotive news feed
         run: npm run update:news
+      - name: Commit refreshed news feed for Render
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/news-feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update automatic automotive news feed"
+            git push
+          fi
       - name: Validate backend and catalog
         run: |
           node --check server.mjs
@@ -55,7 +64,7 @@ jobs:
         run: |
           mkdir -p _site
           cp public/index.html public/style.css public/app.js public/config.js public/generation.html public/generation.js public/compare.html public/compare.js public/news.html public/news.js public/news.css _site/
-          cp data/news-feed.json _site/news-feed.json
+          cp public/news-feed.json _site/news-feed.json
           cp data/catalog.seed.json _site/catalog.json
           cp data/catalog.enrichment.json _site/catalog.enrichment.json
           touch _site/.nojekyll
