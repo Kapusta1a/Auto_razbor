@@ -1,12 +1,23 @@
 {
-  "updatedAt": "2026-12-01T20:07:48.678Z",
+  "updatedAt": "2026-12-01T20:08:15.966Z",
   "items": [
+    {
+      "id": "_oaHDI4v0LA",
+      "videoId": "_oaHDI4v0LA",
+      "title": "ПОЛТОРА ЧАСА БЕЗУМИЯ В НОВОЙ GTA 6! Я СХОЖУ С УМА ОТ ЭТОЙ ИГРЫ! (ПРОХОЖДЕНИЕ GTA VI #14)",
+      "url": "https://www.youtube.com/watch?v=_oaHDI4v0LA",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-12-01T19:04:27.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/_oaHDI4v0LA/hqdefault.jpg"
+    },
     {
       "id": "Big41jpXI4s",
       "videoId": "Big41jpXI4s",
       "title": "В новом гибриде BYD есть складывающийся руль и кресло-качалка, чтобы водитель мог отдохнуть в дороге",
       "url": "https://www.youtube.com/shorts/Big41jpXI4s",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-12-01T17:41:08.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Big41jpXI4s/hqdefault.jpg"
     },
@@ -16,6 +27,7 @@
       "title": "Знаешь, какие автомобильные пасхалки уже нашли в GTA VI? 😉",
       "url": "https://www.youtube.com/shorts/n0cmrtajxc8",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-12-01T17:35:10.000Z",
       "thumbnail": "https://i.ytimg.com/vi/n0cmrtajxc8/hqdefault.jpg"
     },
@@ -25,6 +37,7 @@
       "title": "Tenet T7 - отзывы владельцев",
       "url": "https://www.youtube.com/watch?v=geHFoAEr_jA",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-12-01T17:30:33.000Z",
       "thumbnail": "https://i.ytimg.com/vi/geHFoAEr_jA/hqdefault.jpg"
     },
@@ -34,6 +47,7 @@
       "title": "Главные автомобильные новости за минуту — погнали",
       "url": "https://www.youtube.com/shorts/iXT61hFWcZU",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-12-01T00:58:55.000Z",
       "thumbnail": "https://i.ytimg.com/vi/iXT61hFWcZU/hqdefault.jpg"
     },
@@ -43,8 +57,19 @@
       "title": "Это самое неудачное автовложение века: какой-то француз купил новый Volkswagen Golf в топе в 2005",
       "url": "https://www.youtube.com/shorts/P2nC7IOS670",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-12-01T00:58:31.000Z",
       "thumbnail": "https://i.ytimg.com/vi/P2nC7IOS670/hqdefault.jpg"
+    },
+    {
+      "id": "puVceSXEhXc",
+      "videoId": "puVceSXEhXc",
+      "title": "ЭЛИТНЫЕ ВЕЛИКИЕ ГОНКИ (со смазкой) БОРЬБА ДО ПОСЛЕДНЕГО ОЧКА! (MAJESTIC RP)",
+      "url": "https://www.youtube.com/watch?v=puVceSXEhXc",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-30T17:58:13.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/puVceSXEhXc/hqdefault.jpg"
     },
     {
       "id": "DoW5B442O34",
@@ -52,6 +77,7 @@
       "title": "Новый суперкар Audi Nuvolari построен на базе Lamborghini Temerario, но дороже «итальянца» на $300к",
       "url": "https://www.youtube.com/shorts/DoW5B442O34",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-30T16:04:53.000Z",
       "thumbnail": "https://i.ytimg.com/vi/DoW5B442O34/hqdefault.jpg"
     },
@@ -61,6 +87,7 @@
       "title": "Гибридный лифтбек Changan Qiyuan A06 внезапно ворвался в лидеры нашего авторынка. Что это за фрукт",
       "url": "https://www.youtube.com/shorts/gr_rkIXDEXY",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-30T16:00:23.000Z",
       "thumbnail": "https://i.ytimg.com/vi/gr_rkIXDEXY/hqdefault.jpg"
     },
@@ -70,8 +97,39 @@
       "title": "Ну вот и Mercedes-Benz подумывает закрыть несколько заводов в Германии",
       "url": "https://www.youtube.com/shorts/Xv1YTVs0dlg",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-30T15:42:49.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Xv1YTVs0dlg/hqdefault.jpg"
+    },
+    {
+      "id": "hXj0b7gvlDY",
+      "videoId": "hXj0b7gvlDY",
+      "title": "НОВАЯ ТАЧКА ДЛЯ ЛЮСИИ! ОГРАБЛЕНИЯ И УГОН ТАЧЕК! (ПРОХОЖДЕНИЕ GTA VI #13)",
+      "url": "https://www.youtube.com/watch?v=hXj0b7gvlDY",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-29T11:10:39.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/hXj0b7gvlDY/hqdefault.jpg"
+    },
+    {
+      "id": "851qwla5jyI",
+      "videoId": "851qwla5jyI",
+      "title": "НОМЕРОК БЛАТНОЙ ТРИ СЕМЕРОЧКИ! ПОТРАТИЛИ КУЧУ ДЕНЕГ НА НОМЕРА! (РОССИЯ ОНЛАЙН)",
+      "url": "https://www.youtube.com/watch?v=851qwla5jyI",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-28T18:30:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/851qwla5jyI/hqdefault.jpg"
+    },
+    {
+      "id": "PjMYjgxD3lY",
+      "videoId": "PjMYjgxD3lY",
+      "title": "ЖИЗНЬ С ЧИСТОГО ЛИСТА! ТЕПЕРЬ МЫ ЖИВЕМ В ДЕРЕВНЕ! (ПРОХОЖДЕНИЕ GTA VI #12)",
+      "url": "https://www.youtube.com/watch?v=PjMYjgxD3lY",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-28T17:01:18.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/PjMYjgxD3lY/hqdefault.jpg"
     },
     {
       "id": "iaKwE_h2P4I",
@@ -79,6 +137,7 @@
       "title": "Насколько популярны продающиеся у нас китайские автобренды на своей родине?",
       "url": "https://www.youtube.com/shorts/iaKwE_h2P4I",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-28T16:20:48.000Z",
       "thumbnail": "https://i.ytimg.com/vi/iaKwE_h2P4I/hqdefault.jpg"
     },
@@ -88,6 +147,7 @@
       "title": "В Японии есть целые склады с идеальными Nissan Skyline GT-R R34, на которых никто не ездит",
       "url": "https://www.youtube.com/shorts/FnBC9_dwAaw",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-27T16:25:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/FnBC9_dwAaw/hqdefault.jpg"
     },
@@ -97,8 +157,19 @@
       "title": "Хороший вариант для большой семьи? Вот что реальные владельцы рассказывают о Geely Okavango",
       "url": "https://www.youtube.com/shorts/V707qnB3hT8",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-27T16:24:55.000Z",
       "thumbnail": "https://i.ytimg.com/vi/V707qnB3hT8/hqdefault.jpg"
+    },
+    {
+      "id": "9Fyn_qD78iU",
+      "videoId": "9Fyn_qD78iU",
+      "title": "Я ПРОСТО В ШОКЕ! ЭТО ЛУЧШЕ ЛЮБОГО КИНО! КОНЕЦ ПЕРВОЙ ГЛАВЫ! (ПРОХОЖДЕНИЕ GTA VI #11)",
+      "url": "https://www.youtube.com/watch?v=9Fyn_qD78iU",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-27T11:00:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/9Fyn_qD78iU/hqdefault.jpg"
     },
     {
       "id": "3tQLoIbhUms",
@@ -106,6 +177,7 @@
       "title": "Робот-такси Waymo пытался прорваться сквозь полицейский заслон на трассе в Калифорнии",
       "url": "https://www.youtube.com/shorts/3tQLoIbhUms",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-26T20:45:38.000Z",
       "thumbnail": "https://i.ytimg.com/vi/3tQLoIbhUms/hqdefault.jpg"
     },
@@ -115,6 +187,7 @@
       "title": "Сколько подстаканников у тебя в машине? А ведь когда-то автопроизводители вообще не думали о них 👀",
       "url": "https://www.youtube.com/shorts/OH3uP30I_QI",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-26T20:45:02.000Z",
       "thumbnail": "https://i.ytimg.com/vi/OH3uP30I_QI/hqdefault.jpg"
     },
@@ -124,6 +197,7 @@
       "title": "Видел прицепы-автодома для внедорожников? А как тебе такой вариант из 1970-х для седана?",
       "url": "https://www.youtube.com/shorts/yJcsQENsQjg",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-26T17:41:00.000Z",
       "thumbnail": "https://i.ytimg.com/vi/yJcsQENsQjg/hqdefault.jpg"
     },
@@ -133,8 +207,29 @@
       "title": "В 73 году Porsche представили машину, которая могла прослужить в два раза дольше, чем все конкуренты",
       "url": "https://www.youtube.com/shorts/ALS1DeUtxdY",
       "channel": "Дром",
+      "category": "Авто",
       "publishedAt": "2026-11-26T17:40:20.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ALS1DeUtxdY/hqdefault.jpg"
+    },
+    {
+      "id": "YSGeS-oG8xQ",
+      "videoId": "YSGeS-oG8xQ",
+      "title": "БИТВА ЗА ОЧКО!!! в великих гонках, если что! (MAJESTIC RP)",
+      "url": "https://www.youtube.com/watch?v=YSGeS-oG8xQ",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-26T17:15:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/YSGeS-oG8xQ/hqdefault.jpg"
+    },
+    {
+      "id": "GzCmslQ8y24",
+      "videoId": "GzCmslQ8y24",
+      "title": "ЧТО ОНИ НАТВОРИЛИ?! ЗИМОРОДКИ В КРАЙ СОШЛИ С УМА! (ПРОХОЖДЕНИЕ GTA VI #10)",
+      "url": "https://www.youtube.com/watch?v=GzCmslQ8y24",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-26T15:12:38.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/GzCmslQ8y24/hqdefault.jpg"
     },
     {
       "id": "4MBjllYh2ME",
@@ -142,8 +237,79 @@
       "title": "AVATR 07 — первый гибрид марки в России! Подробный обзор и тест драйв. Цены, динамика, комплектации",
       "url": "https://www.youtube.com/watch?v=4MBjllYh2ME",
       "channel": "Александр Михельсон TV",
+      "category": "Авто",
       "publishedAt": "2026-11-26T13:45:22.000Z",
       "thumbnail": "https://i.ytimg.com/vi/4MBjllYh2ME/hqdefault.jpg"
+    },
+    {
+      "id": "G4BmUoH8b7g",
+      "videoId": "G4BmUoH8b7g",
+      "title": "ДОБРО ПОЖАЛОВАТЬ В ВАЙС СИТИ! МАЖОРЫ НА ЯХТЕ И ГОНКИ НА СПОРТКАРАХ! (ПРОХОЖДЕНИЕ GTA VI #9)",
+      "url": "https://www.youtube.com/watch?v=G4BmUoH8b7g",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-25T11:30:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/G4BmUoH8b7g/hqdefault.jpg"
+    },
+    {
+      "id": "LBARqpoMxlU",
+      "videoId": "LBARqpoMxlU",
+      "title": "ВЕЛИКИЕ ГОНКИ НА ОДИНАКОВЫХ МАШИНАХ! ПРОВЕРКА СКИЛЛА! ТАКОГО НИКТО НЕ ОЖИДАЛ! (MAJESTIC RP)",
+      "url": "https://www.youtube.com/watch?v=LBARqpoMxlU",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-24T17:24:36.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/LBARqpoMxlU/hqdefault.jpg"
+    },
+    {
+      "id": "ITAIW76lU1I",
+      "videoId": "ITAIW76lU1I",
+      "title": "ПЬЯНАЯ ГОЛАЯ БАБКА ЗАГУЛЯЛА ОТ МУЖА И УСТРОИЛА СЕБЕ ОТДЫХ В МАЙАМИ! (ПРОХОЖДЕНИЕ GTA VI #8)",
+      "url": "https://www.youtube.com/watch?v=ITAIW76lU1I",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-24T12:00:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/ITAIW76lU1I/hqdefault.jpg"
+    },
+    {
+      "id": "-JpHjE135uA",
+      "videoId": "-JpHjE135uA",
+      "title": "БУЛКИН СЛОМАЛ GTA VI НА ПЕРВОМ ЗАПУСКЕ 😂 #shorts #gta6",
+      "url": "https://www.youtube.com/shorts/-JpHjE135uA",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-23T20:03:52.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/-JpHjE135uA/hqdefault.jpg"
+    },
+    {
+      "id": "RDgXFpDTXyE",
+      "videoId": "RDgXFpDTXyE",
+      "title": "СЕМЕЙНЫЕ ДЕЛИШКИ! САМОЛЕТЫ, ЛОДКИ И ПЕРЕСТРЕЛКИ С КРОКОДИЛАМИ! (ПРОХОЖДЕНИЕ GTA VI #7)",
+      "url": "https://www.youtube.com/watch?v=RDgXFpDTXyE",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-23T18:00:27.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/RDgXFpDTXyE/hqdefault.jpg"
+    },
+    {
+      "id": "dfHqExx6khQ",
+      "videoId": "dfHqExx6khQ",
+      "title": "ПЕРВАЯ РЕАКЦИЯ БУЛКИНА НА ФИЗИКУ МАШИН в GTA VI! #shorts #gta6",
+      "url": "https://www.youtube.com/shorts/dfHqExx6khQ",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-22T20:39:03.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/dfHqExx6khQ/hqdefault.jpg"
+    },
+    {
+      "id": "yy63o465lVI",
+      "videoId": "yy63o465lVI",
+      "title": "ВЕРНУЛСЯ В МЕКСИКУ И УСТРОИЛ ЛУЧШУЮ ВЫШИБАЛУ! ТАКОГО ТЫ НЕ ВИДЕЛ! (FORZA HORZION 5 ELIMINATOR)",
+      "url": "https://www.youtube.com/watch?v=yy63o465lVI",
+      "channel": "Bulkin",
+      "category": "Игры",
+      "publishedAt": "2026-11-22T19:05:45.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yy63o465lVI/hqdefault.jpg"
     }
   ]
 }
