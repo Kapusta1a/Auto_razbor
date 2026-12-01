@@ -22,7 +22,7 @@ for(const feed of feeds){
  }catch(error){console.warn("News feed failed:",feed.label,error.message);}
 }
 const unique=[...new Map(items.map(item=>[item.url,item])).values()].sort((a,b)=>(Date.parse(b.publishedAt||0)||0)-(Date.parse(a.publishedAt||0)||0)).slice(0,40);
-const target=path.resolve("data/news-feed.json");
+const target=path.resolve("public/news-feed.json");
 await fs.mkdir(path.dirname(target),{recursive:true});
 await fs.writeFile(target,JSON.stringify({updatedAt:new Date().toISOString(),items:unique},null,2)+"\n");
 console.log("News feed updated:",unique.length,"items");
