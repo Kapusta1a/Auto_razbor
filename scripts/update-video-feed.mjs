@@ -1,7 +1,9 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 const channels=[
- {id:"UChfxDWfcygcggdWKblriXOQ",label:"Александр Михельсон TV"}
+ {id:"UChfxDWfcygcggdWKblriXOQ",label:"Александр Михельсон TV"},
+ {id:"UCaw90UeD80AuH0ZJXL3yxHw",label:"Дром"},
+ {id:"UCqbqVFErhI8HbqSerYFIn7Q",label:"Авторевю"}
 ];
 const decode=s=>String(s||"").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">").trim();
 const tag=(xml,name)=>{const re=new RegExp("<(?:[\\w-]+:)?"+name+"(?:\\s[^>]*)?>([\\s\\S]*?)</(?:[\\w-]+:)?"+name+">","i");const m=xml.match(re);return m?decode(m[1]):""};
