@@ -1,4 +1,14 @@
 {
-  "updatedAt": null,
-  "items": []
+  "updatedAt": "2026-12-01T20:03:26.210Z",
+  "items": [
+    {
+      "id": "4MBjllYh2ME",
+      "videoId": "4MBjllYh2ME",
+      "title": "AVATR 07 — первый гибрид марки в России! Подробный обзор и тест драйв. Цены, динамика, комплектации",
+      "url": "https://www.youtube.com/watch?v=4MBjllYh2ME",
+      "channel": "Александр Михельсон TV",
+      "publishedAt": "2026-11-26T13:45:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4MBjllYh2ME/hqdefault.jpg"
+    }
+  ]
 }
