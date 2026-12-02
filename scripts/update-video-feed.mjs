@@ -32,10 +32,18 @@ const channels = [
   { handle: "@TheSmokingTire", label: "The Smoking Tire", category: "Тест-драйвы", region: "USA" },
   { handle: "@HarrysGarage", label: "Harry's Garage", category: "Обзоры и классика", region: "UK" },
   { handle: "@MatArmstrong", label: "Mat Armstrong", category: "Восстановление автомобилей", region: "UK" },
-  { handle: "@M539 Restorations", label: "M539 Restorations", category: "Ремонт BMW", region: "Germany" },
+  { handle: "@M539Restorations", label: "M539 Restorations", category: "Ремонт BMW", region: "Germany" },
   { handle: "@carthrottle", label: "Car Throttle", category: "Автокультура", region: "UK" },
   { handle: "@MotorTrend", label: "MotorTrend", category: "Обзоры и автоспорт", region: "USA" },
-  { handle: "@Autocar", label: "Autocar", category: "Автомобильные новости и тесты", region: "UK" }
+  { handle: "@Autocar", label: "Autocar", category: "Автомобильные новости и тесты", region: "UK" },
+  { handle: "@ScottyKilmer", label: "Scotty Kilmer", category: "Советы по обслуживанию", region: "USA" },
+  { handle: "@WhistlinDiesel", label: "WhistlinDiesel", category: "Автоэксперименты", region: "USA" },
+  { handle: "@CleetusM", label: "Cleetus McFarland", category: "Драг и автоспорт", region: "USA" },
+  { handle: "@MightyCarMods", label: "Mighty Car Mods", category: "Тюнинг и проекты", region: "Australia" },
+  { handle: "@TheDetailGeek", label: "The Detail Geek", category: "Детейлинг", region: "Canada" },
+  { handle: "@MatArmstrongbmx", label: "Mat Armstrong", category: "Восстановление автомобилей", region: "UK" },
+  { handle: "@ProjectFarm", label: "Project Farm", category: "Сравнение инструментов и авто-товаров", region: "USA" },
+  { handle: "@TheStradman", label: "TheStradman", category: "Суперкары", region: "USA" }
 ];
 
 const decode = s => String(s || "")
