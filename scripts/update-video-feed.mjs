@@ -15,7 +15,7 @@ const channels = [
 ];
 
 const decode = s => String(s || "")
-  .replace(/<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>/g, "$1")
+  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
   .replace(/&amp;/g, "&").replace(/&quot;/g, '"')
   .replace(/&#39;/g, "'").replace(/&lt;/g, "<")
   .replace(/&gt;/g, ">").trim();
@@ -42,7 +42,7 @@ for (const channel of channels) {
     if (!response.ok) throw new Error("HTTP " + response.status);
 
     const xml = await response.text();
-    const entries = xml.match(/<entry\\b[\\s\\S]*?<\\/entry>/gi) || [];
+    const entries = xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
 
     for (const entry of entries) {
       const videoId = tag(entry, "videoId");
@@ -81,6 +81,6 @@ await fs.writeFile(target, JSON.stringify({
   updatedAt: new Date().toISOString(),
   sourceChannels: channels.length,
   items: unique
-}, null, 2) + "\\n");
+}, null, 2) + "\n");
 
 console.log("Video feed updated:", unique.length, "items from", channels.length, "channels");
