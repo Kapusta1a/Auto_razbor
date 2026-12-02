@@ -44,8 +44,18 @@ function setTelegramProfile(user) {
     }
   });
 }
+function toggleProDetails() {
+  const panel = $("proDetails");
+  const button = $("proDetailsToggle");
+  if (!panel || !button) return;
+  panel.hidden = !panel.hidden;
+  const expanded = !panel.hidden;
+  button.setAttribute("aria-expanded", String(expanded));
+  button.innerHTML = expanded ? 'Свернуть <span aria-hidden="true">⌃</span>' : 'Подробнее <span aria-hidden="true">⌄</span>';
+}
 function openProfile() { $("profileOverlay").hidden = false; document.body.classList.add("profile-open"); }
 function closeProfile() { $("profileOverlay").hidden = true; document.body.classList.remove("profile-open"); }
+$("proDetailsToggle")?.addEventListener("click", toggleProDetails);
 
 async function loadProConfig() {
   try {
