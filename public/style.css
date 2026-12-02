@@ -266,3 +266,25 @@ body{
     transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease;
   }
 }
+
+/* Expandable AUTO_RAZBOR PRO feature overview in the profile */
+.subscription-heading{align-items:center}
+.pro-details-toggle{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;
+  padding:9px 12px;border:1px solid rgba(255,91,80,.48);border-radius:10px;
+  background:rgba(255,91,80,.1);color:var(--accent);font:inherit;
+  font-size:11px;font-weight:850;cursor:pointer;
+}
+.pro-details-toggle span{font-size:15px;line-height:1}
+.pro-details{
+  margin:0 0 17px;padding:16px;border:1px solid rgba(120,135,151,.24);
+  border-radius:14px;background:linear-gradient(145deg,rgba(25,32,41,.96),rgba(14,18,24,.98));
+}
+.pro-details-lead{margin:0 0 13px;color:#d4dbe2;font-size:12px;line-height:1.6}
+.pro-benefits{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.pro-benefits article{display:flex;gap:10px;min-width:0;padding:11px;border:1px solid rgba(120,135,151,.2);border-radius:10px;background:rgba(255,255,255,.025)}
+.pro-benefits article>span{flex:0 0 25px;color:var(--accent);font-size:10px;font-weight:900;padding-top:2px}
+.pro-benefits b{display:block;font-size:11px;color:var(--text)}
+.pro-benefits p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
+.pro-details-note{margin:13px 0 0;color:#8492a1;font-size:9px;line-height:1.5}
+@media(max-width:420px){.pro-benefits{grid-template-columns:1fr}.pro-details{padding:12px}}
