@@ -308,7 +308,7 @@ function showModel(id) {
     </section>`;
   $("favoriteBtn").addEventListener("click", toggleFavorite);
   $("details").querySelectorAll("[data-generation]").forEach(button =>
-    button.addEventListener("click", event => { if (!event.target.closest("a")) { const params = new URLSearchParams({ brand: activeBrand.id, model: activeModel.id, generation: button.dataset.generation }); window.location.href = "./generation.html?" + params.toString() + "#generationContent"; } })
+    button.addEventListener("click", () => { const params = new URLSearchParams({ brand: activeBrand.id, model: activeModel.id, generation: button.dataset.generation }); const target = new URL("./generation.html", window.location.href); target.search = params.toString(); target.hash = "generationContent"; window.location.assign(target.href); })
   );
   $("details").querySelectorAll(".generation-card-rich").forEach((card, index) => {
     const gen = activeModel.generations[index];
