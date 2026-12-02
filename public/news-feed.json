@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:41:31.894Z",
+  "updatedAt": "2026-12-02T16:58:12.948Z",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnBfU3UycHZXYmR1ajhzUlQwN3Znd0lDc3dJZHBCTUgzMHRteHVjZkhYR1Q4NkVVQmtucUNkbDZBTDhmbS0zeWtnUXN5SmY4NFRwWmhtTFRxUkx5enVUMGYydi03RUNpdmZvUU9QSy1FR1l2WWhwLTA4TlpvdW5OaVhmc3JWdDk2dFEzXzN6OS1seGJzWS1JdkVFUUlMQ3JoeVpNY2RrQVlmR0wtbG9idG1B?oc=5",
@@ -170,6 +170,14 @@
       "publishedAt": "2026-12-02T10:03:34.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGxxblg4ZXk0UjJGazhzdTdEb016OExqX2V1dkVnd0ZZcVBmb1VIMHFkMlRMSnZMUmUyTFNtQl8tVUZEc0x3Y19FaXhVRmYyWXNCYUE5RUhoaEJUa3RxOEJTRU1RRVlUX0RwM0JJbmFfM2FZY2tKRHdMY2pZc3JyUFlBOVEtcTIxRGJwZmIzYTlOTnpQcVBWYVozbzc3X1E?oc=5",
+      "title": "Завод Ford в Германии: компания прекратит производство автомобилей в Кельне в 2028 году - Финансы Mail",
+      "summary": "Завод Ford в Германии: компания прекратит производство автомобилей в Кельне в 2028 году &nbsp;&nbsp; Финансы Mail",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGxxblg4ZXk0UjJGazhzdTdEb016OExqX2V1dkVnd0ZZcVBmb1VIMHFkMlRMSnZMUmUyTFNtQl8tVUZEc0x3Y19FaXhVRmYyWXNCYUE5RUhoaEJUa3RxOEJTRU1RRVlUX0RwM0JJbmFfM2FZY2tKRHdMY2pZc3JyUFlBOVEtcTIxRGJwZmIzYTlOTnpQcVBWYVozbzc3X1E?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-02T08:53:23.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeDV0b2p1MEg5X08zUjJrcnUtTFVPd1BJUWpHa2ZNb0pVLUg1V0J1eFNJLW5RLVFqbTh2eW5iRDc2WjFYRnNhVWwyeFFtSUllYVdKMDJiYWlwM2Q0bVBrblk2SHFGZW5yblhBTWlzY1ZxMm1WNENtWmZoQWltaXhsTWctRW0wQ2J5bzZBQkU4dE1hcXJm?oc=5",
       "title": "«Автовзгляд»: Подержанные авто из Азии грозят сильным износом - Главный Региональный",
       "summary": "«Автовзгляд»: Подержанные авто из Азии грозят сильным износом &nbsp;&nbsp; Главный Региональный",
@@ -203,8 +211,8 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXZ0ZG8wSTJ1XzNYQjhpa1ZzdTV5X1RkSy1ZMTYtQXJheExfWkt0MjZ3aGI2WFJIVllsX1ZnSXB0MVpXNWYwSU9MODlVbTVFMVBUWHhFaHExSGo5NWg5dDhVbmtMa0ZqSzA3RTVlR1lYSXNyVFJWUVJqZmU4am90MHRnUjJBbkd3SU9lajBB?oc=5",
-      "title": "KGM представил новый Rexton на базе Chery. Рамный внедорожник стал гибридным кроссовером - Китайские автомобили",
-      "summary": "KGM представил новый Rexton на базе Chery. Рамный внедорожник стал гибридным кроссовером &nbsp;&nbsp; Китайские автомобили",
+      "title": "Бренд KGM создал новое поколение Rexton на базе Chery - Китайские автомобили",
+      "summary": "Бренд KGM создал новое поколение Rexton на базе Chery &nbsp;&nbsp; Китайские автомобили",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXZ0ZG8wSTJ1XzNYQjhpa1ZzdTV5X1RkSy1ZMTYtQXJheExfWkt0MjZ3aGI2WFJIVllsX1ZnSXB0MVpXNWYwSU9MODlVbTVFMVBUWHhFaHExSGo5NWg5dDhVbmtMa0ZqSzA3RTVlR1lYSXNyVFJWUVJqZmU4am90MHRnUjJBbkd3SU9lajBB?oc=5",
       "sourceLabel": "Google News · Электромобили",
       "publishedAt": "2026-12-02T07:33:19.000Z"
@@ -312,14 +320,6 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xQzZoa0FBNFA1Z2QxOEFxWHFTb0xaYUU4dG9ISDhCbjRrVzJEd0JxT0JONThzell6TUpkV3RJcmhDT3ZIbEY2Z0JFd04ycExPai1j?oc=5",
       "sourceLabel": "Google News · Автомобили",
       "publishedAt": "2026-12-02T04:24:21.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzdxR2lJS3NPX3FrMFIyNTM1cDZPWkpnUzZlOE53MjR3dl8zQXp1dHMzd1pfVk02UktRZ2RtVXI1aDFVc2V0MUs4cVhUazhpVzBYMUhCdEVraFJtNHJNM0stQjI3TFJPUHlCa2lNVl96MmlSZDdRSlpqb0hvRjJGS2JjSmJxWTZHZ21JVEUydlhvelpaY09fWmtuQUs3Y0o3NHJsN2pDVdIBqwFBVV95cUxPZmF2RURIZFRxNW9kdTNFaExKRWkxd1NQNnhJMTBROHIycmRUVGJNcFNNNmlhWmV0ZjFKZ3VVbDBJWGpFMlJFcE1hVERETHNMWngwMjhPdmx4T2s3SlhBZzVzanFmclZGQ0hLMlRsUEhWbkhhQ3dCVVdEdllfNEJGUTdJeG5memdLS2dxc19RYV9Ibjh4ajEyUEw3OUxCdWRkbFp1bmRrR3Z0dU0?oc=5",
-      "title": "В Great Wall Motor призвали китайский автопром замедлить выпуск новинок - speedme.ru",
-      "summary": "В Great Wall Motor призвали китайский автопром замедлить выпуск новинок &nbsp;&nbsp; speedme.ru",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzdxR2lJS3NPX3FrMFIyNTM1cDZPWkpnUzZlOE53MjR3dl8zQXp1dHMzd1pfVk02UktRZ2RtVXI1aDFVc2V0MUs4cVhUazhpVzBYMUhCdEVraFJtNHJNM0stQjI3TFJPUHlCa2lNVl96MmlSZDdRSlpqb0hvRjJGS2JjSmJxWTZHZ21JVEUydlhvelpaY09fWmtuQUs3Y0o3NHJsN2pDVdIBqwFBVV95cUxPZmF2RURIZFRxNW9kdTNFaExKRWkxd1NQNnhJMTBROHIycmRUVGJNcFNNNmlhWmV0ZjFKZ3VVbDBJWGpFMlJFcE1hVERETHNMWngwMjhPdmx4T2s3SlhBZzVzanFmclZGQ0hLMlRsUEhWbkhhQ3dCVVdEdllfNEJGUTdJeG5memdLS2dxc19RYV9Ibjh4ajEyUEw3OUxCdWRkbFp1bmRrR3Z0dU0?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T04:22:00.000Z"
     }
   ]
 }
