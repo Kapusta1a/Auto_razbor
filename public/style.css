@@ -288,3 +288,19 @@ body{
 .pro-benefits p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
 .pro-details-note{margin:13px 0 0;color:#8492a1;font-size:9px;line-height:1.5}
 @media(max-width:420px){.pro-benefits{grid-template-columns:1fr}.pro-details{padding:12px}}
+
+/* PRO details control: placed below the subscription intro */
+.profile-panel .subscription-heading{align-items:flex-start;margin-bottom:10px}
+.profile-panel .subscription-intro{margin:0 0 13px;max-width:100%;font-size:13px;line-height:1.65}
+.profile-panel .pro-details-toggle{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  width:100%;min-height:44px;margin:0 0 14px;padding:11px 14px;
+  border:1px solid rgba(255,91,80,.34);border-radius:11px;
+  background:linear-gradient(110deg,rgba(255,91,80,.11),rgba(255,255,255,.025));
+  color:#f0a09a;font-size:12px;font-weight:800;letter-spacing:.2px;
+  box-shadow:inset 3px 0 0 rgba(255,91,80,.7);
+}
+.profile-panel .pro-details-toggle:active{background:rgba(255,91,80,.18)}
+.profile-panel .pro-details-chevron{font-size:18px;line-height:1;transition:transform .2s ease}
+.profile-panel .pro-details-toggle[aria-expanded="true"] .pro-details-chevron{transform:rotate(180deg)}
+.profile-panel .pro-details{margin-top:0}
