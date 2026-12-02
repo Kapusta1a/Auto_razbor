@@ -38,7 +38,19 @@
         <button type="button" id="closeProfile" class="profile-close" aria-label="Закрыть профиль">×</button>
         <div class="profile-heading"><span id="profileAvatarLarge" class="profile-avatar profile-avatar-large">?</span><div><p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p><h2 id="profileTitle">Профиль</h2><p id="profileName" class="muted">Пользователь Telegram</p></div></div>
         <section id="subscriptions" class="subscriptions">
-      <div class="section-head"><div><p class="eyebrow">ДОСТУП К ЭКСПЕРТНЫМ МАТЕРИАЛАМ</p><h2>Подписки</h2></div><span class="muted">Без дорогих тарифов</span></div>
+      <div class="section-head subscription-heading"><div><p class="eyebrow">ДОСТУП К ЭКСПЕРТНЫМ МАТЕРИАЛАМ</p><h2>Подписки</h2></div><button type="button" id="proDetailsToggle" class="pro-details-toggle" aria-expanded="false" aria-controls="proDetails">Подробнее <span aria-hidden="true">⌄</span></button></div>
+      <div id="proDetails" class="pro-details" hidden>
+        <p class="pro-details-lead">AUTO_RAZBOR PRO — подробный разбор выбранного поколения, который помогает лучше узнать автомобиль до покупки и во время владения.</p>
+        <div class="pro-benefits">
+          <article><span>01</span><div><b>Типичные болячки</b><p>Известные слабые места кузова, двигателя, коробки и других узлов — с пояснениями, на что обращать внимание.</p></div></article>
+          <article><span>02</span><div><b>Лучшие двигатели</b><p>Удачные моторы поколения и причины, по которым на них стоит обратить внимание.</p></div></article>
+          <article><span>03</span><div><b>Проблемные двигатели</b><p>Версии, к которым стоит присмотреться внимательнее, и известные особенности их эксплуатации.</p></div></article>
+          <article><span>04</span><div><b>Плюсы и минусы</b><p>Сильные и слабые стороны поколения без рекламных обещаний.</p></div></article>
+          <article><span>05</span><div><b>Чек-лист перед покупкой</b><p>Что проверить при осмотре автомобиля, чтобы не пропустить распространённые проблемы.</p></div></article>
+          <article><span>06</span><div><b>Советы по выбору</b><p>Практические подсказки с учётом поколения, двигателя, года выпуска и рынка.</p></div></article>
+        </div>
+        <p class="pro-details-note">Материалы открываются на страницах поколений с активной подпиской PRO. Информация добавляется по мере проверки источников; неподтверждённые сведения не выдаются за факты.</p>
+      </div>
       <p class="subscription-intro">Открывай подробные разборы поколений: типичные неисправности, удачные и неудачные двигатели, плюсы, минусы и советы перед покупкой.</p>
       <div class="subscription-plans">
         <article class="plan-card plan-featured">
