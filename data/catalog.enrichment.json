@@ -304,6 +304,61 @@
       ],
       "researchUrl": "https://www.volkswagen-newsroom.com/en/the-new-golf-international-vehicle-presentation-5609/download",
       "researchStatus": "partially-sourced"
+    },
+    {
+      "id": "vw-golf-mk7",
+      "specifications": [
+        {
+          "market": "Европа (NEDC)",
+          "engine": "1.4 TSI ACT EA211, рядный 4-цилиндровый турбобензиновый двигатель с непосредственным впрыском и отключением цилиндров",
+          "displacement": "1 395 см³",
+          "fuel": "Бензин",
+          "power": "103 кВт (140 PS) при 4 500–6 000 об/мин",
+          "torque": "250 Н·м при 1 500–3 500 об/мин",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCombined": "4,7 л/100 км (NEDC, версия ACT)",
+          "length": "4 255 мм",
+          "width": "1 799 мм",
+          "height": "1 452 мм",
+          "wheelbase": "2 637 мм",
+          "source": "https://www.volkswagen-newsroom.com/en/the-new-golf-das-auto-international-driving-presentation-2797/the-new-golf-powertrain-structure-engines-and-gearboxes-2835",
+          "sourceLabel": "Volkswagen AG — The new Golf: Powertrain structure, engines and gearboxes, 02.10.2012; двигатель 1.4 TSI ACT 103 кВт, расход NEDC и трансмиссионные варианты",
+          "secondarySource": "https://www.volkswagen-newsroom.com/en/engine-versions-golf-7-profile-20040",
+          "secondarySourceLabel": "Volkswagen Newsroom — Engine versions Golf VII: EA211 1.4 TSI ACT, 1 395 см³, 103 кВт / 140 PS, 250 Н·м, период 2013–2016",
+          "tertiarySource": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-7-profile-20039",
+          "tertiarySourceLabel": "Volkswagen Newsroom — Vehicle data Golf VII: привод, колёсная база и габариты базового хэтчбека",
+          "quaternarySource": "https://www.volkswagen.co.uk/idhub/content/dam/onehub_pkw/importers/gb/downloads/brochures/used-cars/golf-mk7-2013-2017/vw_golf_mk7_2013-2017_dec_2013.pdf#page=32",
+          "quaternarySourceLabel": "Volkswagen UK — Golf Mk7 2013–2017 brochure, декабрь 2013: для 1.4 TSI 140 PS указаны 6-ступенчатая механика и 7-ступенчатая DSG",
+          "variant": "1.4 TSI ACT 140 PS, 6-ступенчатая механическая коробка, Golf VII hatchback, 2013–2016"
+        },
+        {
+          "market": "Европа (NEDC)",
+          "engine": "1.4 TSI ACT EA211, рядный 4-цилиндровый турбобензиновый двигатель с непосредственным впрыском и отключением цилиндров",
+          "displacement": "1 395 см³",
+          "fuel": "Бензин",
+          "power": "103 кВт (140 PS) при 4 500–6 000 об/мин",
+          "torque": "250 Н·м при 1 500–3 500 об/мин",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCombined": "4,7 л/100 км (NEDC, версия ACT)",
+          "length": "4 255 мм",
+          "width": "1 799 мм",
+          "height": "1 452 мм",
+          "wheelbase": "2 637 мм",
+          "source": "https://www.volkswagen-newsroom.com/en/the-new-golf-das-auto-international-driving-presentation-2797/the-new-golf-powertrain-structure-engines-and-gearboxes-2835",
+          "sourceLabel": "Volkswagen AG — The new Golf: Powertrain structure, engines and gearboxes, 02.10.2012; двигатель 1.4 TSI ACT 103 кВт, расход NEDC и трансмиссионные варианты",
+          "secondarySource": "https://www.volkswagen-newsroom.com/en/engine-versions-golf-7-profile-20040",
+          "secondarySourceLabel": "Volkswagen Newsroom — Engine versions Golf VII: EA211 1.4 TSI ACT, 1 395 см³, 103 кВт / 140 PS, 250 Н·м, период 2013–2016",
+          "tertiarySource": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-7-profile-20039",
+          "tertiarySourceLabel": "Volkswagen Newsroom — Vehicle data Golf VII: привод, колёсная база и габариты базового хэтчбека",
+          "quaternarySource": "https://www.volkswagen.co.uk/idhub/content/dam/onehub_pkw/importers/gb/downloads/brochures/used-cars/golf-mk7-2013-2017/vw_golf_mk7_2013-2017_dec_2013.pdf#page=32",
+          "quaternarySourceLabel": "Volkswagen UK — Golf Mk7 2013–2017 brochure, декабрь 2013: для 1.4 TSI 140 PS указаны 6-ступенчатая механика и 7-ступенчатая DSG",
+          "variant": "1.4 TSI ACT 140 PS, 7-ступенчатая DSG, Golf VII hatchback, 2013–2016",
+          "transmission": "7-ступенчатая DSG"
+        }
+      ],
+      "researchUrl": "https://www.volkswagen-newsroom.com/en/the-new-golf-das-auto-international-driving-presentation-2797/the-new-golf-powertrain-structure-engines-and-gearboxes-2835",
+      "researchStatus": "partially-sourced",
+      "checkedAt": "2026-12-02"
     }
   ]
 }
