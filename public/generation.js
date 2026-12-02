@@ -66,8 +66,9 @@ async function start() {
     render(brand,model,gen);
     // Always open the generation card at its beginning, not at a restored scroll position.
     requestAnimationFrame(() => {
-      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-      root.scrollIntoView({ block: "start", behavior: "instant" });
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+      window.scrollTo(0, 0);
     });
     if (!gen.images?.length) loadCommonsPhoto(brand.name,model.name,gen);
   } catch {
