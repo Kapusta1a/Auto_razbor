@@ -359,6 +359,47 @@
       "researchUrl": "https://www.volkswagen-newsroom.com/en/the-new-golf-das-auto-international-driving-presentation-2797/the-new-golf-powertrain-structure-engines-and-gearboxes-2835",
       "researchStatus": "partially-sourced",
       "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "bmw-3-g20",
+      "markets": [
+        "Германия"
+      ],
+      "specifications": [
+        {
+          "market": "Германия",
+          "variant": "320i, седан G20, задний привод не указан в источнике, 8-ступенчатый Steptronic, спецификация 03/2019",
+          "engine": "BMW TwinPower Turbo, рядный 4-цилиндровый бензиновый двигатель, TwinScroll turbo, непосредственный впрыск, VALVETRONIC, Double-VANOS",
+          "displacement": "1 998 см³",
+          "fuel": "Бензин, минимум RON 91",
+          "power": "135 кВт / 184 hp при 5 000–6 500 об/мин",
+          "torque": "300 Н·м при 1 350–4 000 об/мин",
+          "transmission": "8-ступенчатая автоматическая Steptronic",
+          "acceleration": "7,1 с (0–100 км/ч)",
+          "topSpeed": "235 км/ч",
+          "fuelConsumptionCity": "6,6–7,1 л/100 км (ECE; NEDC-эквивалент)",
+          "fuelConsumptionHighway": "4,8–5,2 л/100 км (ECE; NEDC-эквивалент)",
+          "fuelConsumptionCombined": "5,5–5,9 л/100 км (ECE; NEDC-эквивалент)",
+          "fuelTank": "около 59 л",
+          "bootVolume": "480 л",
+          "length": "4 709 мм",
+          "width": "1 827 мм",
+          "height": "1 435 мм",
+          "wheelbase": "2 851 мм",
+          "groundClearance": "136 мм",
+          "curbWeight": "1 460 кг (DIN; 1 535 кг по EU)",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://www.press.bmwgroup.com/global/article/detail/T0299451EN/specifications-of-the-all-new-bmw-3-series-sedan-valid-from-03/2019",
+          "sourceLabel": "BMW Group PressClub Global — Technical specifications, BMW 320i Sedan G20, действуют с 03/2019; страницы 1–2 PDF. Расходы приведены как ECE/NEDC-equivalent согласно примечанию BMW.",
+          "researchUrl": "https://www.press.bmwgroup.com/global/article/attachment/T0299451EN/437354",
+          "researchStatus": "partially-sourced",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "researchUrl": "https://www.press.bmwgroup.com/global/article/detail/T0299451EN/specifications-of-the-all-new-bmw-3-series-sedan-valid-from-03/2019",
+      "researchStatus": "partially-sourced",
+      "checkedAt": "2026-12-02"
     }
   ]
 }
