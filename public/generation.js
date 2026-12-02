@@ -64,6 +64,11 @@ async function start() {
     }
     document.title = brand.name+" "+model.name+" "+gen.code+" — AUTO_RAZBOR";
     render(brand,model,gen);
+    // Always open the generation card at its beginning, not at a restored scroll position.
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+      root.scrollIntoView({ block: "start", behavior: "instant" });
+    });
     if (!gen.images?.length) loadCommonsPhoto(brand.name,model.name,gen);
   } catch {
     root.innerHTML = '<a class="back" href="./index.html">← Вернуться в каталог</a><p class="pending-data">Не удалось найти это поколение. Вернитесь в каталог и откройте карточку ещё раз.</p>';
