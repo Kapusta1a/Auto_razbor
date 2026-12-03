@@ -400,6 +400,75 @@
       "researchUrl": "https://www.press.bmwgroup.com/global/article/detail/T0299451EN/specifications-of-the-all-new-bmw-3-series-sedan-valid-from-03/2019",
       "researchStatus": "partially-sourced",
       "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "ford-mustang-s550",
+      "markets": [
+        "США"
+      ],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/2015_Ford_Mustang_%2815919454012%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Ford_Mustang_(15919454012).jpg",
+          "author": "Tomás Del Coro",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "caption": "Ford Mustang VI (S550), автомобиль 2015 модельного года, фото с автосалона 2014 года"
+        }
+      ],
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "2.3 EcoBoost I4, Fastback, 6-ступенчатая механика, модельный год 2015",
+          "engine": "2.3 EcoBoost I4, DOHC, турбонаддув",
+          "displacement": "2 300 см³",
+          "fuel": "Неэтилированный бензин, минимум 87 AKI",
+          "power": "310 hp при 5 500 об/мин (проектное значение в техлисте Ford)",
+          "torque": "320 lb-ft (434 Н·м) при 2 500–4 500 об/мин (проектное значение)",
+          "transmission": "6-ступенчатая механическая коробка",
+          "drivetrain": "Задний привод (RWD), дифференциал повышенного трения",
+          "fuelConsumptionCity": "22 mpg US (10,7 л/100 км; EPA, механика)",
+          "fuelConsumptionHighway": "31 mpg US (7,6 л/100 км; EPA, механика)",
+          "fuelConsumptionCombined": "26 mpg US (9,0 л/100 км; EPA, механика)",
+          "fuelTank": "15,5 US gal (58,7 л)",
+          "bootVolume": "13,5 cu ft (382 л; Fastback)",
+          "length": "4 783 мм",
+          "width": "1 915 мм",
+          "height": "1 382 мм (Fastback)",
+          "wheelbase": "2 720 мм",
+          "seats": "4",
+          "doors": "2",
+          "source": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2015_Specs/2015_Mustang_Specs.pdf",
+          "sourceLabel": "Ford Motor Company — 2015 Mustang USA Technical Specifications, 2015; двигатель, мощность/момент, бак, EPA, трансмиссия и габариты. Мощность/момент отмечены Ford как projected."
+        },
+        {
+          "market": "США",
+          "variant": "5.0 Ti-VCT V8 GT, Fastback, 6-ступенчатая механика, модельный год 2015",
+          "engine": "5.0 Ti-VCT V8, DOHC",
+          "displacement": "4 951 см³",
+          "fuel": "Неэтилированный бензин, минимум 87 AKI",
+          "power": "435 hp при 6 500 об/мин (проектное значение в техлисте Ford)",
+          "torque": "400 lb-ft (542 Н·м) при 4 250 об/мин (проектное значение)",
+          "transmission": "6-ступенчатая механическая коробка",
+          "drivetrain": "Задний привод (RWD), дифференциал повышенного трения",
+          "fuelConsumptionCity": "15 mpg US (15,7 л/100 км; EPA, механика)",
+          "fuelConsumptionHighway": "25 mpg US (9,4 л/100 км; EPA, механика)",
+          "fuelConsumptionCombined": "19 mpg US (12,4 л/100 км; EPA, механика)",
+          "fuelTank": "16 US gal (60,6 л)",
+          "bootVolume": "13,5 cu ft (382 л; Fastback)",
+          "length": "4 783 мм",
+          "width": "1 915 мм",
+          "height": "1 382 мм (Fastback)",
+          "wheelbase": "2 720 мм",
+          "seats": "4",
+          "doors": "2",
+          "source": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2015_Specs/2015_Mustang_Specs.pdf",
+          "sourceLabel": "Ford Motor Company — 2015 Mustang USA Technical Specifications, 2015; 5.0 V8, мощность/момент, бак, EPA, трансмиссия и габариты. Мощность/момент отмечены Ford как projected."
+        }
+      ],
+      "researchUrl": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2015_Specs/2015_Mustang_Specs.pdf",
+      "researchStatus": "partially-sourced",
+      "checkedAt": "2026-12-03"
     }
   ]
 }
