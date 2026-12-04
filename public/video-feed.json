@@ -1,8 +1,118 @@
 {
-  "updatedAt": "2026-12-03T13:17:17.295Z",
+  "updatedAt": "2026-12-04T01:03:44.557Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "Effau2qjjj4",
+      "videoId": "Effau2qjjj4",
+      "title": "James Hides a Gold Wedding Ring in One of 50 Pies | Newlyweds",
+      "url": "https://www.youtube.com/watch?v=Effau2qjjj4",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-03T23:00:03.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Effau2qjjj4/hqdefault.jpg"
+    },
+    {
+      "id": "TKAgEVBEmI8",
+      "videoId": "TKAgEVBEmI8",
+      "title": "A portrait of generosity 🫣 #HappysPlace #RebaMcEntire #JaneLynch #RexLinn #Christmas",
+      "url": "https://www.youtube.com/shorts/TKAgEVBEmI8",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-03T22:22:59.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TKAgEVBEmI8/hqdefault.jpg"
+    },
+    {
+      "id": "z82IqAjNxi4",
+      "videoId": "z82IqAjNxi4",
+      "title": "What's Happening with Bring a Trailer - TST Podcast #1171",
+      "url": "https://www.youtube.com/watch?v=z82IqAjNxi4",
+      "channel": "The Smoking Tire",
+      "category": "Тест-драйвы",
+      "region": "USA",
+      "publishedAt": "2026-12-03T17:00:24.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/z82IqAjNxi4/hqdefault.jpg"
+    },
+    {
+      "id": "RvsOdjAGZ3g",
+      "videoId": "RvsOdjAGZ3g",
+      "title": "Did Ryan Pick The Best Winter Cars For Every Budget?",
+      "url": "https://www.youtube.com/shorts/RvsOdjAGZ3g",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/RvsOdjAGZ3g/hqdefault.jpg"
+    },
+    {
+      "id": "Cw-dvGWDRd4",
+      "videoId": "Cw-dvGWDRd4",
+      "title": "Jetour T1 - отзывы владельцев",
+      "url": "https://www.youtube.com/watch?v=Cw-dvGWDRd4",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-03T16:33:53.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Cw-dvGWDRd4/hqdefault.jpg"
+    },
+    {
+      "id": "n_75YcgFqek",
+      "videoId": "n_75YcgFqek",
+      "title": "Самые странные автомобильные новости России. Какая больше удивила?",
+      "url": "https://www.youtube.com/shorts/n_75YcgFqek",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-03T16:28:44.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/n_75YcgFqek/hqdefault.jpg"
+    },
+    {
+      "id": "tasmju3TBxs",
+      "videoId": "tasmju3TBxs",
+      "title": "В 69 году Mercedes-Benz представил концепт C111-II, который мог перевернуть историю немецкого бренда",
+      "url": "https://www.youtube.com/shorts/tasmju3TBxs",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-03T16:27:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tasmju3TBxs/hqdefault.jpg"
+    },
+    {
+      "id": "vb-oThbrGsg",
+      "videoId": "vb-oThbrGsg",
+      "title": "The Best Upgrade a Truck Can EVER Get!",
+      "url": "https://www.youtube.com/watch?v=vb-oThbrGsg",
+      "channel": "Cleetus McFarland",
+      "category": "Драг и автоспорт",
+      "region": "USA",
+      "publishedAt": "2026-12-03T16:06:18.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/vb-oThbrGsg/hqdefault.jpg"
+    },
+    {
+      "id": "e1xvusd8cPc",
+      "videoId": "e1xvusd8cPc",
+      "title": "Mercedes GLB: Alltagstaugliche Reichweite, dreiste Aufpreise #shorts",
+      "url": "https://www.youtube.com/shorts/e1xvusd8cPc",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-03T15:01:40.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/e1xvusd8cPc/hqdefault.jpg"
+    },
+    {
+      "id": "O-vccak2uzQ",
+      "videoId": "O-vccak2uzQ",
+      "title": "Worlds Most Expensive Snow Plow! 😰",
+      "url": "https://www.youtube.com/shorts/O-vccak2uzQ",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-12-03T14:49:51.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/O-vccak2uzQ/hqdefault.jpg"
+    },
     {
       "id": "0lZxPnGeSR0",
       "videoId": "0lZxPnGeSR0",
@@ -631,28 +741,6 @@
       "thumbnail": "https://i.ytimg.com/vi/DoW5B442O34/hqdefault.jpg"
     },
     {
-      "id": "gr_rkIXDEXY",
-      "videoId": "gr_rkIXDEXY",
-      "title": "Гибридный лифтбек Changan Qiyuan A06 внезапно ворвался в лидеры нашего авторынка. Что это за фрукт",
-      "url": "https://www.youtube.com/shorts/gr_rkIXDEXY",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-11-30T16:00:23.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/gr_rkIXDEXY/hqdefault.jpg"
-    },
-    {
-      "id": "Xv1YTVs0dlg",
-      "videoId": "Xv1YTVs0dlg",
-      "title": "Ну вот и Mercedes-Benz подумывает закрыть несколько заводов в Германии",
-      "url": "https://www.youtube.com/shorts/Xv1YTVs0dlg",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-11-30T15:42:49.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Xv1YTVs0dlg/hqdefault.jpg"
-    },
-    {
       "id": "yEMCFfqi9yk",
       "videoId": "yEMCFfqi9yk",
       "title": "Lotus-Fahrwerk: So hart fährt sich dieses Auto wirklich #shorts",
@@ -950,17 +1038,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4arZIKrCedY/hqdefault.jpg"
     },
     {
-      "id": "iaKwE_h2P4I",
-      "videoId": "iaKwE_h2P4I",
-      "title": "Насколько популярны продающиеся у нас китайские автобренды на своей родине?",
-      "url": "https://www.youtube.com/shorts/iaKwE_h2P4I",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-11-28T16:20:48.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iaKwE_h2P4I/hqdefault.jpg"
-    },
-    {
       "id": "9JevrsOJaPM",
       "videoId": "9JevrsOJaPM",
       "title": "SavageGeese USA Made T-Shirt #cars #automobile #technology",
@@ -981,17 +1058,6 @@
       "region": "USA",
       "publishedAt": "2026-11-28T16:00:09.000Z",
       "thumbnail": "https://i.ytimg.com/vi/vcgMYo_UiBs/hqdefault.jpg"
-    },
-    {
-      "id": "DVUey_5eDts",
-      "videoId": "DVUey_5eDts",
-      "title": "Queen Latifah & The Womack Sisters Bring Holiday Magic | In partnership with Starbucks | NBC",
-      "url": "https://www.youtube.com/watch?v=DVUey_5eDts",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-11-28T15:41:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/DVUey_5eDts/hqdefault.jpg"
     },
     {
       "id": "IiJt75fK_r8",
@@ -1058,17 +1124,6 @@
       "region": "USA",
       "publishedAt": "2026-11-27T23:27:34.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Yq4bP2iPfUg/hqdefault.jpg"
-    },
-    {
-      "id": "bmW6Of05X_c",
-      "videoId": "bmW6Of05X_c",
-      "title": "The future Mrs. Bruce Schweitz? 💍 #StDenisMedical #JoshLawson #NBC #FallTV #ComedyTV",
-      "url": "https://www.youtube.com/shorts/bmW6Of05X_c",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-11-27T22:00:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/bmW6Of05X_c/hqdefault.jpg"
     },
     {
       "id": "_gLJKPZsHQA",
@@ -1300,17 +1355,6 @@
       "region": "Global",
       "publishedAt": "2026-11-25T15:16:34.000Z",
       "thumbnail": "https://i.ytimg.com/vi/fZgEzDiR2qE/hqdefault.jpg"
-    },
-    {
-      "id": "zA71S-68QJ4",
-      "videoId": "zA71S-68QJ4",
-      "title": "Das ist die billigste Kiste, die es gibt!",
-      "url": "https://www.youtube.com/watch?v=zA71S-68QJ4",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-11-25T15:00:05.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/zA71S-68QJ4/hqdefault.jpg"
     },
     {
       "id": "FH0gBPbGDEU",
@@ -1808,17 +1852,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FkiY4U1HeoU/hqdefault.jpg"
     },
     {
-      "id": "7fppWvhuSZw",
-      "videoId": "7fppWvhuSZw",
-      "title": "Vice City just pulled up outside the Heat game 🌴😳  @MiamiFamous",
-      "url": "https://www.youtube.com/shorts/7fppWvhuSZw",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-19T01:24:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/7fppWvhuSZw/hqdefault.jpg"
-    },
-    {
       "id": "SLsQe_UwY-8",
       "videoId": "SLsQe_UwY-8",
       "title": "Dubai Has Some Seriously Strange Abandoned Cars",
@@ -2169,39 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-13T07:24:30.000Z",
       "thumbnail": "https://i.ytimg.com/vi/d3Re8_4K8VM/hqdefault.jpg"
-    },
-    {
-      "id": "VQ2Owk-wOpw",
-      "videoId": "VQ2Owk-wOpw",
-      "title": "I Finally Got Blessed... & the Blazer Returns!!!",
-      "url": "https://www.youtube.com/watch?v=VQ2Owk-wOpw",
-      "channel": "Cleetus McFarland",
-      "category": "Драг и автоспорт",
-      "region": "USA",
-      "publishedAt": "2026-11-13T04:12:44.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VQ2Owk-wOpw/hqdefault.jpg"
-    },
-    {
-      "id": "9R_VNKgcyR8",
-      "videoId": "9R_VNKgcyR8",
-      "title": "The Secret Supercar Show Nobody Knows About (Bahrain)",
-      "url": "https://www.youtube.com/watch?v=9R_VNKgcyR8",
-      "channel": "TheStradman",
-      "category": "Суперкары",
-      "region": "USA",
-      "publishedAt": "2026-11-12T22:00:35.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/9R_VNKgcyR8/hqdefault.jpg"
-    },
-    {
-      "id": "UAUv8QOmd2Q",
-      "videoId": "UAUv8QOmd2Q",
-      "title": "Resurrections - TST Podcast #1166",
-      "url": "https://www.youtube.com/watch?v=UAUv8QOmd2Q",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-11-12T17:00:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/UAUv8QOmd2Q/hqdefault.jpg"
     }
   ]
 }
