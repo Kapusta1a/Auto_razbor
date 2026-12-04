@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-04T13:10:06.697Z",
+  "updatedAt": "2026-12-04T14:48:53.896Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "iT4LrnyPHJ4",
+      "videoId": "iT4LrnyPHJ4",
+      "title": "2027 Kia EV3 | Can You Handle $35k?",
+      "url": "https://www.youtube.com/watch?v=iT4LrnyPHJ4",
+      "channel": "savagegeese",
+      "category": "Техника и подробные обзоры",
+      "region": "USA",
+      "publishedAt": "2026-12-04T14:00:34.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/iT4LrnyPHJ4/hqdefault.jpg"
+    },
+    {
+      "id": "4M23yfahBy8",
+      "videoId": "4M23yfahBy8",
+      "title": "BEST INTERIOR LIGHTING EVER! 2027 Mercedes-Benz GLC 400 Review",
+      "url": "https://www.youtube.com/watch?v=4M23yfahBy8",
+      "channel": "TheStraightPipes",
+      "category": "Тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-04T13:05:16.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4M23yfahBy8/hqdefault.jpg"
+    },
     {
       "id": "N93kUZPr4_4",
       "videoId": "N93kUZPr4_4",
@@ -2180,28 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-14T00:42:40.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Tcz07nQ991c/hqdefault.jpg"
-    },
-    {
-      "id": "wQlmyz__bnM",
-      "videoId": "wQlmyz__bnM",
-      "title": "REVEALING the Colour for My NEW CAR!",
-      "url": "https://www.youtube.com/watch?v=wQlmyz__bnM",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-11-13T19:30:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/wQlmyz__bnM/hqdefault.jpg"
-    },
-    {
-      "id": "w_urHP0vqRQ",
-      "videoId": "w_urHP0vqRQ",
-      "title": "Everything You Need To Know About Your Car’s A/C",
-      "url": "https://www.youtube.com/watch?v=w_urHP0vqRQ",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-13T16:00:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/w_urHP0vqRQ/hqdefault.jpg"
     }
   ]
 }
