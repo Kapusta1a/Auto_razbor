@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-04T01:03:20.886Z",
+  "updatedAt": "2026-12-04T13:09:48.533Z",
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU25UU0lwVEFfelhFc3h6aGxjVFJxa1NmS1RSQzVxZHBvakxVdlpNcERpQzN6bE5BZDd3dlU4aGJvN19TUzlUZXJ6dHZLbUItaEpqc2dJTVJvU25QT3k0MDVabWJXeFVYeHlpeGM4dVU3Mm4zcDM0a0dPUzNfX1ZFaW9fUnBVRkJlS01jaTZWem83NDlkSm9DQ3FiUXM1SXUzV1NjYWxKTUU2TzJON1JubnlCTldvblJoclJsaW5oT0syelhDNUhaV016ME8?oc=5",
+      "title": "«Авито Авто»: 85% покупателей новых автомобилей выбирают белый, черный или серый цвет - Retail.ru",
+      "summary": "«Авито Авто»: 85% покупателей новых автомобилей выбирают белый, черный или серый цвет &nbsp;&nbsp; Retail.ru",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU25UU0lwVEFfelhFc3h6aGxjVFJxa1NmS1RSQzVxZHBvakxVdlpNcERpQzN6bE5BZDd3dlU4aGJvN19TUzlUZXJ6dHZLbUItaEpqc2dJTVJvU25QT3k0MDVabWJXeFVYeHlpeGM4dVU3Mm4zcDM0a0dPUzNfX1ZFaW9fUnBVRkJlS01jaTZWem83NDlkSm9DQ3FiUXM1SXUzV1NjYWxKTUU2TzJON1JubnlCTldvblJoclJsaW5oT0syelhDNUhaV016ME8?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T11:04:50.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnQyZHltLVpyTUM1dHdlNklDMEc2R3pXWmlOd01WQi1xbkpqNFVydnJHem9qVElUaGE3ZGhJRUJ5SU15X0MwSm1Xd2lvNEtlYS1WMWhLelZBd0R0aGlGOUdZN2JTeEliMUFJWmp2by1vWlBCYUxQaHJ1V0otQVBRcXNtYkdDeVJEWFNYcm9hRFlvS3k1MVZscDV0ZHpkZG1YOTFCTG84S2h3VzJQZEZ6aDM4MTYxOXBITkJvSjJR?oc=5",
+      "title": "Летающий автомобиль XPeng может начать перевозить пассажиров в Индонезии в 2028 году - Компьютерра",
+      "summary": "Летающий автомобиль XPeng может начать перевозить пассажиров в Индонезии в 2028 году &nbsp;&nbsp; Компьютерра",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnQyZHltLVpyTUM1dHdlNklDMEc2R3pXWmlOd01WQi1xbkpqNFVydnJHem9qVElUaGE3ZGhJRUJ5SU15X0MwSm1Xd2lvNEtlYS1WMWhLelZBd0R0aGlGOUdZN2JTeEliMUFJWmp2by1vWlBCYUxQaHJ1V0otQVBRcXNtYkdDeVJEWFNYcm9hRFlvS3k1MVZscDV0ZHpkZG1YOTFCTG84S2h3VzJQZEZ6aDM4MTYxOXBITkJvSjJR?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-04T10:40:29.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTnZVTFhJYlJ0S1FqRnE5TjRQZkFHWE5ueElIaU1TWWMyUDRmY29iV2JFMmNmTjhyeFhMRU5kZzRfNUNES3Vibm5iTHlBQmlQSDd1bV9JMmRVM01HUjVGaGFzTWxRelZ2MDZSNGdKVEx6bmxPY25FdjFTeXZoZnc5cjZ6RTYyek5IY19QR19nelNvVWpQYnEtREkxRHQxRzl3U3gzREdTWUNCYWlQZWphaDlVY0JrVUlKNkFIVnRxeFhGaFZO?oc=5",
+      "title": "Новые правила техосмотра автомобилей начнут действовать в России с марта 2027 года - Мойка78.ру",
+      "summary": "Новые правила техосмотра автомобилей начнут действовать в России с марта 2027 года &nbsp;&nbsp; Мойка78.ру",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTnZVTFhJYlJ0S1FqRnE5TjRQZkFHWE5ueElIaU1TWWMyUDRmY29iV2JFMmNmTjhyeFhMRU5kZzRfNUNES3Vibm5iTHlBQmlQSDd1bV9JMmRVM01HUjVGaGFzTWxRelZ2MDZSNGdKVEx6bmxPY25FdjFTeXZoZnc5cjZ6RTYyek5IY19QR19nelNvVWpQYnEtREkxRHQxRzl3U3gzREdTWUNCYWlQZWphaDlVY0JrVUlKNkFIVnRxeFhGaFZO?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T10:33:07.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYnZ2SFEwUEVDaXRjSjVRT0NzRUdKNjRDdUhnSVNERTdncUJEd3FKVG96VFFTSkZ2bFZRRWFtNjI2aDNJaHVwQ1ZsZ2MwOGc3a0HSAUtBVV95cUxPWUJvR2RPZU9QcWhDYmkxNXo1RWZ0cERiTk94THVMeGJTWmRGZ29Ibm5UampCMnI4NHdDU2JoSW1IN3RxcVU2V3FEMU0?oc=5",
+      "title": "Импорт новых легковых автомобилей в РФ за 11 месяцев вырос на 8,5% - Интерфакс",
+      "summary": "Импорт новых легковых автомобилей в РФ за 11 месяцев вырос на 8,5% &nbsp;&nbsp; Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYnZ2SFEwUEVDaXRjSjVRT0NzRUdKNjRDdUhnSVNERTdncUJEd3FKVG96VFFTSkZ2bFZRRWFtNjI2aDNJaHVwQ1ZsZ2MwOGc3a0HSAUtBVV95cUxPWUJvR2RPZU9QcWhDYmkxNXo1RWZ0cERiTk94THVMeGJTWmRGZ29Ibm5UampCMnI4NHdDU2JoSW1IN3RxcVU2V3FEMU0?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04Z0N2LWhTWFNzNzlYMktMNGkweXVTUThrZXNTTkI2SlRjYm5hQ0lQQkdpX3ZnaW9tMUd5clBiYzJHRFczLWRIRFp5ZW9jYl9VaGJUVlpXMHktTVV5RlNJVmVkYmppOWlJWFZVZ2tCNlQ4TnNXa0R5X0ZXaEI?oc=5",
+      "title": "В Германии начнут выпуск китайских авто? — Kolesa.kz || Почитать - Kolesa",
+      "summary": "В Германии начнут выпуск китайских авто? — Kolesa.kz || Почитать &nbsp;&nbsp; Kolesa",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04Z0N2LWhTWFNzNzlYMktMNGkweXVTUThrZXNTTkI2SlRjYm5hQ0lQQkdpX3ZnaW9tMUd5clBiYzJHRFczLWRIRFp5ZW9jYl9VaGJUVlpXMHktTVV5RlNJVmVkYmppOWlJWFZVZ2tCNlQ4TnNXa0R5X0ZXaEI?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-04T09:18:12.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BbFhib1pJREYxLUNtWVlfUDRBRVdfVDdZSlBiMlJpSWRleFV6S3VVekRncVVJeTlxMlBlQUtoYm0xd1hxVS1ZeDdqYUtlV1U?oc=5",
+      "title": "Электромобили впервые обошли бензиновые машины по числу регистраций за 12 месяцев в ЕС - Виртуальный Брест",
+      "summary": "Электромобили впервые обошли бензиновые машины по числу регистраций за 12 месяцев в ЕС &nbsp;&nbsp; Виртуальный Брест",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BbFhib1pJREYxLUNtWVlfUDRBRVdfVDdZSlBiMlJpSWRleFV6S3VVekRncVVJeTlxMlBlQUtoYm0xd1hxVS1ZeDdqYUtlV1U?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-04T08:50:27.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMG1GUU01S3htSzFQeFBKaC0yR1FkRWt2NjZ4NWQ4aU9JLWUzX1k1dlYzcFJLNElMdUxaRkxQTXdabXRnM2xsdDloME85aDFXTk5kWXJzRTE1YTVnenZUeUVOejI5djJYTzMySlZScXhoVmNLZTlZNFVjLTJBNFByc0d2QkJVMGVaWkc0TEtKaHNpT19kVVZQTEk2OGJzUkNtcEd4aWN2cw?oc=5",
+      "title": "Украинцы стали реже покупать новые автомобили: как изменился рынок осенью - Delo.ua",
+      "summary": "Украинцы стали реже покупать новые автомобили: как изменился рынок осенью &nbsp;&nbsp; Delo.ua",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMG1GUU01S3htSzFQeFBKaC0yR1FkRWt2NjZ4NWQ4aU9JLWUzX1k1dlYzcFJLNElMdUxaRkxQTXdabXRnM2xsdDloME85aDFXTk5kWXJzRTE1YTVnenZUeUVOejI5djJYTzMySlZScXhoVmNLZTlZNFVjLTJBNFByc0d2QkJVMGVaWkc0TEtKaHNpT19kVVZQTEk2OGJzUkNtcEd4aWN2cw?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T08:44:48.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QUlI4QjV3MDJfb2RaVWhnMGgtb2ljVkZVektndDhLRERyb0JqR1BkREVYa2dpdXFNLUc1VEY2eDZaZXgtSC15SktiRUhmVGd2ckdJTjhBTUVkVHpiZnfSAV5BVV95cUxPUFJSOEI1dzAyX29kWlVoZzBoLW9pY1ZGVXpLZ3Q4S0REcm9CakdQZERFWGtnaXVxTS1HNVRGNng2WmV4LUgteUpLYkVIZlRndnJHSU44QU1FZFR6YmZ3?oc=5",
+      "title": "В России начали продавать самый надежный и долговечный автомобиль в мире. Сколько стоит «неубиваемая» Toyota - Автоновости дня",
+      "summary": "В России начали продавать самый надежный и долговечный автомобиль в мире. Сколько стоит «неубиваемая» Toyota &nbsp;&nbsp; Автоновости дня",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QUlI4QjV3MDJfb2RaVWhnMGgtb2ljVkZVektndDhLRERyb0JqR1BkREVYa2dpdXFNLUc1VEY2eDZaZXgtSC15SktiRUhmVGd2ckdJTjhBTUVkVHpiZnfSAV5BVV95cUxPUFJSOEI1dzAyX29kWlVoZzBoLW9pY1ZGVXpLZ3Q4S0REcm9CakdQZERFWGtnaXVxTS1HNVRGNng2WmV4LUgteUpLYkVIZlRndnJHSU44QU1FZFR6YmZ3?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T08:43:06.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZpUF9vUDRlbnJkMXFlS0RKeTNiU0ZHZTJkNDRxNVZlMlFfN2pHTzgzX3ZkcE1BcXlScUo2SUgyVzBhVnRTbkNHWVpNWGVUVWVvdk5OY2t4VG9JYWptRk5HeHZrZks5MzljSnI2TVVYZURKc293ZWtSOXZSSElPVENlRENlb2czTUZ1YUVIYW5iN0xuY1lZcHd2N3dJcUI4OG5Z?oc=5",
+      "title": "Автопарк медучреждений Гродненщины пополнился новыми автомобилями - Дзяннiца",
+      "summary": "Автопарк медучреждений Гродненщины пополнился новыми автомобилями &nbsp;&nbsp; Дзяннiца",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZpUF9vUDRlbnJkMXFlS0RKeTNiU0ZHZTJkNDRxNVZlMlFfN2pHTzgzX3ZkcE1BcXlScUo2SUgyVzBhVnRTbkNHWVpNWGVUVWVvdk5OY2t4VG9JYWptRk5HeHZrZks5MzljSnI2TVVYZURKc293ZWtSOXZSSElPVENlRENlb2czTUZ1YUVIYW5iN0xuY1lZcHd2N3dJcUI4OG5Z?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T08:24:55.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUk2MVBjSzIwU05iT2ZTUFdZVkw3ZEJNb1hYYm9USVQxZE5valpPQkRfTkRzZVM3eWFhdk4xTlhoQVZTSHJYWVgtT1hTMzdZOUZYRm1PMjFkZTA3ZUUxU3RwdTIwZlhjaGZOUmhMWTNWeWNNZFJmODBINmxjcGhidllYQlJXQlEwbnZGWk8waC1VeWM0M2l6RktyM05wbVHSAaQBQVVfeXFMTjJKcE5XZjZSM3NUOG9md2oweUN1cHh3S2R5ZldCNXh6Y3RINEJRTm1FbkZKRlJIejZDT3BiVnFhRXNwSUQ5bkZwd1o5Q3ZHaHRzdGdwdmdVTGFuSFhEa2thRm01bTI1d0FVSDhPU1FTU3JERXF5TXk1WVlsM0VCUjZicm9Zalg2MDhqcGNibHVYaXdNeHAzTDBoSnNDUXc5ZVItd0o?oc=5",
+      "title": "Автопарк медучреждений Гродненщины пополнился новыми автомобилями - NewGrodno.By",
+      "summary": "Автопарк медучреждений Гродненщины пополнился новыми автомобилями &nbsp;&nbsp; NewGrodno.By",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUk2MVBjSzIwU05iT2ZTUFdZVkw3ZEJNb1hYYm9USVQxZE5valpPQkRfTkRzZVM3eWFhdk4xTlhoQVZTSHJYWVgtT1hTMzdZOUZYRm1PMjFkZTA3ZUUxU3RwdTIwZlhjaGZOUmhMWTNWeWNNZFJmODBINmxjcGhidllYQlJXQlEwbnZGWk8waC1VeWM0M2l6RktyM05wbVHSAaQBQVVfeXFMTjJKcE5XZjZSM3NUOG9md2oweUN1cHh3S2R5ZldCNXh6Y3RINEJRTm1FbkZKRlJIejZDT3BiVnFhRXNwSUQ5bkZwd1o5Q3ZHaHRzdGdwdmdVTGFuSFhEa2thRm01bTI1d0FVSDhPU1FTU3JERXF5TXk1WVlsM0VCUjZicm9Zalg2MDhqcGNibHVYaXdNeHAzTDBoSnNDUXc5ZVItd0o?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T08:22:50.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnN6MHJyZk4wWWtnbHFseHAxZEhGdHBpRUZLeGxxYW9lTWpkSTZITmc0VUJ2cGtLRVc2NFcyWDJjcGJJMk9oMkxUWnlVZDhXYm5DMDI1bUpJMGIwSVA4SGhoaFNzN0EzUWw4OHJGYzJOQzg2Vkh1bFdURERLclpzODUtRTNsNHhVVDk0SS1qTWQzOUFQZnNxTHl0LVM4cnltQmx3V0FrUkRWNUZPcEF2S0lsSWNHb0lRY3VqSHcyY1RYZjhWa3FHaHBNaWdDZw?oc=5",
+      "title": "Районные больницы Гродненской области получили 10 новых автомобилей медицинской помощи - Новости Беларуси | БелТА",
+      "summary": "Районные больницы Гродненской области получили 10 новых автомобилей медицинской помощи &nbsp;&nbsp; Новости Беларуси | БелТА",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnN6MHJyZk4wWWtnbHFseHAxZEhGdHBpRUZLeGxxYW9lTWpkSTZITmc0VUJ2cGtLRVc2NFcyWDJjcGJJMk9oMkxUWnlVZDhXYm5DMDI1bUpJMGIwSVA4SGhoaFNzN0EzUWw4OHJGYzJOQzg2Vkh1bFdURERLclpzODUtRTNsNHhVVDk0SS1qTWQzOUFQZnNxTHl0LVM4cnltQmx3V0FrUkRWNUZPcEF2S0lsSWNHb0lRY3VqSHcyY1RYZjhWa3FHaHBNaWdDZw?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T08:20:36.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PX3BRMWZQSmthVHpKbzJIem1MSlJyeVozZnRVenUtQVVENC00ZE4xb1lHRUl3R0FYU1BENXRLOTBGVm5RYmxYMl95REYzeGNKdVJ5RHQ0UjZxZnhnaElQcEJn0gFiQVVfeXFMTU9fcFExZlBKa2FUekpvMkh6bUxKUnJ5WjNmdFV6dS1BVUQ0LTRkTjFvWUdFSXdHQVhTUEQ1dEs5MEZWblFibFgyX3lERjN4Y0p1UnlEdDRSNnFmeGdoSVBwQmc?oc=5",
+      "title": "Самый продаваемый автомобиль Китая официально появится в России: раскрыты комплектации нового Geely EX2 - Автоновости дня",
+      "summary": "Самый продаваемый автомобиль Китая официально появится в России: раскрыты комплектации нового Geely EX2 &nbsp;&nbsp; Автоновости дня",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PX3BRMWZQSmthVHpKbzJIem1MSlJyeVozZnRVenUtQVVENC00ZE4xb1lHRUl3R0FYU1BENXRLOTBGVm5RYmxYMl95REYzeGNKdVJ5RHQ0UjZxZnhnaElQcEJn0gFiQVVfeXFMTU9fcFExZlBKa2FUekpvMkh6bUxKUnJ5WjNmdFV6dS1BVUQ0LTRkTjFvWUdFSXdHQVhTUEQ1dEs5MEZWblFibFgyX3lERjN4Y0p1UnlEdDRSNnFmeGdoSVBwQmc?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T07:42:36.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXdvOTdYbW1sc1laeHRTaGVHelRVOFFlR0lQYWltRjdFcE54VFhSMlRmQ0U2TzZDdE05YTBmblZQejRTZWNmQjVnSTVRaTU2MWtWSXJ0Um1IcjNOSllNSFdqcGFzZUdDT3E2c0pjRUN6VXlPdkg3TjdMUm1LaGFNTUtqVmhZM3psSFdyM2ZubThZSjlrcVRYN0dZNksxd2pZWW1heE8teW1FRlJXRUHSAbIBQVVfeXFMTUJhbGRvWTd6c240eDh5N19yTGotUG9NdHM2czRQNkFWZnZQVW8zSDZLSmNVdDV1XzVtcktOdnFybVRDZHJ5cWFEX0k4MkppbmdMZDRqSGs5cnBhdXNyaVBnam56MkxTN3llR3Jua1RnalFUUzNYM1FMbDU3NEtXVEdFenFUVGNiRXViVDM1T2RzdEp6TV8wWXA1T1JvMWgzaGJaeDh1MGR5eVhpMXNRSGhMdw?oc=5",
+      "title": "Яндекс и EVM оснастят автомобили UMO навигацией без спутникового сигнала - speedme.ru",
+      "summary": "Яндекс и EVM оснастят автомобили UMO навигацией без спутникового сигнала &nbsp;&nbsp; speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXdvOTdYbW1sc1laeHRTaGVHelRVOFFlR0lQYWltRjdFcE54VFhSMlRmQ0U2TzZDdE05YTBmblZQejRTZWNmQjVnSTVRaTU2MWtWSXJ0Um1IcjNOSllNSFdqcGFzZUdDT3E2c0pjRUN6VXlPdkg3TjdMUm1LaGFNTUtqVmhZM3psSFdyM2ZubThZSjlrcVRYN0dZNksxd2pZWW1heE8teW1FRlJXRUHSAbIBQVVfeXFMTUJhbGRvWTd6c240eDh5N19yTGotUG9NdHM2czRQNkFWZnZQVW8zSDZLSmNVdDV1XzVtcktOdnFybVRDZHJ5cWFEX0k4MkppbmdMZDRqSGs5cnBhdXNyaVBnam56MkxTN3llR3Jua1RnalFUUzNYM1FMbDU3NEtXVEdFenFUVGNiRXViVDM1T2RzdEp6TV8wWXA1T1JvMWgzaGJaeDh1MGR5eVhpMXNRSGhMdw?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T07:38:11.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwNDYxbFkwQlpCb1d6LUV3RmtsWXlTNTh0M2ExMklhaG1veEdncVUwc25fZFI5V0JGZVllM0V5ZGd6UE0tNzlSZ245WFpxZ0IteWwtX1hfVGMzQdIBWkFVX3lxTFBwNDYxbFkwQlpCb1d6LUV3RmtsWXlTNTh0M2ExMklhaG1veEdncVUwc25fZFI5V0JGZVllM0V5ZGd6UE0tNzlSZ245WFpxZ0IteWwtX1hfVGMzQQ?oc=5",
+      "title": "В России появились первые автомобили с навигатором, который работает даже без GPS - Автоновости дня",
+      "summary": "В России появились первые автомобили с навигатором, который работает даже без GPS &nbsp;&nbsp; Автоновости дня",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwNDYxbFkwQlpCb1d6LUV3RmtsWXlTNTh0M2ExMklhaG1veEdncVUwc25fZFI5V0JGZVllM0V5ZGd6UE0tNzlSZ245WFpxZ0IteWwtX1hfVGMzQdIBWkFVX3lxTFBwNDYxbFkwQlpCb1d6LUV3RmtsWXlTNTh0M2ExMklhaG1veEdncVUwc25fZFI5V0JGZVllM0V5ZGd6UE0tNzlSZ245WFpxZ0IteWwtX1hfVGMzQQ?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-04T06:53:02.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWE5HWWFKdW1JVnVmYUgwTWtWWFBRQzBIejBSVEVyeUJ2MHRneGJqdWo5MmV2X3BpUE1kazZtMk55Y2RHMlI3djl6T2RLSkoxaE5aV29Ma3JBbTBjb0hmTXBxc3hZcUtObGt0Tm1kQTF2bk5fY0tSSHlmOEJ6VVR4ZTg2d0ljWFZ4LUdnRExqdml4aVBLNDNKY2VqUWxUM0lseHJV?oc=5",
+      "title": "Спрос на новые китайские автомобили в России вырос на 21% за год - Авто Mail",
+      "summary": "Спрос на новые китайские автомобили в России вырос на 21% за год &nbsp;&nbsp; Авто Mail",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWE5HWWFKdW1JVnVmYUgwTWtWWFBRQzBIejBSVEVyeUJ2MHRneGJqdWo5MmV2X3BpUE1kazZtMk55Y2RHMlI3djl6T2RLSkoxaE5aV29Ma3JBbTBjb0hmTXBxc3hZcUtObGt0Tm1kQTF2bk5fY0tSSHlmOEJ6VVR4ZTg2d0ljWFZ4LUdnRExqdml4aVBLNDNKY2VqUWxUM0lseHJV?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T05:15:08.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0teGVMWXlZeE5EbG1lR0VzcnRKNFpUT1E3TDJOYXZlM2Y5VTB4MG1fbUg3bllVc3A2dFJ2WllXZjhPQVpxbE96N0lMbGpLbFpTNjNfem5aV0ctNWtKY3BOS0VVNW9tWktQR213?oc=5",
+      "title": "Продажи новых легковых автомобилей в Мурманской области снизились в ноябре - Newsroom24",
+      "summary": "Продажи новых легковых автомобилей в Мурманской области снизились в ноябре &nbsp;&nbsp; Newsroom24",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0teGVMWXlZeE5EbG1lR0VzcnRKNFpUT1E3TDJOYXZlM2Y5VTB4MG1fbUg3bllVc3A2dFJ2WllXZjhPQVpxbE96N0lMbGpLbFpTNjNfem5aV0ctNWtKY3BOS0VVNW9tWktQR213?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T04:50:57.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV9lRTdibEg3bFNCTW9aVGJMenRSdHFTQ051YWF2Q053eWI1WElrY21xbVJQOVdVOEJIbndjNFljM0xkOUlyaEJhal9EMks0Sm5HTkxyd2M3a2NmTGM4X2V6S19yMjVYSHJzVmJFNXh0S1JHVWgxa1JJWWM3MEJPVVRuSVRuQdIBiwFBVV95cUxQWkt4bWlkOGd2Y1pBTXVjY2tFREpRc3IzemJDQXZzeDBGOEtiSktWb2ZGQWQ3S1VTQy1PdXBVUzUwRV9WZExuQW5yVnhPbHhGX0hRc3hrUi1zRlFuZnR5bF9jY0tueWVXdXVnTjYyWm9IdXB6OHJEVlRyUDR5ZGVUYW1ZWEZwUHdRR1c0?oc=5",
+      "title": "В Беларуси резко снизились продажи новых автомобилей - NewGrodno.By",
+      "summary": "В Беларуси резко снизились продажи новых автомобилей &nbsp;&nbsp; NewGrodno.By",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV9lRTdibEg3bFNCTW9aVGJMenRSdHFTQ051YWF2Q053eWI1WElrY21xbVJQOVdVOEJIbndjNFljM0xkOUlyaEJhal9EMks0Sm5HTkxyd2M3a2NmTGM4X2V6S19yMjVYSHJzVmJFNXh0S1JHVWgxa1JJWWM3MEJPVVRuSVRuQdIBiwFBVV95cUxQWkt4bWlkOGd2Y1pBTXVjY2tFREpRc3IzemJDQXZzeDBGOEtiSktWb2ZGQWQ3S1VTQy1PdXBVUzUwRV9WZExuQW5yVnhPbHhGX0hRc3hrUi1zRlFuZnR5bF9jY0tueWVXdXVnTjYyWm9IdXB6OHJEVlRyUDR5ZGVUYW1ZWEZwUHdRR1c0?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-04T02:50:35.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1hLYkJtWG8xd29MM2UyR3czdlcxTDMtZXVfUUZSdU5WV3ZIWm1pb2pYdGZ1ZUU5ZzU2SDVzOGEtR2xJX1NEN1JMZkhRQllLTEhOU08zVFpOZWtPLWI5MmZkZk5kcFU1OFpoa2ZMaTJZVjFCTlNXOEZJUHUzMzJfRk81Y0xBVUdmYTdLUjRyQ2Jvem9kMk1LTm1PdEhwTTJfeXlSWjBxaTFpMFd6T2ZJS29oWXRBWm1DektqbjE5ODJ2YW54cVJz?oc=5",
+      "title": "\"Машины всмятку\": новые кадры с места ДТП на улице Комсомольской в Южно-Сахалинске - АСТВ",
+      "summary": "\"Машины всмятку\": новые кадры с места ДТП на улице Комсомольской в Южно-Сахалинске &nbsp;&nbsp; АСТВ",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1hLYkJtWG8xd29MM2UyR3czdlcxTDMtZXVfUUZSdU5WV3ZIWm1pb2pYdGZ1ZUU5ZzU2SDVzOGEtR2xJX1NEN1JMZkhRQllLTEhOU08zVFpOZWtPLWI5MmZkZk5kcFU1OFpoa2ZMaTJZVjFCTlNXOEZJUHUzMzJfRk81Y0xBVUdmYTdLUjRyQ2Jvem9kMk1LTm1PdEhwTTJfeXlSWjBxaTFpMFd6T2ZJS29oWXRBWm1DektqbjE5ODJ2YW54cVJz?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T02:46:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpS3RwRHZUdzJXb3pLNktMczFYNl94SURSWTVEV2VQdGtfWmgzazZpa3RIWGNVR3ZHbzdmWUJUWjdibFZKUjlMcWRwbGpSYUJDdzZKQXpMR2lheEp2ZG03bVB1YjM?oc=5",
+      "title": "В Петербурге на автозаводах в 2027 году запустят новые модели машин - Newsroom24",
+      "summary": "В Петербурге на автозаводах в 2027 году запустят новые модели машин &nbsp;&nbsp; Newsroom24",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpS3RwRHZUdzJXb3pLNktMczFYNl94SURSWTVEV2VQdGtfWmgzazZpa3RIWGNVR3ZHbzdmWUJUWjdibFZKUjlMcWRwbGpSYUJDdzZKQXpMR2lheEp2ZG03bVB1YjM?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T01:34:11.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbW92c3ZVOVNwSXg0Z2dYNkRRQmR2ak1oR3VVRmdYRVBJTWNDbXY5dEVBLXdOem9hQUtvdWZBenpIVDdJME1KZVl0bmhkV2NWdDNiRGREYXhwVFlSVkNIRlVhMGJ0QzZjZFZ2ZXk5cW5UamlaN0ZOSjAyQU9vTTZZb2g5eXlwRzV4ZURaZFQzT00xM1ZxUWc?oc=5",
+      "title": "Снижение продаж: причины падения новых автомобилей в ноябре - togliatti24.ru",
+      "summary": "Снижение продаж: причины падения новых автомобилей в ноябре &nbsp;&nbsp; togliatti24.ru",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbW92c3ZVOVNwSXg0Z2dYNkRRQmR2ak1oR3VVRmdYRVBJTWNDbXY5dEVBLXdOem9hQUtvdWZBenpIVDdJME1KZVl0bmhkV2NWdDNiRGREYXhwVFlSVkNIRlVhMGJ0QzZjZFZ2ZXk5cW5UamlaN0ZOSjAyQU9vTTZZb2g5eXlwRzV4ZURaZFQzT00xM1ZxUWc?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-04T00:52:24.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zZGVEb1pfU0tkZy1uYXI4M1NaWjhXR0l3c0JjX2h1a3NOTXZ3UWVWcjRqaW5sS2Q4TFZwUU5zcE82UnJra3lucUMyckpTN1Vn0gFWQVVfeXFMTnFuYndQNmp1WlU4aWsxZzRFTUN3bGFmQjFzdjJSYW1BWkZ1Q2N4WVBSLTAtSXB2LUNTZ0I3ZmhhbXR6OUNON2cwdjlQSG9GbnpSRjNtNmc?oc=5",
+      "title": "Морозы могут застать водителей врасплох: эксперты назвали шесть вещей, которые нужно проверить в автомобиле - Авто Юга.ру",
+      "summary": "Морозы могут застать водителей врасплох: эксперты назвали шесть вещей, которые нужно проверить в автомобиле &nbsp;&nbsp; Авто Юга.ру",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zZGVEb1pfU0tkZy1uYXI4M1NaWjhXR0l3c0JjX2h1a3NOTXZ3UWVWcjRqaW5sS2Q4TFZwUU5zcE82UnJra3lucUMyckpTN1Vn0gFWQVVfeXFMTnFuYndQNmp1WlU4aWsxZzRFTUN3bGFmQjFzdjJSYW1BWkZ1Q2N4WVBSLTAtSXB2LUNTZ0I3ZmhhbXR6OUNON2cwdjlQSG9GbnpSRjNtNmc?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-03T20:15:00.000Z"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSE9JU1VGSWRDemlJWnJOQWZjLUJKak9adW9mRXAxX1VKZTZ5b0JPY0NRck5XRFhRVElTNElTYXZtbUdsTEgteTk1d2gxMHRWcXFlMXdjZThHM1ptdFVfbkd4dDBJUm5EZnlYN2FRcFpzd2hZc0cxdWc0N2dlbWF5eTdoOA?oc=5",
       "title": "Электромобили впервые обошли бензиновые машины по годовым продажам в ЕС - Авто.ру",
@@ -8,6 +176,38 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSE9JU1VGSWRDemlJWnJOQWZjLUJKak9adW9mRXAxX1VKZTZ5b0JPY0NRck5XRFhRVElTNElTYXZtbUdsTEgteTk1d2gxMHRWcXFlMXdjZThHM1ptdFVfbkd4dDBJUm5EZnlYN2FRcFpzd2hZc0cxdWc0N2dlbWF5eTdoOA?oc=5",
       "sourceLabel": "Google News · Электромобили",
       "publishedAt": "2026-12-03T20:00:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaOUZsdEhheGpNY3ZQTGowbFNBbHFybGVodHpHTVJ4NUtzNGZyVnFuVHY3SnktOXpOeFc4VE15RlBqVmNjV2c?oc=5",
+      "title": "По новым ГОСТам: как в России будут собирать автомобили - DEITA.RU",
+      "summary": "По новым ГОСТам: как в России будут собирать автомобили &nbsp;&nbsp; DEITA.RU",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaOUZsdEhheGpNY3ZQTGowbFNBbHFybGVodHpHTVJ4NUtzNGZyVnFuVHY3SnktOXpOeFc4VE15RlBqVmNjV2c?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T19:45:04.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3BBNWVfbDVWUzVsQXI0Qzdmcmc5YmlCTHRKQVZrangxN2t6SVpkUjhTUjM5Vnh6aWFTQzl0V2JqNlR0ZTh3cUpHZXRkR0UxNkhFYU1mZlZUd3ZWVzF2R1BrLTNJUXBBcG9QSU1uOXJ5MnhHYlpyUTRTdkYweHRXOFVFVUo2aW1y?oc=5",
+      "title": "Chery возглавила рейтинг продаж автомобилей в Израиле - DKNews.kz",
+      "summary": "Chery возглавила рейтинг продаж автомобилей в Израиле &nbsp;&nbsp; DKNews.kz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3BBNWVfbDVWUzVsQXI0Qzdmcmc5YmlCTHRKQVZrangxN2t6SVpkUjhTUjM5Vnh6aWFTQzl0V2JqNlR0ZTh3cUpHZXRkR0UxNkhFYU1mZlZUd3ZWVzF2R1BrLTNJUXBBcG9QSU1uOXJ5MnhHYlpyUTRTdkYweHRXOFVFVUo2aW1y?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-03T19:22:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WZ0cwb0k5Rk1nNG0xQlhXWmQ2ME1KSU8ta3o0aGFRVDBFNnh5YjF2cFZ0d0NybWpyNGNSdmZKQ0pLUEdPc3UyVTJsdXZXTXBkbFkteXViUW4zUjhzSm1XRUhsODZqdmV4YzlLV1U1ZWNVODdUTUFZbjVn0gF_QVVfeXFMT1dKN0JEQVNQaGpZOWlURm9qTktROHJBaFl5amp2OEd1XzFSR3lPNk1LVnNGQ3RqU0ZBYzB3X0hnY290NzVVeElZb1ZKUnhHaVhmV25UZzZqOElNZmpRU1hRV3R6SlJITW1UMjNGRU5jRVo3QkJIRUNobjVkVkQxaw?oc=5",
+      "title": "Названы самые популярные марки машин отечественного производства - За рулем",
+      "summary": "Названы самые популярные марки машин отечественного производства &nbsp;&nbsp; За рулем",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WZ0cwb0k5Rk1nNG0xQlhXWmQ2ME1KSU8ta3o0aGFRVDBFNnh5YjF2cFZ0d0NybWpyNGNSdmZKQ0pLUEdPc3UyVTJsdXZXTXBkbFkteXViUW4zUjhzSm1XRUhsODZqdmV4YzlLV1U1ZWNVODdUTUFZbjVn0gF_QVVfeXFMT1dKN0JEQVNQaGpZOWlURm9qTktROHJBaFl5amp2OEd1XzFSR3lPNk1LVnNGQ3RqU0ZBYzB3X0hnY290NzVVeElZb1ZKUnhHaVhmV25UZzZqOElNZmpRU1hRV3R6SlJITW1UMjNGRU5jRVo3QkJIRUNobjVkVkQxaw?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-03T19:10:10.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHZCLTg5cWdLX1FfS1Y3TDgtdGtyYXdEWms0N0FRVWFRM2tPUEVhWnlwX1cweTRITFJrUlYtX1hicURBSm4xMW5mcmszLXNyaHdkdjRfUTFkSHJWV1d0bTlOdHl2QlJ6YjlXRUpUTi01ZHhOZGRZZlZ5VEhlZjducDI0c3VDR1Q3azJxREtTY2pUdWVVN1AwVzZwQUJ0aWg2aEUwWTZTVG9TYkFDZHBKVm91TFg3Zw?oc=5",
+      "title": "Власти усложнят россиянам ввоз автомобилей с льготным утильсбором - Русская служба The Moscow Times",
+      "summary": "Власти усложнят россиянам ввоз автомобилей с льготным утильсбором &nbsp;&nbsp; Русская служба The Moscow Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHZCLTg5cWdLX1FfS1Y3TDgtdGtyYXdEWms0N0FRVWFRM2tPUEVhWnlwX1cweTRITFJrUlYtX1hicURBSm4xMW5mcmszLXNyaHdkdjRfUTFkSHJWV1d0bTlOdHl2QlJ6YjlXRUpUTi01ZHhOZGRZZlZ5VEhlZjducDI0c3VDR1Q3azJxREtTY2pUdWVVN1AwVzZwQUJ0aWg2aEUwWTZTVG9TYkFDZHBKVm91TFg3Zw?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-03T18:35:37.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGduT2ZVd2hXNk84bmx3eXY1bjY1cDROamtYQjBqNTVyTDloaDBmTzdDdlk0WU5TdTB2SHpoLTVHSG9BN1NvSlYwck90bTEzb1dJSnRTVW14Vy1ZazJMSF96VUdGRTB0S1hHMEVITEI1MVNQTm1pVWpISXd3MGdXTlpXUU40VURyMnV5VG5FdHM2NGU4V0U4NzJPMEZtQTh1eFgtekpOcDQ3LWJxT1BIdHN0RzJSZXFmOW84?oc=5",
@@ -26,6 +226,14 @@
       "publishedAt": "2026-12-03T17:46:27.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGVvd3NtTW85SXo0Y2RXUmVpTi1KRmFEdExPVmUzalJRNGtzSlJjcFZJMC16QW5FNjhfZVloRXBRVzJIZklxVWlrcWstbzNJenV0ZGhJRDhlZHlMMzYwc0lVdEpZaUpEQk9ldEdZblBLV3NsYmZtNlNSWTZMNlN2dzhHQ0lGbkk3c2VZSUpDaW5FbzBVU0FUUG5HN3d5MGxoZ0JvR2NB?oc=5",
+      "title": "Пострадавшим на работе жителям Мордовии вручили новые машины - Инфо РМ",
+      "summary": "Пострадавшим на работе жителям Мордовии вручили новые машины &nbsp;&nbsp; Инфо РМ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGVvd3NtTW85SXo0Y2RXUmVpTi1KRmFEdExPVmUzalJRNGtzSlJjcFZJMC16QW5FNjhfZVloRXBRVzJIZklxVWlrcWstbzNJenV0ZGhJRDhlZHlMMzYwc0lVdEpZaUpEQk9ldEdZblBLV3NsYmZtNlNSWTZMNlN2dzhHQ0lGbkk3c2VZSUpDaW5FbzBVU0FUUG5HN3d5MGxoZ0JvR2NB?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T17:40:37.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfSDFNLWpBcHVLZ0dvcUFHYjEwYkZJM2lwVHVlSFo0VUZjSEwtZFpaSjFhOXlVUzRWazViYmJWaHNydFQ4X1oyV1Y4Z0NvUGp40gFWQVVfeXFMTXNfLVFUTDgwNU9qQnRJNFNLYVRuTTNSY2ZhQVVYQTY3LWYxSlVYVmZadFhXbEhrWW9kZlFPc3B2a1hadVdlNlkycDA1UE5EUDllQjl0S0E?oc=5",
       "title": "Дилеры распродают автомобили, застоявшиеся на складах: какие новые иномарки отдают со скидками - Авто Юга.ру",
       "summary": "Дилеры распродают автомобили, застоявшиеся на складах: какие новые иномарки отдают со скидками &nbsp;&nbsp; Авто Юга.ру",
@@ -34,12 +242,36 @@
       "publishedAt": "2026-12-03T17:28:28.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVk8yNWFubFZ2bWl1WDI2Rmx2RExLX01tTGd5VzZZR0tGM3hlQjM2aVZwQU1ham1hR3N4QjkwcHBSeHhGNnYxbW9xblRMeXduT3RTRnlZV2JYYXhScjdxVzBMMTQzR3ZWM2JqYnppR3d4NEhfSHZZNnpHVFptQjhKaVlHNnVHaWRlWXhWbzlCMjB0V1NwVmFRTzRlMWE?oc=5",
-      "title": "В EuroNCAP назвали самые безопасные и опасные компактные автомобили - Авто.ру",
-      "summary": "В EuroNCAP назвали самые безопасные и опасные компактные автомобили &nbsp;&nbsp; Авто.ру",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVk8yNWFubFZ2bWl1WDI2Rmx2RExLX01tTGd5VzZZR0tGM3hlQjM2aVZwQU1ham1hR3N4QjkwcHBSeHhGNnYxbW9xblRMeXduT3RTRnlZV2JYYXhScjdxVzBMMTQzR3ZWM2JqYnppR3d4NEhfSHZZNnpHVFptQjhKaVlHNnVHaWRlWXhWbzlCMjB0V1NwVmFRTzRlMWE?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T13:50:00.000Z"
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KcGw2Zjk4b04wei1HM091YV9raFlTZWY4dl9maEFqbF9DRmdqNTRRaGJUY3lZdlRCZnNWRUtleGtJWUJYREY1OEYxLXdad2NYTzU5OUpKY9IBXEFVX3lxTFB5cHdsTTVFU2FtcEQwTExRWUhQck1RX1lfN0MzNmYzd0F4N2RzdUs4eTE4SmVNX1ZzaVdWbS1jWW8tb2luellpdTcxaGpWc042V0JXc1V4dWYzaWtv?oc=5",
+      "title": "Он стоит дешевле популярных Haval, Tenet и Geely: в Россию привезли новый надежный кроссовер Honda - Автоновости дня",
+      "summary": "Он стоит дешевле популярных Haval, Tenet и Geely: в Россию привезли новый надежный кроссовер Honda &nbsp;&nbsp; Автоновости дня",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KcGw2Zjk4b04wei1HM091YV9raFlTZWY4dl9maEFqbF9DRmdqNTRRaGJUY3lZdlRCZnNWRUtleGtJWUJYREY1OEYxLXdad2NYTzU5OUpKY9IBXEFVX3lxTFB5cHdsTTVFU2FtcEQwTExRWUhQck1RX1lfN0MzNmYzd0F4N2RzdUs4eTE4SmVNX1ZzaVdWbS1jWW8tb2luellpdTcxaGpWc042V0JXc1V4dWYzaWtv?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T15:29:08.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzdXdUg4YmFhamdHUVZPLURXV0NvWjYwZEZFZnEyUzJvSG9xRVk2Qm1qMkJDWmNPbDZMVDJuN2NORFloTTZRWUotZ2otLVJvRW5GZDBpeWhhMHhZdXY5Sno5LV9GdVZvRk42M1F6Y3dpbUg4LVRuWkFCdDIxQ0Z4MWxHR2hkb0NZRGoyb2FsTklxeTdHN0ZiNEdVSTZXZTd3RzV0d1JHeWtYbzFyYU01WXVB?oc=5",
+      "title": "Xiaomi расширяет линейку Mijia в России: новые стиральные машины и холодильники - Rozetked.me",
+      "summary": "Xiaomi расширяет линейку Mijia в России: новые стиральные машины и холодильники &nbsp;&nbsp; Rozetked.me",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzdXdUg4YmFhamdHUVZPLURXV0NvWjYwZEZFZnEyUzJvSG9xRVk2Qm1qMkJDWmNPbDZMVDJuN2NORFloTTZRWUotZ2otLVJvRW5GZDBpeWhhMHhZdXY5Sno5LV9GdVZvRk42M1F6Y3dpbUg4LVRuWkFCdDIxQ0Z4MWxHR2hkb0NZRGoyb2FsTklxeTdHN0ZiNEdVSTZXZTd3RzV0d1JHeWtYbzFyYU01WXVB?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T15:15:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHdXNnA3NGN1RjVucWd1VlFKSmNNX0ZCSmNjc2pWM3EtczNHTW14ODZKNHNtNkZCaU9KN2w1czc0VDhBZkRUX0lwQWJGM0hXM1FOYnhqX21PUWYtdVZSeWtVUE1iam1INDY5RjZHV21VcWVvRnFyTDd1TllLeE5CTFg1cnFGZDBhT0NRSlctSS1CYXg0N0ZDM2NCX1hRYXVudS00T0l6SjBmVjA?oc=5",
+      "title": "Продажи новых легковых автомобилей в России в ноябре снизились на 17,7% - ГИПОРТ",
+      "summary": "Продажи новых легковых автомобилей в России в ноябре снизились на 17,7% &nbsp;&nbsp; ГИПОРТ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHdXNnA3NGN1RjVucWd1VlFKSmNNX0ZCSmNjc2pWM3EtczNHTW14ODZKNHNtNkZCaU9KN2w1czc0VDhBZkRUX0lwQWJGM0hXM1FOYnhqX21PUWYtdVZSeWtVUE1iam1INDY5RjZHV21VcWVvRnFyTDd1TllLeE5CTFg1cnFGZDBhT0NRSlctSS1CYXg0N0ZDM2NCX1hRYXVudS00T0l6SjBmVjA?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T15:08:38.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmVLU19mMHpJc0JIRDFPMGFtOVBISFU2dTltZGNQRmlaRHR1Nkp4bDFiM0h4Zm9oN0JvT2RzVlo3MGdITlJtdXhjSWlfbk5DOWdQWHRvaUFqV05CcXIxNVhKcldlM1dSRUFVSGdyaXNHcUxjX1BBVWI2SWwwd1cySmFUQ3hCdW15RWdLeHJ3?oc=5",
+      "title": "Пять главных новинок ноября в Китае. Что нужно знать о самых интересных премьерах - Китайские автомобили",
+      "summary": "Пять главных новинок ноября в Китае. Что нужно знать о самых интересных премьерах &nbsp;&nbsp; Китайские автомобили",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmVLU19mMHpJc0JIRDFPMGFtOVBISFU2dTltZGNQRmlaRHR1Nkp4bDFiM0h4Zm9oN0JvT2RzVlo3MGdITlJtdXhjSWlfbk5DOWdQWHRvaUFqV05CcXIxNVhKcldlM1dSRUFVSGdyaXNHcUxjX1BBVWI2SWwwd1cySmFUQ3hCdW15RWdLeHJ3?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T15:00:15.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORTRmUGtYRTdsaEVVanhiWkFtZXcyX0xGQzlCMjZ0eWFDc0Fydl9OelFsZnppTE5PejJUQVF5T3pONG9aQW9hbVRMc2xkOGNRb1ZmLXB2MkhjQWFQdXZBY2RBZHdIU2Q0MnpXeGVNRjJoNVg0bmhSNUdPajVxWE5hZU9WcTJ5c0lEcURsdWZpNnpQUjg?oc=5",
@@ -50,276 +282,44 @@
       "publishedAt": "2026-12-03T13:30:43.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDU1R2FPX3cwV1pLaW9NTTFSY3lzSkZ6MnBVblhja3dZaHFpOVFzZFFLVUR1d0ZuZkNHN1p6RkVObzB1TDlmc3ZhZ01HT2doRDNSUklvUmdEd0RvT3g4WmdJUHlMU29DUmUxUm85azU1YTk2RnNiZ2NwMURlVDZNU2RrLWVMVWJ2ZjhQTjVNblBYRW9sZmfSAZoBQVVfeXFMT1p5anJ0cEo3aGhLNzJMZ3pua2ZaVkhCY1Z2MjRWRGxsandUWEUtQWxQTHBZNzhkdVhMd0w5OGJ0OVZkX0NFV1BQdlJhNmJodDRENnZFRm11aklaMTZJOGd1UVpIc3VQQVd1WnFkSDUyM2dwbFNRWHA1U1AtU2w0ZWl1Yk1FRGgxcktiR3UwM28wQU1FTE11dTRGQQ?oc=5",
+      "title": "Edmunds назвал восемь лучших новых автомобилей 2027 года - speedme.ru",
+      "summary": "Edmunds назвал восемь лучших новых автомобилей 2027 года &nbsp;&nbsp; speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDU1R2FPX3cwV1pLaW9NTTFSY3lzSkZ6MnBVblhja3dZaHFpOVFzZFFLVUR1d0ZuZkNHN1p6RkVObzB1TDlmc3ZhZ01HT2doRDNSUklvUmdEd0RvT3g4WmdJUHlMU29DUmUxUm85azU1YTk2RnNiZ2NwMURlVDZNU2RrLWVMVWJ2ZjhQTjVNblBYRW9sZmfSAZoBQVVfeXFMT1p5anJ0cEo3aGhLNzJMZ3pua2ZaVkhCY1Z2MjRWRGxsandUWEUtQWxQTHBZNzhkdVhMd0w5OGJ0OVZkX0NFV1BQdlJhNmJodDRENnZFRm11aklaMTZJOGd1UVpIc3VQQVd1WnFkSDUyM2dwbFNRWHA1U1AtU2w0ZWl1Yk1FRGgxcktiR3UwM28wQU1FTE11dTRGQQ?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T13:12:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45eEJxYW9OYmM0QWJXVmp6YzllTUlIVndUMHd0bmFiaW5iN0hma1lJcVFxaWIwRXVnZ21GdjFKT0hhNnI0X2JSVkZSS2pHN0p5RFBpOFNsNA?oc=5",
+      "title": "Для курских судов купили два новых автомобиля «Москвич» - Друг для друга",
+      "summary": "Для курских судов купили два новых автомобиля «Москвич» &nbsp;&nbsp; Друг для друга",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45eEJxYW9OYmM0QWJXVmp6YzllTUlIVndUMHd0bmFiaW5iN0hma1lJcVFxaWIwRXVnZ21GdjFKT0hhNnI0X2JSVkZSS2pHN0p5RFBpOFNsNA?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T11:57:59.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZV9WeUZ6NVlmeUJWbEppZDZiMmgyUnZsVkJNNUpzWGt6NkhCQmJKMWlabG9LNnI5QkdkeS1INmJXb2gyTW1UY0RxaGFwaHMxSmppWmd6ajVzRFNCbk5iWDlqYmZud2MwZGtaQlpSQXo2bGdPUU5OaGpJN3N4WC1Fa0pjWU11S3p1eVY0b1RDZEpvMlQ2LXNfanVCMTVybWRXN1lNWmhsWXVHeDMtQ2pseW1rVzhPYks3MzlFODVLelBRS1RMR0JKeEQzaUtNajdhUjZ3cmRGLTI?oc=5",
+      "title": "Продажи Volvo упали на 17%, несмотря на растущий интерес к электромобилям марки - TKS.RU",
+      "summary": "Продажи Volvo упали на 17%, несмотря на растущий интерес к электромобилям марки &nbsp;&nbsp; TKS.RU",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZV9WeUZ6NVlmeUJWbEppZDZiMmgyUnZsVkJNNUpzWGt6NkhCQmJKMWlabG9LNnI5QkdkeS1INmJXb2gyTW1UY0RxaGFwaHMxSmppWmd6ajVzRFNCbk5iWDlqYmZud2MwZGtaQlpSQXo2bGdPUU5OaGpJN3N4WC1Fa0pjWU11S3p1eVY0b1RDZEpvMlQ2LXNfanVCMTVybWRXN1lNWmhsWXVHeDMtQ2pseW1rVzhPYks3MzlFODVLelBRS1RMR0JKeEQzaUtNajdhUjZ3cmRGLTI?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-03T11:48:29.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVTA0clBBOF9TMWxTUkZ6WWxfbHd4T0xzeVNQeEl0V0Vzcl84VU00WmtuWHpWWVY0ckZoQ3FwMkZlQTViUFVCc09Eb0ZVUXPSAVRBVV95cUxOQzlwMWkwTXp6NFZ1emcyVmhnbjlnaHdzN2xuUU9iOVY0WW5yUkxmblIyVWZSVnZ1WDRUREg5T2RWcWx3dUVoWFVqNlBWU1FaRV9tSFo?oc=5",
+      "title": "Продажи новых автомобилей ушли в минус: какие факторы снизили спрос в ноябре - Автоновости дня",
+      "summary": "Продажи новых автомобилей ушли в минус: какие факторы снизили спрос в ноябре &nbsp;&nbsp; Автоновости дня",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVTA0clBBOF9TMWxTUkZ6WWxfbHd4T0xzeVNQeEl0V0Vzcl84VU00WmtuWHpWWVY0ckZoQ3FwMkZlQTViUFVCc09Eb0ZVUXPSAVRBVV95cUxOQzlwMWkwTXp6NFZ1emcyVmhnbjlnaHdzN2xuUU9iOVY0WW5yUkxmblIyVWZSVnZ1WDRUREg5T2RWcWx3dUVoWFVqNlBWU1FaRV9tSFo?oc=5",
+      "sourceLabel": "Google News · Автомобили",
+      "publishedAt": "2026-12-03T10:56:40.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Z280d09SMXpib0s5cGNkWTdoUFBpV25sWDFBR1JBaXhsS0ZoQW9uRkZHVTdidmE1ejBYU1NvbTdLSjYtVURBUFNNenRiN0ExVEcxcmNqVkRuUW9xQi1lVzJiMUxCTVBjclV3QWxwSjFwMWtlcVHSAXZBVV95cUxNd2dvNHdPUjF6Ym9LOXBjZFk3aFBQaVdubFgxQUdSQWl4bEtGaEFvbkZGR1U3YnZhNXowWFNTb203S0o2LVVEQVBTTXp0YjdBMVRHMXJjalZEblFvcUItZVcyYjFMQk1QY3JVd0FscEoxcDFrZXFR?oc=5",
       "title": "АвтоВАЗ отметил исторический рекорд: какой автомобиль получил порядковый номер 32 000 000 - Автоновости дня",
       "summary": "АвтоВАЗ отметил исторический рекорд: какой автомобиль получил порядковый номер 32 000 000 &nbsp;&nbsp; Автоновости дня",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Z280d09SMXpib0s5cGNkWTdoUFBpV25sWDFBR1JBaXhsS0ZoQW9uRkZHVTdidmE1ejBYU1NvbTdLSjYtVURBUFNNenRiN0ExVEcxcmNqVkRuUW9xQi1lVzJiMUxCTVBjclV3QWxwSjFwMWtlcVHSAXZBVV95cUxNd2dvNHdPUjF6Ym9LOXBjZFk3aFBQaVdubFgxQUdSQWl4bEtGaEFvbkZGR1U3YnZhNXowWFNTb203S0o2LVVEQVBTTXp0YjdBMVRHMXJjalZEblFvcUItZVcyYjFMQk1QY3JVd0FscEoxcDFrZXFR?oc=5",
       "sourceLabel": "Google News · Автомобили",
       "publishedAt": "2026-12-03T10:27:23.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFFOT3dGUHY1ME51ZUF0ekFiR3BjVjJFbGY5RVJsMmpKaW9fU3k0Z3lwWkVzYVZxQVpHVzZ0d3dTSGdrTkxrLU1XTVpRX19Md1FpamxhTi00NEJwdU1Yemx1V0RGX0k3bmlrenJlMEhNeG9iRDZFUzdBdnA2RFZmMWp6RXFXQnBCdlN1bnFDU3pIQWFfNUlDb3FaOXZSZ2ZGRzRwOUZza01yelNVNXdZ?oc=5",
-      "title": "Автомобиль насмерть сбил человека на подъезде к Североморску - Хибины.ру",
-      "summary": "Автомобиль насмерть сбил человека на подъезде к Североморску &nbsp;&nbsp; Хибины.ру",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFFOT3dGUHY1ME51ZUF0ekFiR3BjVjJFbGY5RVJsMmpKaW9fU3k0Z3lwWkVzYVZxQVpHVzZ0d3dTSGdrTkxrLU1XTVpRX19Md1FpamxhTi00NEJwdU1Yemx1V0RGX0k3bmlrenJlMEhNeG9iRDZFUzdBdnA2RFZmMWp6RXFXQnBCdlN1bnFDU3pIQWFfNUlDb3FaOXZSZ2ZGRzRwOUZza01yelNVNXdZ?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T10:10:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlFYUzkxT0h2T2xtWlpHb2ZsYUVJSDVrRmFCNzBRdkRWM0pMaUdhbmJLcHNnNndrOHBLVUhQcjBHa3RZOWg2bXBiUTRtZ2k5QjcwZ1doN3Z0TkUyTTJsZ3IxZHAzV080WFAyTmNUMGJYdGV5SzFZN2luamtlTmg0SkE3VzZLejFGSlJlY2tqSXFQWUduVUF1c1hTRDZuVFRMTWZCRXd2ZWRlQdIBrgFBVV95cUxNWWRaeTBDWUxoZ1M1RFlRbFNXVXFpazN0U2IxQTZuSXV4RjJDZmpRbWVFZXEyZ1ZMaFJEbjY0ZFFWRXp5Z2oxMTRoTWNkZTJ6MXFvelZDby1ER3Rxak91SWpfNFRWMzJlMnR3MUhuMWFveXVLREhLMERnNlowRFh1ZER1bm1CSVVyZ3NnT0tKN3hET0I0ZnZmUzV4d05kdzZ2aEVzUWpEeTM0Q3hzaGc?oc=5",
-      "title": "Автомеханик Степанцов объяснил, как открыть примерзшую дверь автомобиля - speedme.ru",
-      "summary": "Автомеханик Степанцов объяснил, как открыть примерзшую дверь автомобиля &nbsp;&nbsp; speedme.ru",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlFYUzkxT0h2T2xtWlpHb2ZsYUVJSDVrRmFCNzBRdkRWM0pMaUdhbmJLcHNnNndrOHBLVUhQcjBHa3RZOWg2bXBiUTRtZ2k5QjcwZ1doN3Z0TkUyTTJsZ3IxZHAzV080WFAyTmNUMGJYdGV5SzFZN2luamtlTmg0SkE3VzZLejFGSlJlY2tqSXFQWUduVUF1c1hTRDZuVFRMTWZCRXd2ZWRlQdIBrgFBVV95cUxNWWRaeTBDWUxoZ1M1RFlRbFNXVXFpazN0U2IxQTZuSXV4RjJDZmpRbWVFZXEyZ1ZMaFJEbjY0ZFFWRXp5Z2oxMTRoTWNkZTJ6MXFvelZDby1ER3Rxak91SWpfNFRWMzJlMnR3MUhuMWFveXVLREhLMERnNlowRFh1ZER1bm1CSVVyZ3NnT0tKN3hET0I0ZnZmUzV4d05kdzZ2aEVzUWpEeTM0Q3hzaGc?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T10:09:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTF5S2diY2xyS3FSTFlUWF90WUFpR21aUUVybE1UT1A3VFFDZWhzTU5hRkQ2Z2MxNUZlbEgxeHdfQnpocG1nN05EZTlKTE5XQlRtUHJCNDdXNnk0YkY5Z3IwS09VMlJNeWtxTW1WbUxGZ3ZPSG43YXNyWlg1aHRJTjNDdU5xX0R2VWZoSkdBUjUtaTBwYmlsUVB6eDVxQQ?oc=5",
-      "title": "В Китае назвали самые ликвидные гибриды и электромобили. Лидера хорошо знают в России - Китайские автомобили",
-      "summary": "В Китае назвали самые ликвидные гибриды и электромобили. Лидера хорошо знают в России &nbsp;&nbsp; Китайские автомобили",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTF5S2diY2xyS3FSTFlUWF90WUFpR21aUUVybE1UT1A3VFFDZWhzTU5hRkQ2Z2MxNUZlbEgxeHdfQnpocG1nN05EZTlKTE5XQlRtUHJCNDdXNnk0YkY5Z3IwS09VMlJNeWtxTW1WbUxGZ3ZPSG43YXNyWlg1aHRJTjNDdU5xX0R2VWZoSkdBUjUtaTBwYmlsUVB6eDVxQQ?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T09:54:35.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1veGc5c3pRbHVMc25pd0ZlNVZmSVp1MGZ2OUxVdjVrTjlvclpYNlJZMkZkbXhhb05EZ2JuQmp4YXFncGN5YVNpeVhZcEkwUF9YcGVLNnNR0gFbQVVfeXFMTVhnNGdqdWNMVzJPOWMtd25Xek1CUWhfVndsUzEydEgta0x4LWNRMFFrbkctQ0RPSHJXZkFDU3VlS2Y0TzZSXzlRWmstQXgtN0JkQlZwZ0dMNVE5Zw?oc=5",
-      "title": "Самые новые автомобили в Украине в ноябре: топ-10 моделей - Мінфін",
-      "summary": "Самые новые автомобили в Украине в ноябре: топ-10 моделей &nbsp;&nbsp; Мінфін",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1veGc5c3pRbHVMc25pd0ZlNVZmSVp1MGZ2OUxVdjVrTjlvclpYNlJZMkZkbXhhb05EZ2JuQmp4YXFncGN5YVNpeVhZcEkwUF9YcGVLNnNR0gFbQVVfeXFMTVhnNGdqdWNMVzJPOWMtd25Xek1CUWhfVndsUzEydEgta0x4LWNRMFFrbkctQ0RPSHJXZkFDU3VlS2Y0TzZSXzlRWmstQXgtN0JkQlZwZ0dMNVE5Zw?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T09:44:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXhUZnBrN3VsRnZwelQxZ2xaS3JQMm5MQ0RfU3Ezd21WU1dYZ2dwVTMxTVlGc1dyMXNlWm1HTU5XZ2FaOUp0cU93Q25JSGFxb0gwejJTVkFoUUZSSzZrX1Zsc3dPYmdpWGRZZVowN0gyVFl1MDk3VjZPX3p0Tlg3RVJwWkQySHZQYmYtWWdvblNwZUnSAZgBQVVfeXFMT2pEamhnLVVXbzJHdXhOamxtUVVrbUVWNFp4VXNhUktGY1VPUnV3aG9qY1Z2Yi0tdmdDbHdwZW4wTlowZTIyNVNxV0tNaUFBY1RNYWotdndrUHcwNlgyVUZ0bUlxcXpiZXF0Q3QzRWVJVmdVWUJPY1hmRWt6a2FLZ25nMGZjOUhYR1ZPOUZESl9NVXMzZGVEd0I?oc=5",
-      "title": "Около тысячи брошенных автомобилей выявили в Гродно за год - NewGrodno.By",
-      "summary": "Около тысячи брошенных автомобилей выявили в Гродно за год &nbsp;&nbsp; NewGrodno.By",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXhUZnBrN3VsRnZwelQxZ2xaS3JQMm5MQ0RfU3Ezd21WU1dYZ2dwVTMxTVlGc1dyMXNlWm1HTU5XZ2FaOUp0cU93Q25JSGFxb0gwejJTVkFoUUZSSzZrX1Zsc3dPYmdpWGRZZVowN0gyVFl1MDk3VjZPX3p0Tlg3RVJwWkQySHZQYmYtWWdvblNwZUnSAZgBQVVfeXFMT2pEamhnLVVXbzJHdXhOamxtUVVrbUVWNFp4VXNhUktGY1VPUnV3aG9qY1Z2Yi0tdmdDbHdwZW4wTlowZTIyNVNxV0tNaUFBY1RNYWotdndrUHcwNlgyVUZ0bUlxcXpiZXF0Q3QzRWVJVmdVWUJPY1hmRWt6a2FLZ25nMGZjOUhYR1ZPOUZESl9NVXMzZGVEd0I?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T09:06:11.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85OEh1SFYydDhoRzJTN0U4TFBZV1JXSnNnYWtZcEFEVHJEVlZtMENQVHVJOGRpVkcwNXMwemEyUnhGekhwOW5ITHc5aExWaVJjSEtOYXprMNIBXEFVX3lxTFBKd2NOaFluM3dGVjNFcHdCbTNhMEtnVXRtQmVTTEI1Y1NyX1RNWlV4VmpYbjl4NnpjWjFUa3FkMF9CV3VVUG5heGlsNlloN29SZ0ZrbDRLcHNSWG94?oc=5",
-      "title": "В России появятся шесть новых автомобилей с сервисами Яндекса. Что это за машины - Автоновости дня",
-      "summary": "В России появятся шесть новых автомобилей с сервисами Яндекса. Что это за машины &nbsp;&nbsp; Автоновости дня",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85OEh1SFYydDhoRzJTN0U4TFBZV1JXSnNnYWtZcEFEVHJEVlZtMENQVHVJOGRpVkcwNXMwemEyUnhGekhwOW5ITHc5aExWaVJjSEtOYXprMNIBXEFVX3lxTFBKd2NOaFluM3dGVjNFcHdCbTNhMEtnVXRtQmVTTEI1Y1NyX1RNWlV4VmpYbjl4NnpjWjFUa3FkMF9CV3VVUG5heGlsNlloN29SZ0ZrbDRLcHNSWG94?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T08:18:42.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Vdl9qVEVvV3dwbV9tTElydTRKTFVBVllwVEFzanpOaExXUDhuX2NDY1JLREVuMWJ5dExaQWFmLTB1SWFjTS01MW1iMHI?oc=5",
-      "title": "Автомобиль жителя Гая оказался залит краской на платной парковке в аэропорту Оренбурга - Новости Оренбурга Orenday.ru",
-      "summary": "Автомобиль жителя Гая оказался залит краской на платной парковке в аэропорту Оренбурга &nbsp;&nbsp; Новости Оренбурга Orenday.ru",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Vdl9qVEVvV3dwbV9tTElydTRKTFVBVllwVEFzanpOaExXUDhuX2NDY1JLREVuMWJ5dExaQWFmLTB1SWFjTS01MW1iMHI?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T07:57:54.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yamt6M1dVaE5TRVJDSHozdzFGNGFKZFI5OF9jYkRHWm9tRy0weWhJTmp3TUo3NzlQc090VWRhWEwwMUw0dGtHN2pnejZyeWV5cm1FZWxIcw?oc=5",
-      "title": "Пожар на Софийской набирает обороты. Горят веранда и три автомобиля - ФОНТАНКА.ру",
-      "summary": "Пожар на Софийской набирает обороты. Горят веранда и три автомобиля &nbsp;&nbsp; ФОНТАНКА.ру",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yamt6M1dVaE5TRVJDSHozdzFGNGFKZFI5OF9jYkRHWm9tRy0weWhJTmp3TUo3NzlQc090VWRhWEwwMUw0dGtHN2pnejZyeWV5cm1FZWxIcw?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T07:34:24.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PLUhFSUhQMzM3QXdENEtKSEM4YVBMdGhIVVY3OHNtWkdacDl5STNWNFRSLVU3REpCNDM4dm4yaTJjdHJMNWlWRWZrc0JyZnNLanBJaGpGTXY2Qlg3YmZKTjd5U211NS1HY1Y4d2tJNTMxbWVLRzRCSXdwRU4?oc=5",
-      "title": "4 кроссовера, лифтбэк и минивэн. Какие новинки Xpeng появятся в России в 2027 году - Китайские автомобили",
-      "summary": "4 кроссовера, лифтбэк и минивэн. Какие новинки Xpeng появятся в России в 2027 году &nbsp;&nbsp; Китайские автомобили",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PLUhFSUhQMzM3QXdENEtKSEM4YVBMdGhIVVY3OHNtWkdacDl5STNWNFRSLVU3REpCNDM4dm4yaTJjdHJMNWlWRWZrc0JyZnNLanBJaGpGTXY2Qlg3YmZKTjd5U211NS1HY1Y4d2tJNTMxbWVLRzRCSXdwRU4?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T07:33:05.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkc1UkdZdFNDTThCUGZVNjEzZjlaQXZaZDRJYUpQR0h5QlJPNHdRRjhvY0dhOVhjZGlCeHlvQmlLTlNjdHlndUQwSUxvM3hpVlg5QldQZVpjY1diOUFtWHNEdkZIc2habDNZVGlXdjZvdHVabGc?oc=5",
-      "title": "В России доля машин с пробегом превысила 82%: на 1 новый автомобиль теперь приходится 4,6 сделки - CenyAvto.com",
-      "summary": "В России доля машин с пробегом превысила 82%: на 1 новый автомобиль теперь приходится 4,6 сделки &nbsp;&nbsp; CenyAvto.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkc1UkdZdFNDTThCUGZVNjEzZjlaQXZaZDRJYUpQR0h5QlJPNHdRRjhvY0dhOVhjZGlCeHlvQmlLTlNjdHlndUQwSUxvM3hpVlg5QldQZVpjY1diOUFtWHNEdkZIc2habDNZVGlXdjZvdHVabGc?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T07:23:23.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41UWRlX21nbHNvTnlYSi16ZDcwMnZYX3ExdlBDa2xIZF9qZWFUaHlRT0hWTG9yeU81RjhwWlNIQUMzSVpzYllv?oc=5",
-      "title": "Для свердловских депутатов Госдумы арендуют дюжину черных отечественных авто - URA.RU",
-      "summary": "Для свердловских депутатов Госдумы арендуют дюжину черных отечественных авто &nbsp;&nbsp; URA.RU",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41UWRlX21nbHNvTnlYSi16ZDcwMnZYX3ExdlBDa2xIZF9qZWFUaHlRT0hWTG9yeU81RjhwWlNIQUMzSVpzYllv?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-03T06:41:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDRWbG02M1hseEpZX2YxSEcwUGJPZUd2RmpfS0JPNUo5WDhwa0NLQVBTWFBsZkhzb3l4Sms4ekp5dVR2QUYySk14bkduSjJjNHNIQl9nRTBmblZ4OVRXMkhvVmRua2hFZnE3dk1NREdyME1lX3pKalBvRUphaEFlN1RNTnJya1NYS0RyT3lZT3hxMjFVamxpMXNzSUJxci1YYVJzVFpzZDVmNDDSAa8BQVVfeXFMUGgyMExEYkV1ZHU2eEg2M1Bjckh2YW5GdkFuRDZJYk1IUjI4c1Fvbk9YQWQ4Tk4xaVpydjNHUmQzNUx4ODlCWkxpX2N1Z010cVpsM0JXMFJlQVJfbEY5LWtfeWJDM3B3R0t0STBKREhuaFMwT01fVXQyMXRWYUdTZkw3UlhxbmdmOWFObUlzYWx5YUhUTWlULWpEdkF1US0ybTdSOXloNEZRVVlmLXZGYw?oc=5",
-      "title": "АВТОСТАТ назвал самые продаваемые автомобили в России в ноябре 2026 года - speedme.ru",
-      "summary": "АВТОСТАТ назвал самые продаваемые автомобили в России в ноябре 2026 года &nbsp;&nbsp; speedme.ru",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDRWbG02M1hseEpZX2YxSEcwUGJPZUd2RmpfS0JPNUo5WDhwa0NLQVBTWFBsZkhzb3l4Sms4ekp5dVR2QUYySk14bkduSjJjNHNIQl9nRTBmblZ4OVRXMkhvVmRua2hFZnE3dk1NREdyME1lX3pKalBvRUphaEFlN1RNTnJya1NYS0RyT3lZT3hxMjFVamxpMXNzSUJxci1YYVJzVFpzZDVmNDDSAa8BQVVfeXFMUGgyMExEYkV1ZHU2eEg2M1Bjckh2YW5GdkFuRDZJYk1IUjI4c1Fvbk9YQWQ4Tk4xaVpydjNHUmQzNUx4ODlCWkxpX2N1Z010cVpsM0JXMFJlQVJfbEY5LWtfeWJDM3B3R0t0STBKREhuaFMwT01fVXQyMXRWYUdTZkw3UlhxbmdmOWFObUlzYWx5YUhUTWlULWpEdkF1US0ybTdSOXloNEZRVVlmLXZGYw?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T05:48:52.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQm5LdXg1bkhGa25fYm9NcEdsTkQ4UXBrUjBCRVJrZklnNUpaVUhZTWtrNFJzS3BHTmF0RnB3Z1V3QUlKZHkzVG5QbC01MzRuQjYzYVRaSGVLcEZLTl9xQU1lRUVncVFKMDZPWENQXy1HV2RZbnJyUTMzejJGMXA0bUJlVG9ZUHFfaTdvQzVSOVZ3eUh3c1dVSE1aaEhHLXNUZFRXTE41cWJYNWVSbEtjQjd3WGpPbjBtWlNJdUZpT2Q2ZnVyczV3ZzZ4dTdoRF8yN2stV2tyYWJRY0NN?oc=5",
-      "title": "Автостат сообщил о снижении продаж новых автомобилей на 14,5% - InvestFuture",
-      "summary": "Автостат сообщил о снижении продаж новых автомобилей на 14,5% &nbsp;&nbsp; InvestFuture",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQm5LdXg1bkhGa25fYm9NcEdsTkQ4UXBrUjBCRVJrZklnNUpaVUhZTWtrNFJzS3BHTmF0RnB3Z1V3QUlKZHkzVG5QbC01MzRuQjYzYVRaSGVLcEZLTl9xQU1lRUVncVFKMDZPWENQXy1HV2RZbnJyUTMzejJGMXA0bUJlVG9ZUHFfaTdvQzVSOVZ3eUh3c1dVSE1aaEhHLXNUZFRXTE41cWJYNWVSbEtjQjd3WGpPbjBtWlNJdUZpT2Q2ZnVyczV3ZzZ4dTdoRF8yN2stV2tyYWJRY0NN?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T05:07:42.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0VFMjZrN19UWXgtVHAyWExuQnkxUkZuVGwxazNISVlaeEFSdjFNWjBrbHVCV3ZkSFduN2tRSkZLSlhKWVZvbGpnTTF2anM4cm5zREh2TkNpQURDTXJRX3psS2VaQU94Mklha3I5U2RpeklTN3hXT2NSeVI2XzRBZDN4NlkzODJqYjM2bUVkdkE2VnhxOGZ3?oc=5",
-      "title": "Продажи новых легковых автомобилей в России упали на 14,5% в ноябре - Эксперт",
-      "summary": "Продажи новых легковых автомобилей в России упали на 14,5% в ноябре &nbsp;&nbsp; Эксперт",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0VFMjZrN19UWXgtVHAyWExuQnkxUkZuVGwxazNISVlaeEFSdjFNWjBrbHVCV3ZkSFduN2tRSkZLSlhKWVZvbGpnTTF2anM4cm5zREh2TkNpQURDTXJRX3psS2VaQU94Mklha3I5U2RpeklTN3hXT2NSeVI2XzRBZDN4NlkzODJqYjM2bUVkdkE2VnhxOGZ3?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T04:40:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFNPbEpCX25oalpwTFE3VkRZR0VEVEpIbGpCUVkyTjJQNGRXdzlGQ29vekg1dlpMOXZJd3FtbUZRQTlDWHl6eFVtRGVOVkdEUVQ5aWJ1amdmdzZQN2RTcVRrQ2dyZ2ZzREdKaV9LMXBfRFU3Vk42X3BsZUFkZXliRHNZdDluNHRudFZIa1cwTkI3X3RPQ0tVMjFKdVAxMmhH?oc=5",
-      "title": "Продажи новых легковых автомобилей в ноябре упали на 15% - Ведомости",
-      "summary": "Продажи новых легковых автомобилей в ноябре упали на 15% &nbsp;&nbsp; Ведомости",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFNPbEpCX25oalpwTFE3VkRZR0VEVEpIbGpCUVkyTjJQNGRXdzlGQ29vekg1dlpMOXZJd3FtbUZRQTlDWHl6eFVtRGVOVkdEUVQ5aWJ1amdmdzZQN2RTcVRrQ2dyZ2ZzREdKaV9LMXBfRFU3Vk42X3BsZUFkZXliRHNZdDluNHRudFZIa1cwTkI3X3RPQ0tVMjFKdVAxMmhH?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-03T04:00:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nZmhxS3UzcnVBeFpKdzhCdktjR0JVOHNIV1NkeHNtWXNLVFROUnBVbFdRUzhvbzJfWTJUS0xfTmNVUERxdE9Pam9MYzNJNEZqYlRNLVlEeUM1VVB4NWFCS18yejAyMENkTHlJbnJGd2RoaTdDdy1md3g5TdIBgAFBVV95cUxOQzZ5RWVKLXRTWk9hTVBoU2ZoV2FIMmU0SU13VDd6a0hSa2taRFlUbm9vOHh4Mk9FV05NbWkzVTgxWXgtYjlVNFJuTV9scnRpeGRXZEtubkROa3JzQnVxek1UWkxYSDdrTkdGT01nTHI5cFV0TkktVFZ0eENkNFFyLQ?oc=5",
-      "title": "Большая распродажа: названо самое выгодное время для покупки новой машины - За рулем",
-      "summary": "Большая распродажа: названо самое выгодное время для покупки новой машины &nbsp;&nbsp; За рулем",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nZmhxS3UzcnVBeFpKdzhCdktjR0JVOHNIV1NkeHNtWXNLVFROUnBVbFdRUzhvbzJfWTJUS0xfTmNVUERxdE9Pam9MYzNJNEZqYlRNLVlEeUM1VVB4NWFCS18yejAyMENkTHlJbnJGd2RoaTdDdy1md3g5TdIBgAFBVV95cUxOQzZ5RWVKLXRTWk9hTVBoU2ZoV2FIMmU0SU13VDd6a0hSa2taRFlUbm9vOHh4Mk9FV05NbWkzVTgxWXgtYjlVNFJuTV9scnRpeGRXZEtubkROa3JzQnVxek1UWkxYSDdrTkdGT01nTHI5cFV0TkktVFZ0eENkNFFyLQ?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T20:33:06.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yN3VxNE5TeHZSbjNTS3hhV3Z4Q21Gam5fN0ZXVUhrTjRPQ0dtMzI3Q0VtRVlVRjJpMFRxbE55LW9qUQ?oc=5",
-      "title": "Авто Плюс — Новости - ВКонтакте",
-      "summary": "Авто Плюс — Новости &nbsp;&nbsp; ВКонтакте",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yN3VxNE5TeHZSbjNTS3hhV3Z4Q21Gam5fN0ZXVUhrTjRPQ0dtMzI3Q0VtRVlVRjJpMFRxbE55LW9qUQ?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T19:51:52.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWh1LUJfazM5TzczLVdBd3F0bm9BWXM0Vm43ZVFJdFVfUzJsei1pTzdHci1DeDJvQXh3YllFbVpJbDVYaDZsa1dfNG4yQXhIcHA1Z0xadGltRU5YUWt4X2NnN2p2dUg1eGRzNktLTDR1M25VT1FpZmdEVno2Y1JTOTBjUnR0cko2VHh1OVZ0TEluREZDY004aTRQZXhHcHJBSWVjbk5QTVdrM21XUzc0aTM4WFNXOEE?oc=5",
-      "title": "Машины ГАИ смогут сопровождать транспорт за деньги: МВД подготовило новые правила - Общественная служба новостей",
-      "summary": "Машины ГАИ смогут сопровождать транспорт за деньги: МВД подготовило новые правила &nbsp;&nbsp; Общественная служба новостей",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWh1LUJfazM5TzczLVdBd3F0bm9BWXM0Vm43ZVFJdFVfUzJsei1pTzdHci1DeDJvQXh3YllFbVpJbDVYaDZsa1dfNG4yQXhIcHA1Z0xadGltRU5YUWt4X2NnN2p2dUg1eGRzNktLTDR1M25VT1FpZmdEVno2Y1JTOTBjUnR0cko2VHh1OVZ0TEluREZDY004aTRQZXhHcHJBSWVjbk5QTVdrM21XUzc0aTM4WFNXOEE?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T19:50:08.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90c19VamE0dmpYdFctZVI0VUNWVC1XY2pYcWtJdTVEZlIzRVpNREN6d2p2NFRBd2hMdXdqVy1QZlBLQjVUMVh5bERaQTFaTEcw0gFWQVVfeXFMTVJJVFowY2RfcVp1dVFaOUhPbUY2Y3ZwclM5bS1FTUV3ZEZ2UHd5bzQ0dGdMeWU0UW41STQ3eWI4ZmoxQlZSQ3JrZldXeWM0QnZpekxoRGc?oc=5",
-      "title": "Россиянам снова дадут скидку до 40% на покупку автомобиля: с 1 декабря заработала обновлённая программа - Авто Юга.ру",
-      "summary": "Россиянам снова дадут скидку до 40% на покупку автомобиля: с 1 декабря заработала обновлённая программа &nbsp;&nbsp; Авто Юга.ру",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90c19VamE0dmpYdFctZVI0VUNWVC1XY2pYcWtJdTVEZlIzRVpNREN6d2p2NFRBd2hMdXdqVy1QZlBLQjVUMVh5bERaQTFaTEcw0gFWQVVfeXFMTVJJVFowY2RfcVp1dVFaOUhPbUY2Y3ZwclM5bS1FTUV3ZEZ2UHd5bzQ0dGdMeWU0UW41STQ3eWI4ZmoxQlZSQ3JrZldXeWM0QnZpekxoRGc?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T18:00:06.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFJNcXFiQ2QzRldDQ05RX1JHUW9ReDkwSF9heHB1TUlmRlFJMnBIaWlSSXNUOHI2UjRnbkw3RHZJbG1TX2FlTDhzTXdFWE5BT0dYN2x2YjZKVnllb3BIUlR4WjMybGcxZ1R6MFJaTTlMQUw2OFVWNVl5eVByUmt5Ul9uaFNzSGluRUdqRFE0UENWUQ?oc=5",
-      "title": "Глава GWM призвал замедлить темпы выпуска новых автомобилей. Зачем это нужно? - Китайские автомобили",
-      "summary": "Глава GWM призвал замедлить темпы выпуска новых автомобилей. Зачем это нужно? &nbsp;&nbsp; Китайские автомобили",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFJNcXFiQ2QzRldDQ05RX1JHUW9ReDkwSF9heHB1TUlmRlFJMnBIaWlSSXNUOHI2UjRnbkw3RHZJbG1TX2FlTDhzTXdFWE5BT0dYN2x2YjZKVnllb3BIUlR4WjMybGcxZ1R6MFJaTTlMQUw2OFVWNVl5eVByUmt5Ul9uaFNzSGluRUdqRFE0UENWUQ?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T15:33:10.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfMFpaTUtCeUtWLWh6MWFMZUpfbzJiYXl3M3RzTUUwOWduLW9ER1Jta0pQUHlMbXZFTHVHaVhKWEhRRUJkZTYyZFZyNU9LRjViV2FoWjB0cy1yMXB5aHljUtIBa0FVX3lxTFBRSm85SHdQZUpPN2tYNTFUQ0xNZHhPZGR3UzJpVGtwZjZPT2lfTEVyaGFabzAwb0Q5ZldRVVg3SDBkd3hrWm5Jck1obEY1c1R2M1k3VGRwZmlCSmhJTmZLcy1IYlBtVXBiSHFn?oc=5",
-      "title": "“Черная пятница” по-немецки: BYD продает машины за копейки, а Ford сворачивает производство и закрывает завод - carsweek.ru",
-      "summary": "“Черная пятница” по-немецки: BYD продает машины за копейки, а Ford сворачивает производство и закрывает завод &nbsp;&nbsp; carsweek.ru",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfMFpaTUtCeUtWLWh6MWFMZUpfbzJiYXl3M3RzTUUwOWduLW9ER1Jta0pQUHlMbXZFTHVHaVhKWEhRRUJkZTYyZFZyNU9LRjViV2FoWjB0cy1yMXB5aHljUtIBa0FVX3lxTFBRSm85SHdQZUpPN2tYNTFUQ0xNZHhPZGR3UzJpVGtwZjZPT2lfTEVyaGFabzAwb0Q5ZldRVVg3SDBkd3hrWm5Jck1obEY1c1R2M1k3VGRwZmlCSmhJTmZLcy1IYlBtVXBiSHFn?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T15:04:03.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWE1a3A0dTREYjRHWGVmcjVxQktjVTRSc2EtNFlHc1VTOUhMTVh1ekVJYS05R2RCcFNZQWh3Y3cyRmZzam1ncjZtanhlajNQb3otbDhTMmdSX2psSURIcHU0OWQ2NGV6cC1fOEtQTE5pOEFQcEVyVWhXZUdMaUNoQ1Y5MnJwODR6bGNkZmFzYzRkdHZCSk5jOXplRVBJYTlVcHRjQXF0Q3pvRHBYNXh6bkI5NW1UU09GcDF2VTQ2UFFZRWdsamfSAcsBQVVfeXFMTWs1djZEanVtNHl5T3B2Y05hTkEtVjd3V0VyNDgxVE82UWJwZWZ3bTVKQkptZkEycndSWllLaDVVQmxWMDdOdXRUaUhDNExyU1lGU2I0VmcwY3RZVTJwd241NTVoV0hKaFI1SFg4SV85ekdKU1hhNEVEMFpKRU1QcGpNSURCWU52Tk9GTTFiQnVzcXFNM0JmblR6dmstOUVtV2J1ZkxQYlBTczB1djRONHpRcmk0Qk9qRWtLTU9QZGVfUC0tbzlPWDQwaVE?oc=5",
-      "title": "Россия ударила беспилотниками по центру Киева. Возле посольства Германии загорелись автомобили. Погибли десять человек - Meduza",
-      "summary": "Россия ударила беспилотниками по центру Киева. Возле посольства Германии загорелись автомобили. Погибли десять человек &nbsp;&nbsp; Meduza",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWE1a3A0dTREYjRHWGVmcjVxQktjVTRSc2EtNFlHc1VTOUhMTVh1ekVJYS05R2RCcFNZQWh3Y3cyRmZzam1ncjZtanhlajNQb3otbDhTMmdSX2psSURIcHU0OWQ2NGV6cC1fOEtQTE5pOEFQcEVyVWhXZUdMaUNoQ1Y5MnJwODR6bGNkZmFzYzRkdHZCSk5jOXplRVBJYTlVcHRjQXF0Q3pvRHBYNXh6bkI5NW1UU09GcDF2VTQ2UFFZRWdsamfSAcsBQVVfeXFMTWs1djZEanVtNHl5T3B2Y05hTkEtVjd3V0VyNDgxVE82UWJwZWZ3bTVKQkptZkEycndSWllLaDVVQmxWMDdOdXRUaUhDNExyU1lGU2I0VmcwY3RZVTJwd241NTVoV0hKaFI1SFg4SV85ekdKU1hhNEVEMFpKRU1QcGpNSURCWU52Tk9GTTFiQnVzcXFNM0JmblR6dmstOUVtV2J1ZkxQYlBTczB1djRONHpRcmk0Qk9qRWtLTU9QZGVfUC0tbzlPWDQwaVE?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T15:02:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkNrTlNCV2JEUzIteE8yMUNEcHEtaDRZRkhfOEhmdG1lenRTWkE0OUp3LV9XbWFPaXVadnROR0pYLVJPNnlVUlN5VHBERHJsMW1tMVhSRlJ2R21QVllWMlE1RXZQU3ZyLTZjUTROZFVPdG5aVHJBaVhud3ZyU3lXYjBPMlctbm5PNkFLYWYwYWY5ZkhxaEQ1WUJ5SjEzUUtINGhvOGp5OWpHVzFq?oc=5",
-      "title": "На Авто Саммите 2026 рассказали, когда выгоднее покупать новый автомобиль - spbdnevnik.ru",
-      "summary": "На Авто Саммите 2026 рассказали, когда выгоднее покупать новый автомобиль &nbsp;&nbsp; spbdnevnik.ru",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkNrTlNCV2JEUzIteE8yMUNEcHEtaDRZRkhfOEhmdG1lenRTWkE0OUp3LV9XbWFPaXVadnROR0pYLVJPNnlVUlN5VHBERHJsMW1tMVhSRlJ2R21QVllWMlE1RXZQU3ZyLTZjUTROZFVPdG5aVHJBaVhud3ZyU3lXYjBPMlctbm5PNkFLYWYwYWY5ZkhxaEQ1WUJ5SjEzUUtINGhvOGp5OWpHVzFq?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T14:56:21.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTNaLTU5WGhWRFY4RkVCajVvbV9DVzZoOHk1T0EyU1MyQUJNVVFsSGFPaHJ2STFZT0JJZjZVVk1MMExhWldUWDc4aC1wNXNSY3llRFZkcl9SNzVFS1JUTnZUbVBGbXhGaGZMbDNpenR1RHZJN0IyaU5XYUkyeW9wLS1sYlFrN2FkUkJ1UXRENElZS0xTOU5HcQ?oc=5",
-      "title": "Авито Авто: когда выгоднее покупать новый автомобиль - Мойка78.ру",
-      "summary": "Авито Авто: когда выгоднее покупать новый автомобиль &nbsp;&nbsp; Мойка78.ру",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTNaLTU5WGhWRFY4RkVCajVvbV9DVzZoOHk1T0EyU1MyQUJNVVFsSGFPaHJ2STFZT0JJZjZVVk1MMExhWldUWDc4aC1wNXNSY3llRFZkcl9SNzVFS1JUTnZUbVBGbXhGaGZMbDNpenR1RHZJN0IyaU5XYUkyeW9wLS1sYlFrN2FkUkJ1UXRENElZS0xTOU5HcQ?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T14:34:07.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRU1IZWZOWGotQ1ZsWHJ3eUdlR254V3lxT2NkSlNuT29RSVFmMTlNTnBSZGQtTnJMR253R0FpT0VGM3RUSWlRbG9vcExiLXN2QWJlMGVaN19zbDdtcnF0dmxBWk4wbjgtODVoN1UzMmJ5Zmg1TGhvSWdJcUNnZjhsalJjUzdzWFMzakd6NUNOYzJ5X2ZLZU1pNGtKelBDY1BWMlhPMVRPSmhXQmVRLWdTemh0dkRSbDRPUHdvRnBVeWpaWmtlcHZ4MkZMTkZxZw?oc=5",
-      "title": "Металлическая пена: автомобили могут получить принципиально новую защиту от лобовых столкновений - Поиск - новости науки и техники",
-      "summary": "Металлическая пена: автомобили могут получить принципиально новую защиту от лобовых столкновений &nbsp;&nbsp; Поиск - новости науки и техники",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRU1IZWZOWGotQ1ZsWHJ3eUdlR254V3lxT2NkSlNuT29RSVFmMTlNTnBSZGQtTnJMR253R0FpT0VGM3RUSWlRbG9vcExiLXN2QWJlMGVaN19zbDdtcnF0dmxBWk4wbjgtODVoN1UzMmJ5Zmg1TGhvSWdJcUNnZjhsalJjUzdzWFMzakd6NUNOYzJ5X2ZLZU1pNGtKelBDY1BWMlhPMVRPSmhXQmVRLWdTemh0dkRSbDRPUHdvRnBVeWpaWmtlcHZ4MkZMTkZxZw?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T14:30:42.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWVkdmo0TENhVGRaVnQzdHpXOUVWQnJZaTMzU2NOaFhTazlQNWNmLUpMTGpsLWM5bENtaHkwYXFWWHFRN0pJbF9HZVM1emtyczBlTmZGTllXaFlBd0tHMUdtVWRxejJsaC1GRDBMbzZnVzJtRDlZWUFuWHU4Tll3bXNUUXplZDdTNmtFaUd5M1dfQmZteHA0OFZ1TVhhT1dsUGlFR1VzZTBDbjdNNFVkdTlSRHNtVTRHMlZ5cDg5OA?oc=5",
-      "title": "В ЕС полностью электрические автомобили впервые обошли бензиновые по продажам новых авто - Euronews.com",
-      "summary": "В ЕС полностью электрические автомобили впервые обошли бензиновые по продажам новых авто &nbsp;&nbsp; Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWVkdmo0TENhVGRaVnQzdHpXOUVWQnJZaTMzU2NOaFhTazlQNWNmLUpMTGpsLWM5bENtaHkwYXFWWHFRN0pJbF9HZVM1emtyczBlTmZGTllXaFlBd0tHMUdtVWRxejJsaC1GRDBMbzZnVzJtRDlZWUFuWHU4Tll3bXNUUXplZDdTNmtFaUd5M1dfQmZteHA0OFZ1TVhhT1dsUGlFR1VzZTBDbjdNNFVkdTlSRHNtVTRHMlZ5cDg5OA?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T11:23:25.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVZUQl8zMG1yYjZSTjBmeG9hXzJtN3RYYnpWR2NZREU4OERhNlVwU2ZiVjlrUC1aQndzR2k0XzNnRzEzZmRPVVh6WjJaTUl6aTA4Q2x2endoNGZiV3JoUlRzOVRuMGFDU09fUUdpeER4Wi1UZkJhZHRGc2d0eWtLdGR0UGJvWjV0WWJFYmFUaWxDS3FXSHdLUkhnM2VrQngxbFhySG9ZSXFhSUlDRm41NENTTUVxdHNSMXg3U3hxZldqREo0Z1E?oc=5",
-      "title": "В ЕС электромобили впервые за год опередили бензиновые авто по продажам - DELFI",
-      "summary": "В ЕС электромобили впервые за год опередили бензиновые авто по продажам &nbsp;&nbsp; DELFI",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVZUQl8zMG1yYjZSTjBmeG9hXzJtN3RYYnpWR2NZREU4OERhNlVwU2ZiVjlrUC1aQndzR2k0XzNnRzEzZmRPVVh6WjJaTUl6aTA4Q2x2endoNGZiV3JoUlRzOVRuMGFDU09fUUdpeER4Wi1UZkJhZHRGc2d0eWtLdGR0UGJvWjV0WWJFYmFUaWxDS3FXSHdLUkhnM2VrQngxbFhySG9ZSXFhSUlDRm41NENTTUVxdHNSMXg3U3hxZldqREo0Z1E?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T07:43:03.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXZ0ZG8wSTJ1XzNYQjhpa1ZzdTV5X1RkSy1ZMTYtQXJheExfWkt0MjZ3aGI2WFJIVllsX1ZnSXB0MVpXNWYwSU9MODlVbTVFMVBUWHhFaHExSGo5NWg5dDhVbmtMa0ZqSzA3RTVlR1lYSXNyVFJWUVJqZmU4am90MHRnUjJBbkd3SU9lajBB?oc=5",
-      "title": "Бренд KGM создал новое поколение Rexton на базе Chery - Китайские автомобили",
-      "summary": "Бренд KGM создал новое поколение Rexton на базе Chery &nbsp;&nbsp; Китайские автомобили",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXZ0ZG8wSTJ1XzNYQjhpa1ZzdTV5X1RkSy1ZMTYtQXJheExfWkt0MjZ3aGI2WFJIVllsX1ZnSXB0MVpXNWYwSU9MODlVbTVFMVBUWHhFaHExSGo5NWg5dDhVbmtMa0ZqSzA3RTVlR1lYSXNyVFJWUVJqZmU4am90MHRnUjJBbkd3SU9lajBB?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T07:33:19.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2U1RVZZOEt1SHZ2MkdpazY1VTBYem80ak5FN1hIcGM0VzZ2eVc1S25ndzZpUW9wN0p2X3YyZ3ZodHRxeGcwQXh5UEJ4ODcxMFFHNXhkcHpjTGxRMFZfelpsY2VqVG9OR1AweTduLWlQRnU0YktHWE5zd3ZtTEdzaTBkZURzd2h1QmdvaHYwNDRUbExoR0ZQdlUyTEtOcFE?oc=5",
-      "title": "Карелия получила новые автомобили для выездных детских профосмотров - Фактор - новости Карелии",
-      "summary": "Карелия получила новые автомобили для выездных детских профосмотров &nbsp;&nbsp; Фактор - новости Карелии",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2U1RVZZOEt1SHZ2MkdpazY1VTBYem80ak5FN1hIcGM0VzZ2eVc1S25ndzZpUW9wN0p2X3YyZ3ZodHRxeGcwQXh5UEJ4ODcxMFFHNXhkcHpjTGxRMFZfelpsY2VqVG9OR1AweTduLWlQRnU0YktHWE5zd3ZtTEdzaTBkZURzd2h1QmdvaHYwNDRUbExoR0ZQdlUyTEtOcFE?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T07:24:07.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sN2s4UjlwemlPWVpudUU5aXpTdmpDcV93ZFRmcEZVUE96Wko5LXhwQkFoaXRTLVktbVYxZU1mNzM5NkRQeTJ2b0JlQWlTWm40TjRQSnBR0gFbQVVfeXFMT0VHdlQtQ3E5UVl2Q1d5Q2swTzZIT2JNV0hCeUxkN3paME96TVZkR2ZfQzBPVk5lR010eVVjek9sMkNsSmNTb2tBcEZnN28wTzZXWjdQTDJ4eGp5Zw?oc=5",
-      "title": "Украинцы резко сократили покупку новых автомобилей: какие марки остаются самыми популярными - Мінфін",
-      "summary": "Украинцы резко сократили покупку новых автомобилей: какие марки остаются самыми популярными &nbsp;&nbsp; Мінфін",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sN2s4UjlwemlPWVpudUU5aXpTdmpDcV93ZFRmcEZVUE96Wko5LXhwQkFoaXRTLVktbVYxZU1mNzM5NkRQeTJ2b0JlQWlTWm40TjRQSnBR0gFbQVVfeXFMT0VHdlQtQ3E5UVl2Q1d5Q2swTzZIT2JNV0hCeUxkN3paME96TVZkR2ZfQzBPVk5lR010eVVjek9sMkNsSmNTb2tBcEZnN28wTzZXWjdQTDJ4eGp5Zw?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T06:36:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zRHphcUgzSk1Rb3UyX1J4ZnJQV2I3Smp2dHVuY05PX0IzZXBaMW00YmtkTUZHWkJmZDBRYndmbkxwV3lmblV5ZVRJb01ZQ1dpR1pWanRoN25fOWdhUXRZX05OY09CaEs4eE05cGFsbkRFc1lENmFTX1FsZw?oc=5",
-      "title": "Автомобиль сбил четырех пешеходов у остановки в Москве - Ведомости",
-      "summary": "Автомобиль сбил четырех пешеходов у остановки в Москве &nbsp;&nbsp; Ведомости",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zRHphcUgzSk1Rb3UyX1J4ZnJQV2I3Smp2dHVuY05PX0IzZXBaMW00YmtkTUZHWkJmZDBRYndmbkxwV3lmblV5ZVRJb01ZQ1dpR1pWanRoN25fOWdhUXRZX05OY09CaEs4eE05cGFsbkRFc1lENmFTX1FsZw?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T06:29:35.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0ZfZDJyNmVZN3g2bHlCTUsxTGNlM09JLTB4ZlpqY1RwS2g5TnVyNThZTnRsek5aa2FGZWtoMGU0UkdkekJWczd5MEtubV9UWjhfbnBkd3JiQVNwdFpyLVAyNVpKUUxsUkxQU1RtQVJ2TUNOOVRRYkp0VFJSbUpuUnh4aDNNNmJIdWt1WXlxRkZxX2c0YTZoblJKLVhzUQ?oc=5",
-      "title": "Выпуск авто прекратят на заводе, заложенном Фордом почти 100 лет назад - permraion.ru",
-      "summary": "Выпуск авто прекратят на заводе, заложенном Фордом почти 100 лет назад &nbsp;&nbsp; permraion.ru",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0ZfZDJyNmVZN3g2bHlCTUsxTGNlM09JLTB4ZlpqY1RwS2g5TnVyNThZTnRsek5aa2FGZWtoMGU0UkdkekJWczd5MEtubV9UWjhfbnBkd3JiQVNwdFpyLVAyNVpKUUxsUkxQU1RtQVJ2TUNOOVRRYkp0VFJSbUpuUnh4aDNNNmJIdWt1WXlxRkZxX2c0YTZoblJKLVhzUQ?oc=5",
-      "sourceLabel": "Google News · Электромобили",
-      "publishedAt": "2026-12-02T06:00:24.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Rc1FTMm9rUUZzeEUzU05KOG56TkV3c0VkbDV6M281Q2tzQXNIOG55QmFMX19GaFhmNVpDTjhhMURma3RyQUFLcndoSlE0QzFRd0JFMdIBVEFVX3lxTE5Rc1FTMm9rUUZzeEUzU05KOG56TkV3c0VkbDV6M281Q2tzQXNIOG55QmFMX19GaFhmNVpDTjhhMURma3RyQUFLcndoSlE0QzFRd0JFMQ?oc=5",
-      "title": "Что сделать, чтобы защитить от ржавчины китайский автомобиль: эксперт все рассказал - Автоновости дня",
-      "summary": "Что сделать, чтобы защитить от ржавчины китайский автомобиль: эксперт все рассказал &nbsp;&nbsp; Автоновости дня",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Rc1FTMm9rUUZzeEUzU05KOG56TkV3c0VkbDV6M281Q2tzQXNIOG55QmFMX19GaFhmNVpDTjhhMURma3RyQUFLcndoSlE0QzFRd0JFMdIBVEFVX3lxTE5Rc1FTMm9rUUZzeEUzU05KOG56TkV3c0VkbDV6M281Q2tzQXNIOG55QmFMX19GaFhmNVpDTjhhMURma3RyQUFLcndoSlE0QzFRd0JFMQ?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-02T05:57:14.000Z"
     }
   ]
 }
