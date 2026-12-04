@@ -469,6 +469,78 @@
       "researchUrl": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2015_Specs/2015_Mustang_Specs.pdf",
       "researchStatus": "partially-sourced",
       "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "honda-civic-11",
+      "markets": [
+        "США",
+        "Китай"
+      ],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Honda_Civic_XI_IMG001.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_Civic_XI_IMG001.jpg",
+          "author": "Zotyefan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": "Honda Civic XI, седан китайского рынка, фотография от 3 июня 2022 года"
+        }
+      ],
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "2.0 i-VTEC, LX Sedan, M-CVT, передний привод, модельный год 2022",
+          "engine": "2.0L DOHC i-VTEC, рядный 4-цилиндровый атмосферный",
+          "displacement": "1 996 см³",
+          "fuel": "Бензин Regular Unleaded, 87 AKI",
+          "power": "158 hp при 6 500 об/мин (SAE net)",
+          "torque": "138 lb-ft (187 Н·м) при 4 200 об/мин (SAE net)",
+          "transmission": "Бесступенчатая M-CVT",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "7,6 л/100 км (31 mpg US, EPA 2022)",
+          "fuelConsumptionHighway": "5,9 л/100 км (40 mpg US, EPA 2022)",
+          "fuelConsumptionCombined": "6,7 л/100 км (35 mpg US, EPA 2022)",
+          "fuelTank": "46,9 л (12,4 US gal)",
+          "bootVolume": "419 л (14,8 cu ft)",
+          "length": "4 674 мм",
+          "width": "1 801 мм",
+          "height": "1 415 мм",
+          "wheelbase": "2 736 мм",
+          "curbWeight": "1 305 кг",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://hondanews.com/en-US/honda-automobiles/releases/release-53541be6030b25a47a2899aba12a8f7a-2022-civic-sedan-specifications-features",
+          "sourceLabel": "American Honda Motor Co. — 2022 Civic Sedan Specifications & Features, 16.06.2021; спецификация LX Sedan для рынка США, значения EPA 2022"
+        },
+        {
+          "market": "США",
+          "variant": "1.5 VTEC Turbo, Touring Sedan, LL-CVT, передний привод, модельный год 2022",
+          "engine": "1.5L DOHC VTEC Turbo, рядный 4-цилиндровый, непосредственный впрыск",
+          "displacement": "1 498 см³",
+          "fuel": "Бензин Regular Unleaded, 87 AKI",
+          "power": "180 hp при 6 000 об/мин (SAE net)",
+          "torque": "177 lb-ft (240 Н·м) при 1 700–4 500 об/мин (SAE net)",
+          "transmission": "Бесступенчатая LL-CVT",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "7,6 л/100 км (31 mpg US, EPA 2022)",
+          "fuelConsumptionHighway": "6,2 л/100 км (38 mpg US, EPA 2022)",
+          "fuelConsumptionCombined": "6,9 л/100 км (34 mpg US, EPA 2022)",
+          "fuelTank": "46,9 л (12,4 US gal)",
+          "bootVolume": "408 л (14,4 cu ft)",
+          "length": "4 674 мм",
+          "width": "1 801 мм",
+          "height": "1 415 мм",
+          "wheelbase": "2 736 мм",
+          "curbWeight": "1 396 кг",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://hondanews.com/en-US/honda-automobiles/releases/release-53541be6030b25a47a2899aba12a8f7a-2022-civic-sedan-specifications-features",
+          "sourceLabel": "American Honda Motor Co. — 2022 Civic Sedan Specifications & Features, 16.06.2021; спецификация Touring Sedan для рынка США, значения EPA 2022"
+        }
+      ],
+      "researchUrl": "https://hondanews.com/en-US/honda-automobiles/releases/release-53541be6030b25a47a2899aba12a8f7a-2022-civic-sedan-specifications-features",
+      "researchStatus": "partially-sourced",
+      "checkedAt": "2026-12-04"
     }
   ]
 }
