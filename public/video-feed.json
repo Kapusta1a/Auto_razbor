@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-05T13:55:12.182Z",
+  "updatedAt": "2026-12-05T15:35:37.028Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "aQVle6ubpP0",
+      "videoId": "aQVle6ubpP0",
+      "title": "Elektroauto mit 2,3 Tonnen: überraschend effizient und agil #shorts",
+      "url": "https://www.youtube.com/shorts/aQVle6ubpP0",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-05T14:55:35.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/aQVle6ubpP0/hqdefault.jpg"
+    },
+    {
+      "id": "PTw_hIfNkMo",
+      "videoId": "PTw_hIfNkMo",
+      "title": "Scotty Kilmer is live!",
+      "url": "https://www.youtube.com/watch?v=PTw_hIfNkMo",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-05T14:52:14.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/PTw_hIfNkMo/hqdefault.jpg"
+    },
     {
       "id": "qvpMJQXGvVQ",
       "videoId": "qvpMJQXGvVQ",
@@ -1390,17 +1412,6 @@
       "thumbnail": "https://i.ytimg.com/vi/JbSBLdGPF4s/hqdefault.jpg"
     },
     {
-      "id": "-pfXKZpPD5Q",
-      "videoId": "-pfXKZpPD5Q",
-      "title": "Lotus Emira: Diese Turbo-Mechanik siehst du im Rückspiegel #shorts",
-      "url": "https://www.youtube.com/shorts/-pfXKZpPD5Q",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-11-26T14:57:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/-pfXKZpPD5Q/hqdefault.jpg"
-    },
-    {
       "id": "4MBjllYh2ME",
       "videoId": "4MBjllYh2ME",
       "title": "AVATR 07 — первый гибрид марки в России! Подробный обзор и тест драйв. Цены, динамика, комплектации",
@@ -2004,17 +2015,6 @@
       "region": "USA",
       "publishedAt": "2026-11-18T17:00:36.000Z",
       "thumbnail": "https://i.ytimg.com/vi/xcOjhfxZDp4/hqdefault.jpg"
-    },
-    {
-      "id": "4clYn0Aio90",
-      "videoId": "4clYn0Aio90",
-      "title": "Here’s Why New Toyota Quality Is Crap (69,000 Tundras Recalled Over Snapping Camshafts!)",
-      "url": "https://www.youtube.com/watch?v=4clYn0Aio90",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-11-18T16:33:29.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4clYn0Aio90/hqdefault.jpg"
     },
     {
       "id": "czKOHFwk5fI",
