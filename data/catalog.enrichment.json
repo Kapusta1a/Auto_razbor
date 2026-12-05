@@ -541,6 +541,42 @@
       "researchUrl": "https://hondanews.com/en-US/honda-automobiles/releases/release-53541be6030b25a47a2899aba12a8f7a-2022-civic-sedan-specifications-features",
       "researchStatus": "partially-sourced",
       "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "vw-golf-mk1",
+      "markets": [
+        "Германия"
+      ],
+      "specifications": [
+        {
+          "market": "Германия",
+          "variant": "1.1, 3-дверный хэтчбек, 4-ступенчатая механика, 1974",
+          "engine": "Рядный 4-цилиндровый бензиновый двигатель, поперечное расположение",
+          "displacement": "1 093 см³",
+          "fuel": "Бензин, 95 октан (по спецификации пресс-досье)",
+          "power": "37 кВт (50 CV) при 6 000 об/мин",
+          "torque": "79 Н·м при 3 000 об/мин",
+          "transmission": "4-ступенчатая механическая коробка",
+          "drivetrain": "Передний привод",
+          "acceleration": "16,8 с (0–100 км/ч)",
+          "topSpeed": "140 км/ч",
+          "fuelConsumptionCombined": "8,5 л/100 км (DIN 70030)",
+          "fuelTank": "40 л",
+          "bootVolume": "320 л (870 л со сложенными задними сиденьями, VDA)",
+          "length": "3 820 мм",
+          "width": "1 610 мм",
+          "height": "1 410 мм",
+          "wheelbase": "2 400 мм",
+          "curbWeight": "750 кг",
+          "doors": "3",
+          "seats": "",
+          "source": "https://cdn.uc.assets.prezly.com/f0b47801-24d7-44bb-84e0-40a089b328b5/-/inline/no/V12-32F---Dossier-Golf-VII-_27-pp._.pdf#page=27",
+          "sourceLabel": "D’Ieteren Auto / Volkswagen Belgique — dossier de presse Golf VII, fiche technique Golf I 1.1 (1974), стр. 27; данные конкретной 3-дверной версии"
+        }
+      ],
+      "researchUrl": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-1-profile-19468",
+      "researchStatus": "partially-sourced",
+      "checkedAt": "2026-12-05"
     }
   ]
 }
