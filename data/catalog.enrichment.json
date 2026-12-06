@@ -577,6 +577,47 @@
       "researchUrl": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-1-profile-19468",
       "researchStatus": "partially-sourced",
       "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "vw-golf-mk2",
+      "markets": [
+        "Германия"
+      ],
+      "specifications": [
+        {
+          "market": "Германия",
+          "variant": "1.8 GTI 8V, хэтчбек, 5-ступенчатая механика, 1984–1985, без катализатора",
+          "engine": "1.8 GTI, рядный 4-цилиндровый, атмосферный, 8 клапанов",
+          "displacement": "1 781 см³",
+          "fuel": "Бензин",
+          "power": "82 кВт (112 PS) при 5 500 об/мин",
+          "torque": "150 Н·м при 3 500 об/мин",
+          "drivetrain": "Передний привод",
+          "wheelbase": "2 475 мм",
+          "source": "https://www.volkswagen-newsroom.com/en/engine-versions-golf-2-gti-profile-19504",
+          "sourceLabel": "Volkswagen AG — Engine versions Golf II GTI: 1.8 GTI 8V, 1 781 см³, 82 кВт/112 PS и 150 Н·м; немецкая спецификация",
+          "secondarySource": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-2-gti-profile-19503",
+          "secondarySourceLabel": "Volkswagen AG — Vehicle data Golf II GTI: передний привод, колёсная база 2 475 мм, модельный период 1984–1991"
+        },
+        {
+          "market": "Германия",
+          "variant": "1.8 GTI 16V, хэтчбек, 1986–1987, без регулируемого катализатора",
+          "engine": "1.8 GTI 16V, рядный 4-цилиндровый, атмосферный, 16 клапанов",
+          "displacement": "1 781 см³",
+          "fuel": "Бензин",
+          "power": "102 кВт (139 PS) при 6 100 об/мин",
+          "torque": "169 Н·м при 4 600 об/мин",
+          "drivetrain": "Передний привод",
+          "wheelbase": "2 475 мм",
+          "source": "https://www.volkswagen-newsroom.com/en/engine-versions-golf-2-gti-profile-19504",
+          "sourceLabel": "Volkswagen AG — Engine versions Golf II GTI: 1.8 16V GTI без регулируемого катализатора, 102 кВт/139 PS и 169 Н·м",
+          "secondarySource": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-2-gti-profile-19503",
+          "secondarySourceLabel": "Volkswagen AG — Vehicle data Golf II GTI: передний привод, колёсная база 2 475 мм, модельный период 1986–1991"
+        }
+      ],
+      "researchUrl": "https://www.volkswagen-newsroom.com/en/golf-2-gti-19841991-19502",
+      "researchStatus": "partially-sourced",
+      "checkedAt": "2026-12-06"
     }
   ]
 }
