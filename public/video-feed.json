@@ -1,8 +1,96 @@
 {
-  "updatedAt": "2026-12-05T15:35:37.028Z",
+  "updatedAt": "2026-12-06T07:28:16.846Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "-Kns2JGy-KA",
+      "videoId": "-Kns2JGy-KA",
+      "title": "Ask Autocar Anything - Honda’s new bikes, best car for a dog, Ladakh bike trip prep | AAA Ep 14",
+      "url": "https://www.youtube.com/watch?v=-Kns2JGy-KA",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-06T06:36:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/-Kns2JGy-KA/hqdefault.jpg"
+    },
+    {
+      "id": "ZqbywkBnf58",
+      "videoId": "ZqbywkBnf58",
+      "title": "Mechanic Memes That Hit Too Close To Home",
+      "url": "https://www.youtube.com/shorts/ZqbywkBnf58",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-06T02:00:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZqbywkBnf58/hqdefault.jpg"
+    },
+    {
+      "id": "UBo72HKReCQ",
+      "videoId": "UBo72HKReCQ",
+      "title": "Ford Just Ended 96 Years of Production (A $4.2 Billion EV Disaster)",
+      "url": "https://www.youtube.com/watch?v=UBo72HKReCQ",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-06T01:36:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/UBo72HKReCQ/hqdefault.jpg"
+    },
+    {
+      "id": "CGdPqmarXDs",
+      "videoId": "CGdPqmarXDs",
+      "title": "The Crew’s Chaotic Secret Santa Exchange | Happy’s Place",
+      "url": "https://www.youtube.com/watch?v=CGdPqmarXDs",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-05T23:00:05.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CGdPqmarXDs/hqdefault.jpg"
+    },
+    {
+      "id": "gpdIs78dwG0",
+      "videoId": "gpdIs78dwG0",
+      "title": "Joyce's dating profile is in good hands #StDenisMedical #NBC #FallTV #ComedyTV #Mockumentary",
+      "url": "https://www.youtube.com/shorts/gpdIs78dwG0",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-05T20:00:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/gpdIs78dwG0/hqdefault.jpg"
+    },
+    {
+      "id": "CPxiWPM113Q",
+      "videoId": "CPxiWPM113Q",
+      "title": "Mechanic Memes That Hit Too Close To Home",
+      "url": "https://www.youtube.com/shorts/CPxiWPM113Q",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-05T19:45:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CPxiWPM113Q/hqdefault.jpg"
+    },
+    {
+      "id": "KcXpvA3BI-k",
+      "videoId": "KcXpvA3BI-k",
+      "title": "CONCRETE IS HERE! First Pour Gets Underway in My Dream Garage",
+      "url": "https://www.youtube.com/watch?v=KcXpvA3BI-k",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
+      "region": "UK",
+      "publishedAt": "2026-12-05T19:30:32.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/KcXpvA3BI-k/hqdefault.jpg"
+    },
+    {
+      "id": "yUizODP5PYI",
+      "videoId": "yUizODP5PYI",
+      "title": "Don't gift your ex a candle... ✍️ #HappysPlace #Reba #JaneLynch #NBCshows #Comedy",
+      "url": "https://www.youtube.com/shorts/yUizODP5PYI",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-05T18:00:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yUizODP5PYI/hqdefault.jpg"
+    },
     {
       "id": "aQVle6ubpP0",
       "videoId": "aQVle6ubpP0",
@@ -13,17 +101,6 @@
       "region": "UK",
       "publishedAt": "2026-12-05T14:55:35.000Z",
       "thumbnail": "https://i.ytimg.com/vi/aQVle6ubpP0/hqdefault.jpg"
-    },
-    {
-      "id": "PTw_hIfNkMo",
-      "videoId": "PTw_hIfNkMo",
-      "title": "Scotty Kilmer is live!",
-      "url": "https://www.youtube.com/watch?v=PTw_hIfNkMo",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-12-05T14:52:14.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/PTw_hIfNkMo/hqdefault.jpg"
     },
     {
       "id": "qvpMJQXGvVQ",
@@ -149,7 +226,7 @@
     {
       "id": "Iim1QvoEq04",
       "videoId": "Iim1QvoEq04",
-      "title": "Зачем брать Ferrari, если есть ROX Adamas?",
+      "title": "Внедорожник шейхов теперь собирают в России:",
       "url": "https://www.youtube.com/watch?v=Iim1QvoEq04",
       "channel": "Ivan Zenkevich PRO Cars",
       "category": "Обзоры и история",
@@ -884,17 +961,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Dl3XpXbA7u8/hqdefault.jpg"
     },
     {
-      "id": "ANJyJ2IsWyc",
-      "videoId": "ANJyJ2IsWyc",
-      "title": "Triumph Bonneville T40 hits and misses #shorts",
-      "url": "https://www.youtube.com/shorts/ANJyJ2IsWyc",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-01T06:30:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ANJyJ2IsWyc/hqdefault.jpg"
-    },
-    {
       "id": "_Nq7C_j6qXA",
       "videoId": "_Nq7C_j6qXA",
       "title": "Лада Азимут. Стоит ли брать новый кроссовер Лада. Цена, агрегаты",
@@ -1082,17 +1148,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1kGQFsFXtn4/hqdefault.jpg"
     },
     {
-      "id": "pc0rNHyQJwo",
-      "videoId": "pc0rNHyQJwo",
-      "title": "Heal: A Princess of Wales Special | Teaser | NBC",
-      "url": "https://www.youtube.com/watch?v=pc0rNHyQJwo",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-11-29T17:00:25.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/pc0rNHyQJwo/hqdefault.jpg"
-    },
-    {
       "id": "Hqr4NN4DNrg",
       "videoId": "Hqr4NN4DNrg",
       "title": "Do Not Let This Guy Work On Your Car",
@@ -1146,28 +1201,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-29T09:41:15.000Z",
       "thumbnail": "https://i.ytimg.com/vi/-EKQZ--VMjU/hqdefault.jpg"
-    },
-    {
-      "id": "hRXaseujm4s",
-      "videoId": "hRXaseujm4s",
-      "title": "What happened in Thailand? #LineofFire #PeterKrause #TommyObrien #NBC #NewShow",
-      "url": "https://www.youtube.com/shorts/hRXaseujm4s",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-11-28T22:00:31.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/hRXaseujm4s/hqdefault.jpg"
-    },
-    {
-      "id": "2s3xBi5jxnw",
-      "videoId": "2s3xBi5jxnw",
-      "title": "Ron and Joyce Reveal the Kind of Relationship They Have | St. Denis Medical",
-      "url": "https://www.youtube.com/watch?v=2s3xBi5jxnw",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-11-28T20:00:38.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/2s3xBi5jxnw/hqdefault.jpg"
     },
     {
       "id": "SOVs7wPfizs",
@@ -2169,39 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-16T17:18:00.000Z",
       "thumbnail": "https://i.ytimg.com/vi/RSAXYgChDQo/hqdefault.jpg"
-    },
-    {
-      "id": "2LUA1dJWODY",
-      "videoId": "2LUA1dJWODY",
-      "title": "Lotus 340R - World’s Greatest Four-Cylinder Induction Noise? — Carmudgeon Ep. 251 w/ Cammisa & DTS",
-      "url": "https://www.youtube.com/watch?v=2LUA1dJWODY",
-      "channel": "Hagerty",
-      "category": "Классика и автоспорт",
-      "region": "USA",
-      "publishedAt": "2026-11-16T16:00:07.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/2LUA1dJWODY/hqdefault.jpg"
-    },
-    {
-      "id": "zh1gG6_IVL4",
-      "videoId": "zh1gG6_IVL4",
-      "title": "Alternative Cars for Ed Bolian! Cars & Friends!",
-      "url": "https://www.youtube.com/watch?v=zh1gG6_IVL4",
-      "channel": "Doug DeMuro",
-      "category": "Обзоры автомобилей",
-      "region": "USA",
-      "publishedAt": "2026-11-16T14:55:35.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/zh1gG6_IVL4/hqdefault.jpg"
-    },
-    {
-      "id": "zxYQiq8_kJY",
-      "videoId": "zxYQiq8_kJY",
-      "title": "Everything You Need To Know About Your Car’s A/C",
-      "url": "https://www.youtube.com/shorts/zxYQiq8_kJY",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-15T17:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/zxYQiq8_kJY/hqdefault.jpg"
     }
   ]
 }
