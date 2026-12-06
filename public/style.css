@@ -5,7 +5,7 @@ body{margin:0;background:radial-gradient(ellipse at 80% -12%,#293947 0,transpare
 button,input{font:inherit}
 .top{height:70px;padding:0 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#0d1117e8;position:sticky;top:0;z-index:5;backdrop-filter:blur(18px)}
 .brand{display:flex;align-items:center;gap:11px}.brand b{display:block;font-size:14px;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1px}
-.mark{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 0 8px #087cff55)}
+.mark{display:grid;place-items:center;width:37px;height:37px;flex:0 0 37px;border-radius:11px;background:linear-gradient(145deg,#ff7468,#e83f37);color:#111;font-weight:950;box-shadow:none;filter:none}
 .account,.eyebrow,.detail-kicker{font-size:10px;letter-spacing:1.8px;color:var(--accent);font-weight:850}
 main{max-width:940px;margin:auto;padding:0 20px}
 .hero{padding:54px 2px 36px}.hero h1{font-size:clamp(43px,9vw,76px);line-height:.98;letter-spacing:-3px;margin:13px 0 18px}.hero h1 em{font-style:normal;color:var(--accent)}
