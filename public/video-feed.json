@@ -1,8 +1,41 @@
 {
-  "updatedAt": "2026-12-06T07:28:16.846Z",
+  "updatedAt": "2026-12-06T13:12:44.074Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "Q3BqnD055ss",
+      "videoId": "Q3BqnD055ss",
+      "title": "JSW Combat, Honda Alpha & more | Quick News | Autocar India",
+      "url": "https://www.youtube.com/watch?v=Q3BqnD055ss",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-06T12:40:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q3BqnD055ss/hqdefault.jpg"
+    },
+    {
+      "id": "zJolxAFmqWo",
+      "videoId": "zJolxAFmqWo",
+      "title": "What millionaires buy to go camping! 🏕️",
+      "url": "https://www.youtube.com/shorts/zJolxAFmqWo",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-12-06T11:00:32.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/zJolxAFmqWo/hqdefault.jpg"
+    },
+    {
+      "id": "nhFXA60ddNQ",
+      "videoId": "nhFXA60ddNQ",
+      "title": "ПСЕВДОЮРИСТЫ ЖАЖДУТ ХАЙПА. Что это было?",
+      "url": "https://www.youtube.com/watch?v=nhFXA60ddNQ",
+      "channel": "Лиса Рулит",
+      "category": "Покупка и тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T09:29:54.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/nhFXA60ddNQ/hqdefault.jpg"
+    },
     {
       "id": "-Kns2JGy-KA",
       "videoId": "-Kns2JGy-KA",
@@ -783,17 +816,6 @@
       "region": "UK",
       "publishedAt": "2026-12-02T09:59:28.000Z",
       "thumbnail": "https://i.ytimg.com/vi/192Om_dtQRI/hqdefault.jpg"
-    },
-    {
-      "id": "wpzjP9twE0M",
-      "videoId": "wpzjP9twE0M",
-      "title": "Honda Alpha launched in India at Rs 18.99 lakh #shorts",
-      "url": "https://www.youtube.com/shorts/wpzjP9twE0M",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-02T09:21:18.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/wpzjP9twE0M/hqdefault.jpg"
     },
     {
       "id": "BKjQ-qRT9lc",
@@ -1995,17 +2017,6 @@
       "thumbnail": "https://i.ytimg.com/vi/d_nQQKaDn7M/hqdefault.jpg"
     },
     {
-      "id": "iLawmE5lGY8",
-      "videoId": "iLawmE5lGY8",
-      "title": "Massive Helicopter Saw!",
-      "url": "https://www.youtube.com/shorts/iLawmE5lGY8",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-19T15:54:54.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iLawmE5lGY8/hqdefault.jpg"
-    },
-    {
       "id": "SLsQe_UwY-8",
       "videoId": "SLsQe_UwY-8",
       "title": "Dubai Has Some Seriously Strange Abandoned Cars",
@@ -2191,17 +2202,6 @@
       "region": "UK",
       "publishedAt": "2026-11-16T19:30:14.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Q96DbAta09E/hqdefault.jpg"
-    },
-    {
-      "id": "RSAXYgChDQo",
-      "videoId": "RSAXYgChDQo",
-      "title": "7.000.000р за KIA Ceed - Деньги не пахнут!",
-      "url": "https://www.youtube.com/watch?v=RSAXYgChDQo",
-      "channel": "Максим Шелков",
-      "category": "Проверка автомобилей",
-      "region": "Россия",
-      "publishedAt": "2026-11-16T17:18:00.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/RSAXYgChDQo/hqdefault.jpg"
     }
   ]
 }
