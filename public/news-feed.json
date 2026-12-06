@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:03:12.903Z",
+  "updatedAt": "2026-12-06T20:28:36.782Z",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OaEFMWmxDaVM5dUhmMVBhdXZvcmd2UzlocHlpaGNvTm5vSzNwcWMzVFNzSFZFSFJvT25OTWY1WlJlbXlMNkpPdzJRS3FBRmYz0gFWQVVfeXFMTTRSX3dmbi1ocnNwczZRalhEakVNMnZYR3I2TXFLZ3d5T0NVRU1hbkVsMkRGbHY0UWVObnpmRmZTWkpiWXlKS21xVm93R3haX21JTEJreEE?oc=5",
@@ -48,6 +48,14 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FUXp4Z0RjWWljcmRncFpsN2UySmI4M001VHNRMGpCUnJGcndheFptRTlfNlF4eWFLTUYzaDZJRk1CMkcycG5GSm0yLTJZZTRSZ3lKNFJPUDVFLVcwOVU5OXJpVkE4NDV0Q2FiZW84eDFvemVURzNZ0gF8QVVfeXFMUElmeXJEZG5wNzl0YjVydUQyM0EyVDh5TC05MEVVVzYtN0lHWkY3LUdJVkZSRU52SnRiY1o4QXBEajVHOUtna2FqRVUyY2V4SGtwUUpkNnQ5R0IwRFVlbHUtWVN2SmpTeGVnX1R3TGd2WXNOVE40cTNkbk9EZQ?oc=5",
       "sourceLabel": "Google News · Автомобили",
       "publishedAt": "2026-12-06T08:29:42.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVGthNnJ5c3RCU2dwNlBRVUdwc1BtS2hyU0g0UGNuVW4zLTl3dV9VR0c2ZHdkLVpBcVhxLVd4c1BZVkVaVVZFV0VjTXcxZ0tGV3FvTlRxMlJhS0lNYlRCeU4tampLOU03SG5uM1pFS0hGZkp4ckVQNkpVdFc0ZnpXajRRSUJJUEdOc3A5WFZlZGh5VG9UbVl5Qlc4aV9oWmhtNUhibzVUeWpCbDFlaTg3dnFOMmFwMVFIUXlvTW5SNTRXUndtcmtVbQ?oc=5",
+      "title": "В Латвии у каждого десятого автомобиля скручен пробег, показали данные carVertical - DELFI",
+      "summary": "В Латвии у каждого десятого автомобиля скручен пробег, показали данные carVertical &nbsp;&nbsp; DELFI",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVGthNnJ5c3RCU2dwNlBRVUdwc1BtS2hyU0g0UGNuVW4zLTl3dV9VR0c2ZHdkLVpBcVhxLVd4c1BZVkVaVVZFV0VjTXcxZ0tGV3FvTlRxMlJhS0lNYlRCeU4tampLOU03SG5uM1pFS0hGZkp4ckVQNkpVdFc0ZnpXajRRSUJJUEdOc3A5WFZlZGh5VG9UbVl5Qlc4aV9oWmhtNUhibzVUeWpCbDFlaTg3dnFOMmFwMVFIUXlvTW5SNTRXUndtcmtVbQ?oc=5",
+      "sourceLabel": "Google News · Электромобили",
+      "publishedAt": "2026-12-06T08:02:21.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOFNaZzE1cWRKRWx4OGtselIzOHlITS1Vb1JFbzhMQWhUUXpqTkNiMTljdWZzUWt1SndGcWhwNW1xWHM0U0xKaE5YQ29WMXg4T0ZTeWx1Mlh6TVYxSVJNb1UwRDlGZEU4LUlWLWZyeWVydFZCMGY3d1g5SUJldGUyaTB5WHd2WVBwTmdabHI4VjdrcV8xLVFrR1JzY0hxSTVZX0RlcnZR?oc=5",
@@ -312,14 +320,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GaG5CWWN3cGhKSUh4TWx2d1R2d0xXNnltRlNPOWhZV0lUWmpNcXlJUG01UWNKeFc2UzJGZjlZOE9qV2hpRUYybTJtTUdIWHpsU3V6UzdfV3lDY21rY2VNS1hJRl83Rk00QzNLbjlENlFuODIx?oc=5",
       "sourceLabel": "Google News · Электромобили",
       "publishedAt": "2026-12-04T17:20:16.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMjhJME16WGpmTE1lbjRySC1jb292UUNuUUhsMnN2SW15aE51dVczYnM3V2hWaFBNTWxuSXA3UXFrcE5KdkN2WEJTay05UlFRM2wzVHUwY2RjN0pMcFhwV2xueW50d1Y1X1BNcm13VWt2czJLQ21UN2dfTDlqWDN2cG9nSVoxNFZxSjFoZkdoWVZ3T2piS3hPX1kyaXpjZGd1MmVTZzdvTjZwcHNhOGNGQmxwNFEyY3BfZDdDZmsyWmg1UQ?oc=5",
-      "title": "Новые машины скорой помощи закупили в больницы Новосибирской области - Национальные проекты России",
-      "summary": "Новые машины скорой помощи закупили в больницы Новосибирской области &nbsp;&nbsp; Национальные проекты России",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMjhJME16WGpmTE1lbjRySC1jb292UUNuUUhsMnN2SW15aE51dVczYnM3V2hWaFBNTWxuSXA3UXFrcE5KdkN2WEJTay05UlFRM2wzVHUwY2RjN0pMcFhwV2xueW50d1Y1X1BNcm13VWt2czJLQ21UN2dfTDlqWDN2cG9nSVoxNFZxSjFoZkdoWVZ3T2piS3hPX1kyaXpjZGd1MmVTZzdvTjZwcHNhOGNGQmxwNFEyY3BfZDdDZmsyWmg1UQ?oc=5",
-      "sourceLabel": "Google News · Автомобили",
-      "publishedAt": "2026-12-04T17:00:00.000Z"
     }
   ]
 }
