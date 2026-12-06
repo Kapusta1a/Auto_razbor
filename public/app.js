@@ -314,6 +314,8 @@ function showModel(id) {
     const gen = activeModel.generations[index];
     if (gen && !gen.images?.length) loadCommonsPhoto(card, activeBrand.name, activeModel.name, gen);
   });
+  // После выбора модели сразу показываем её карточку, а не оставляем её внизу списка.
+  requestAnimationFrame(() => $("modelDetails")?.scrollIntoView({ behavior: "smooth", block: "start" }));
 }
 
 function showGeneration(generationId) {
