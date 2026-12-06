@@ -1,8 +1,118 @@
 {
-  "updatedAt": "2026-12-06T13:12:44.074Z",
+  "updatedAt": "2026-12-06T18:47:19.751Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "4BANK6xsGnM",
+      "videoId": "4BANK6xsGnM",
+      "title": "It's an occupational hazard 😅 #HappysPlace #Reba #MelissaPeterman #NBCshows #Comedy",
+      "url": "https://www.youtube.com/shorts/4BANK6xsGnM",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-06T18:00:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4BANK6xsGnM/hqdefault.jpg"
+    },
+    {
+      "id": "Eqiix4P5FOA",
+      "videoId": "Eqiix4P5FOA",
+      "title": "DECIDING IF MY WRECKED YACHT IS WORTH REBUILDING",
+      "url": "https://www.youtube.com/watch?v=Eqiix4P5FOA",
+      "channel": "Mat Armstrong",
+      "category": "Восстановление автомобилей",
+      "region": "UK",
+      "publishedAt": "2026-12-06T18:00:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Eqiix4P5FOA/hqdefault.jpg"
+    },
+    {
+      "id": "UaEAXFJQL_4",
+      "videoId": "UaEAXFJQL_4",
+      "title": "Mechanic Memes That Hit Too Close To Home",
+      "url": "https://www.youtube.com/shorts/UaEAXFJQL_4",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-06T17:00:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/UaEAXFJQL_4/hqdefault.jpg"
+    },
+    {
+      "id": "5fWsOqfClLE",
+      "videoId": "5fWsOqfClLE",
+      "title": "Mercedes Allradantrieb: 90 % effizienter und mehr Reichweite #shorts",
+      "url": "https://www.youtube.com/shorts/5fWsOqfClLE",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-06T15:04:34.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/5fWsOqfClLE/hqdefault.jpg"
+    },
+    {
+      "id": "QnVjM9SZXNs",
+      "videoId": "QnVjM9SZXNs",
+      "title": "Mercedes Benz G-class - отзывы владельцев",
+      "url": "https://www.youtube.com/watch?v=QnVjM9SZXNs",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T14:06:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/QnVjM9SZXNs/hqdefault.jpg"
+    },
+    {
+      "id": "uehDfAhfS7U",
+      "videoId": "uehDfAhfS7U",
+      "title": "BMW 8-Series Gran Coupe - отзывы владельцев",
+      "url": "https://www.youtube.com/watch?v=uehDfAhfS7U",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T14:05:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/uehDfAhfS7U/hqdefault.jpg"
+    },
+    {
+      "id": "_q_DqRTwQ2A",
+      "videoId": "_q_DqRTwQ2A",
+      "title": "Chevrolet Epica - отзывы владельцев",
+      "url": "https://www.youtube.com/watch?v=_q_DqRTwQ2A",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T14:03:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/_q_DqRTwQ2A/hqdefault.jpg"
+    },
+    {
+      "id": "x96hbGK-6OQ",
+      "videoId": "x96hbGK-6OQ",
+      "title": "Филиппинские власти ненавидят, когда в страну контрабандой ввозят автомобили",
+      "url": "https://www.youtube.com/shorts/x96hbGK-6OQ",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T13:54:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/x96hbGK-6OQ/hqdefault.jpg"
+    },
+    {
+      "id": "qCUhwiWBOW0",
+      "videoId": "qCUhwiWBOW0",
+      "title": "Китайцы Lynk & Co сбросили свою новую модель со скалы, чтобы доказать её безопасность",
+      "url": "https://www.youtube.com/shorts/qCUhwiWBOW0",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T13:54:10.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/qCUhwiWBOW0/hqdefault.jpg"
+    },
+    {
+      "id": "CIUcHnHfiuw",
+      "videoId": "CIUcHnHfiuw",
+      "title": "На популярном канале «Клубный сервис» полностью разобрали Ладу Азимут, и вот что выяснилось",
+      "url": "https://www.youtube.com/shorts/CIUcHnHfiuw",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-06T13:52:01.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CIUcHnHfiuw/hqdefault.jpg"
+    },
     {
       "id": "Q3BqnD055ss",
       "videoId": "Q3BqnD055ss",
@@ -686,61 +796,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0Uepoq9Dtgs/hqdefault.jpg"
     },
     {
-      "id": "qTFZirEpuOo",
-      "videoId": "qTFZirEpuOo",
-      "title": "Audi A1 - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=qTFZirEpuOo",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-02T17:27:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/qTFZirEpuOo/hqdefault.jpg"
-    },
-    {
-      "id": "r8UhqFLVxJk",
-      "videoId": "r8UhqFLVxJk",
-      "title": "Mercedes-Benz GLS-Class - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=r8UhqFLVxJk",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-02T17:26:22.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/r8UhqFLVxJk/hqdefault.jpg"
-    },
-    {
-      "id": "L5myqenPIWE",
-      "videoId": "L5myqenPIWE",
-      "title": "Porsche Panamera - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=L5myqenPIWE",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-02T17:25:29.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/L5myqenPIWE/hqdefault.jpg"
-    },
-    {
-      "id": "WQvXJ6DYpB4",
-      "videoId": "WQvXJ6DYpB4",
-      "title": "VAG хотели, чтобы новый Bugatti был электрическим. Но один человек помешал им это сделать",
-      "url": "https://www.youtube.com/shorts/WQvXJ6DYpB4",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-02T17:14:55.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/WQvXJ6DYpB4/hqdefault.jpg"
-    },
-    {
-      "id": "zFfBaalniE8",
-      "videoId": "zFfBaalniE8",
-      "title": "Купил старую  Prius с пробегом под 200к км, проехал ещё столько же и рассказал, что у неё ломалось",
-      "url": "https://www.youtube.com/shorts/zFfBaalniE8",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-02T17:10:56.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/zFfBaalniE8/hqdefault.jpg"
-    },
-    {
       "id": "RZiEHgZv05A",
       "videoId": "RZiEHgZv05A",
       "title": "Mercedes-Tür schleift: Dieser Qualitätsmangel fiel uns auf #shorts",
@@ -849,17 +904,6 @@
       "region": "USA",
       "publishedAt": "2026-12-02T00:59:55.000Z",
       "thumbnail": "https://i.ytimg.com/vi/3yfAyF3D5tU/hqdefault.jpg"
-    },
-    {
-      "id": "moIDO_Z3qY8",
-      "videoId": "moIDO_Z3qY8",
-      "title": "Changan CS75 Plus - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=moIDO_Z3qY8",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-01T20:45:23.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/moIDO_Z3qY8/hqdefault.jpg"
     },
     {
       "id": "f70m83mxZJw",
@@ -1148,17 +1192,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jzgS2Gkf37M/hqdefault.jpg"
     },
     {
-      "id": "bItfh9ABk48",
-      "videoId": "bItfh9ABk48",
-      "title": "Guess who’s back? #LineofFire #HopeDavis #AntoinetteCroweLegacy #CharlieBarnett #NBC #NewShow",
-      "url": "https://www.youtube.com/shorts/bItfh9ABk48",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-11-29T18:00:22.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/bItfh9ABk48/hqdefault.jpg"
-    },
-    {
       "id": "1kGQFsFXtn4",
       "videoId": "1kGQFsFXtn4",
       "title": "САМЫЙ ЗАКОННЫЙ УАЗИК. ЧАСТЬ 1.",
@@ -1432,17 +1465,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-27T11:40:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Sj4DNUp8Xb8/hqdefault.jpg"
-    },
-    {
-      "id": "6UIOdAnCmUk",
-      "videoId": "6UIOdAnCmUk",
-      "title": "Lotus Emira Fahrwerk: Sport oder Touring? #shorts",
-      "url": "https://www.youtube.com/shorts/6UIOdAnCmUk",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-11-27T10:00:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/6UIOdAnCmUk/hqdefault.jpg"
     },
     {
       "id": "TRL3G_63qAM",
@@ -2180,28 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-17T03:31:11.000Z",
       "thumbnail": "https://i.ytimg.com/vi/tuzy9CM5h_w/hqdefault.jpg"
-    },
-    {
-      "id": "q6BoALozPas",
-      "videoId": "q6BoALozPas",
-      "title": "I Revisited Bahrain's Most Insane Supercar Collection (10 Years Later!)",
-      "url": "https://www.youtube.com/watch?v=q6BoALozPas",
-      "channel": "TheStradman",
-      "category": "Суперкары",
-      "region": "USA",
-      "publishedAt": "2026-11-17T01:00:25.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/q6BoALozPas/hqdefault.jpg"
-    },
-    {
-      "id": "Q96DbAta09E",
-      "videoId": "Q96DbAta09E",
-      "title": "Could THIS SECRET New Car Join The Shmuseum?",
-      "url": "https://www.youtube.com/watch?v=Q96DbAta09E",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-11-16T19:30:14.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q96DbAta09E/hqdefault.jpg"
     }
   ]
 }
