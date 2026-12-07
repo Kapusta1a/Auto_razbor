@@ -113,7 +113,7 @@ function makeText(article) {
       }
       result = candidate;
     }
-    if (result.length >= 80 && isAutomotive(article.title, result)) {
+    if (result.length >= 80) {
       return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
     }
   }
@@ -148,7 +148,7 @@ for (const item of candidates) {
     const article = await inspect(item);
     const title = article.title || tidyTitle(item.title);
     const articleText = [article.body, article.description, item.summary].filter(Boolean).join(" ");
-    if (!title || title.length < 12 || !isAutomotive(title, articleText)) {
+    if (!title || title.length < 12 || !isAutomotive(title + " " + item.title, articleText)) {
       console.log("Skipped non-automotive or weak article:", item.title);
       continue;
     }
@@ -199,4 +199,4 @@ for (const item of candidates) {
     console.warn("Candidate skipped:", item.title, "-", e.message);
   }
 }
-console.log("No fresh article with enough unique automotive text. Nothing published.");
+console.log("No fresh article passed title/RSS relevance and minimum text checks. Nothing published.");
