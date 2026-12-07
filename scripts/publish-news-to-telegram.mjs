@@ -147,7 +147,8 @@ for (const item of candidates) {
     }
     const article = await inspect(item);
     const title = article.title || tidyTitle(item.title);
-    if (!title || title.length < 12 || !isAutomotive(title, article.body)) {
+    const articleText = [article.body, article.description, item.summary].filter(Boolean).join(" ");
+    if (!title || title.length < 12 || !isAutomotive(title, articleText)) {
       console.log("Skipped non-automotive or weak article:", item.title);
       continue;
     }
