@@ -153,7 +153,7 @@ async function main() {
 
       for (const candidate of relevant) {
         if (added >= MAX_NEW_IMAGES) break;
-        if (extra.images.length + job.existingCount >= IMAGES_PER_GENERATION) break;
+        if (knownUrls.size >= IMAGES_PER_GENERATION) break;
         const key = candidate.sourceUrl || candidate.url;
         if (!key || knownUrls.has(key)) continue;
         knownUrls.add(key);
