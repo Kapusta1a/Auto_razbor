@@ -104,6 +104,7 @@ async function main() {
   enrichment.generations ||= [];
   const extraById = new Map(enrichment.generations.map(item => [item.id, item]));
   const jobs = [];
+  let incompleteGenerations = 0, deferredByRetry = 0;
 
   for (const brand of catalog.brands || []) {
     for (const model of brand.models || []) {
@@ -112,9 +113,14 @@ async function main() {
         const existing = [...(generation.images || []), ...(extra?.images || [])];
         const uniqueExisting = new Set(existing.map(image => image.sourceUrl || image.url).filter(Boolean));
         if (uniqueExisting.size >= IMAGES_PER_GENERATION) continue;
-        const lastAttempt = extra?.lastImageSearchAt ? Date.parse(extra.lastImageSearchAt) : 0;
+        incompleteGenerations++;
+        const parsedAttempt = extra?.lastImageSearchAt ? Date.parse(extra.lastImageSearchAt) : 0;
+        const lastAttempt = Number.isFinite(parsedAttempt) ? parsedAttempt : 0;
         const retryAfter = IMAGE_RETRY_DAYS * 24 * 60 * 60 * 1000;
-        if (lastAttempt && Date.now() - lastAttempt < retryAfter) continue;
+        if (lastAttempt && Date.now() - lastAttempt < retryAfter) {
+          deferredByRetry++;
+          continue;
+        }
         jobs.push({
           brand: brand.name,
           model: model.name,
@@ -193,7 +199,9 @@ async function main() {
   const remaining = jobs.length - checked;
   const summary = {
     source: "Wikimedia Commons",
-    generationsNeedingImages: jobs.length,
+    generationsNeedingImages: incompleteGenerations,
+    eligibleGenerationsThisRun: jobs.length,
+    deferredByRetry,
     checkedGenerations: checked,
     addedImages: added,
     maxImagesPerGeneration: IMAGES_PER_GENERATION,
