@@ -109,8 +109,7 @@ export function mergeOpenVehicleData(catalog, sourceMakes, fileName, retrievedAt
         const yearKey = `|${start}`;
         let generation = (model.generations || []).find(g =>
           knownGenerations.has(`${normalize(g.code)}|${start}`) ||
-          (start && String(g.years || "").includes(String(start)) &&
-            (normalize(g.code).includes(normalize(String(start))) || normalize(g.code).includes(normalize(sourceModel.name))))
+          (start && String(g.years || "").includes(String(start)))
         );
         if (!generation && addedGenerations < maxNew) {
           generation = {
