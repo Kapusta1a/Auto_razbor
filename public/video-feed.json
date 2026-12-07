@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-07T19:07:59.643Z",
+  "updatedAt": "2026-12-07T19:48:27.489Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "_p6_h-bA2D8",
+      "videoId": "_p6_h-bA2D8",
+      "title": "WE'RE BUILDING WALLS! The Dream Garage Build is Full Speed Ahead",
+      "url": "https://www.youtube.com/watch?v=_p6_h-bA2D8",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
+      "region": "UK",
+      "publishedAt": "2026-12-07T19:30:17.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/_p6_h-bA2D8/hqdefault.jpg"
+    },
+    {
+      "id": "p-nCxTeTxLY",
+      "videoId": "p-nCxTeTxLY",
+      "title": "Найди СУПЕРКАР в городе - забери себе",
+      "url": "https://www.youtube.com/watch?v=p-nCxTeTxLY",
+      "channel": "Жекич Дубровский",
+      "category": "Автопроекты",
+      "region": "Россия",
+      "publishedAt": "2026-12-07T19:22:48.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/p-nCxTeTxLY/hqdefault.jpg"
+    },
     {
       "id": "TTH359OTSLw",
       "videoId": "TTH359OTSLw",
@@ -2180,28 +2202,6 @@
       "region": "UK",
       "publishedAt": "2026-11-17T19:30:13.000Z",
       "thumbnail": "https://i.ytimg.com/vi/9CyY6K8AaYs/hqdefault.jpg"
-    },
-    {
-      "id": "RZZg5uVJfwQ",
-      "videoId": "RZZg5uVJfwQ",
-      "title": "WE MADE IT ON THE CHARTS! [Unicorn Circuit EP 209]",
-      "url": "https://www.youtube.com/watch?v=RZZg5uVJfwQ",
-      "channel": "Mighty Car Mods",
-      "category": "Тюнинг и проекты",
-      "region": "Australia",
-      "publishedAt": "2026-11-17T19:00:39.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/RZZg5uVJfwQ/hqdefault.jpg"
-    },
-    {
-      "id": "njgsTs5hPXQ",
-      "videoId": "njgsTs5hPXQ",
-      "title": "Van Camping and Project Mercedes E320 - TST Podcast #1167",
-      "url": "https://www.youtube.com/watch?v=njgsTs5hPXQ",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-11-17T17:00:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/njgsTs5hPXQ/hqdefault.jpg"
     }
   ]
 }
