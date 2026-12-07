@@ -1,29 +1,28 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { createHash } from "node:crypto";
+import sharp from "sharp";
 
 const botToken = process.env.TELEGRAM_BOT_TOKEN;
 const channelId = process.env.TELEGRAM_CHANNEL_ID;
-const openaiKey = process.env.OPENAI_API_KEY;
 if (!botToken || !channelId) throw new Error("TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID secrets are required");
-if (!openaiKey) throw new Error("OPENAI_API_KEY secret is required");
 
-const textModel = process.env.OPENAI_TEXT_MODEL || "gpt-6.2-sol";
-const imageModel = process.env.OPENAI_IMAGE_MODEL || "gpt-image-2";
 const feed = JSON.parse(await fs.readFile("public/news-feed.json", "utf8"));
-let state = { sent: [] };
+let state = { sent: [], dailyCounts: {} };
 try {
-  state = JSON.parse(await fs.readFile("data/news-posted.json", "utf8"));
+  state = { ...state, ...JSON.parse(await fs.readFile("data/news-posted.json", "utf8")) };
 } catch (error) {
   if (error.code !== "ENOENT") throw error;
 }
 const sent = new Set(Array.isArray(state.sent) ? state.sent : []);
-const moscowDate = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Moscow", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+const moscowDate = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Europe/Moscow", year: "numeric", month: "2-digit", day: "2-digit"
+}).format(new Date());
 state.dailyCounts ||= {};
 if ((state.dailyCounts[moscowDate] || 0) >= 4) {
-  console.log("Daily AI publication limit reached (4 posts); skipping to protect API budget.");
+  console.log("Daily publication limit reached (4 posts).");
   process.exit(0);
 }
+
 const now = Date.now();
 const candidates = (feed.items || [])
   .filter(item => item.url && item.title && !sent.has(item.url))
@@ -34,122 +33,83 @@ const candidates = (feed.items || [])
   .sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
 
 if (!candidates.length) {
-  console.log("No fresh unpublished automotive news lead; nothing posted.");
+  console.log("No fresh unpublished news.");
   process.exit(0);
 }
 
-const lead = candidates[0];
-const response = await fetch("https://api.openai.com/v1/responses", {
-  method: "POST",
-  headers: {
-    "authorization": "Bearer " + openaiKey,
-    "content-type": "application/json"
-  },
-  body: JSON.stringify({
-    model: textModel,
-    tools: [{ type: "web_search" }],
-    input: [
-      {
-        role: "system",
-        content: "Ты редактор автомобильного медиа AUTO_RAZBOR. Подготовь оригинальную новость на русском языке. Сначала проверь факт по свежим веб-источникам. Не копируй чужие формулировки, не выдумывай характеристики, даты, цены, цитаты или заявления. Если надёжного подтверждения новости нет, верни ровно SKIP. Не включай ссылки, названия СМИ, авторов, фото-кредиты и источники в текст публикации. Не утверждай, что сгенерированная иллюстрация является реальной фотографией или официальным изображением. Верни только JSON: {"title":"короткий заголовок","body":"2-4 коротких абзаца","image_prompt":"подробный запрос для оригинальной редакционной иллюстрации без текста, логотипов, водяных знаков и копирования конкретного пресс-фото"}. Пиши живо, но без кликбейта. Если важные детали не подтверждены, не включай их."
-      },
-      {
-        role: "user",
-        content: "Новостной повод из RSS (это только зацепка, не готовый текст для копирования):\nЗаголовок: " + lead.title + "\nКраткое описание: " + (lead.summary || "нет") + "\nДата: " + lead.publishedAt + "\nСсылка для проверки фактов: " + lead.url + "\n\nПроверь, что произошло, и подготовь самостоятельную публикацию."
-      }
-    ],
-    max_output_tokens: 900
-  }),
-  signal: AbortSignal.timeout(90000)
-});
-const responseData = await response.json();
-if (!response.ok) {
-  throw new Error("OpenAI text generation failed: " + (responseData.error?.message || response.status));
-}
-const outputText = responseData.output_text || (responseData.output || [])
-  .flatMap(item => item.content || [])
-  .filter(item => item.type === "output_text")
-  .map(item => item.text).join("\n");
-if (!outputText || outputText.trim() === "SKIP") {
-  console.log("AI fact-check declined this lead; skipping publication.");
-  process.exit(0);
-}
-const jsonMatch = outputText.match(/\{[\s\S]*\}/);
-if (!jsonMatch) throw new Error("AI returned no valid article JSON");
-let article;
-try { article = JSON.parse(jsonMatch[0]); }
-catch { throw new Error("AI returned malformed article JSON"); }
-if (!article.title || !article.body || !article.image_prompt) {
-  throw new Error("AI article is missing title, body or image prompt");
-}
-
-const imagePrompt = [
-  "Create a premium, photorealistic automotive editorial illustration for a Russian car news channel.",
-  "Subject and scene: " + String(article.image_prompt).slice(0, 1800),
-  "Wide landscape composition, 16:9, cinematic natural lighting, sophisticated automotive magazine art direction.",
-  "No text, no captions, no letters, no numbers, no logos, no watermarks, no visible brand badges.",
-  "Do not imitate or reproduce any existing press photograph. The result must be an original illustrative visual."
-].join("\n");
-
-const imageResponse = await fetch("https://api.openai.com/v1/images/generations", {
-  method: "POST",
-  headers: {
-    "authorization": "Bearer " + openaiKey,
-    "content-type": "application/json"
-  },
-  body: JSON.stringify({
-    model: imageModel,
-    prompt: imagePrompt,
-    size: "1536x1024",
-    quality: "medium",
-    output_format: "png"
-  }),
-  signal: AbortSignal.timeout(180000)
-});
-const imageData = await imageResponse.json();
-if (!imageResponse.ok) {
-  throw new Error("OpenAI image generation failed: " + (imageData.error?.message || imageResponse.status));
-}
-const imageBase64 = imageData.data?.[0]?.b64_json;
-if (!imageBase64) throw new Error("OpenAI image API returned no image data");
-const imageBuffer = Buffer.from(imageBase64, "base64");
-
-const clean = value => String(value || "").replace(/\s+/g, " ").trim();
-const escapeHtml = value => clean(value)
-  .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+const item = candidates[0];
+const clean = value => String(value || "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&")
+  .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<")
+  .replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
+const escapeHtml = value => clean(value).replace(/&/g, "&amp;").replace(/</g, "&lt;")
   .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const title = clean(item.title).replace(/\s+-\s+[^-]{2,60}$/, "").slice(0, 180);
+if (!title) throw new Error("News title is empty");
+
+// Free editorial copy: do not reuse RSS descriptions or claim unverified details.
+// Keep the post transparent and concise instead of inventing facts.
+const body = "В автомобильном мире — новое событие. Разбираемся, что это может означать для рынка и автолюбителей. Подробности и подтверждённые характеристики будем дополнять по мере появления официальной информации.";
+
+const svg = `<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090d14"/><stop offset="1" stop-color="#252b35"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d1018"/><stop offset="1" stop-color="#ed2939"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e7ebef"/><stop offset="1" stop-color="#68717c"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="35"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="970" cy="210" r="220" fill="#c51e2b" opacity=".22" filter="url(#glow)"/>
+<path d="M0 570 L1200 420 L1200 800 L0 800Z" fill="#111720"/>
+<path d="M0 650 L1200 510" stroke="#343d49" stroke-width="3"/>
+<path d="M110 680 L1090 555" stroke="#a71925" stroke-width="7" opacity=".9"/>
+<g transform="translate(90 155)">
+  <path d="M140 395 L190 300 Q215 265 280 250 L420 155 Q455 135 510 135 L720 145 Q770 148 815 195 L900 295 L950 320 Q980 335 980 370 L970 420 L910 440 L130 440 L90 420 L95 385Z" fill="url(#metal)" stroke="#f3f4f5" stroke-width="7"/>
+  <path d="M300 255 L440 170 Q465 158 510 158 L590 162 L590 255Z" fill="#152332" stroke="#aeb8c2" stroke-width="5"/>
+  <path d="M615 164 L715 170 Q755 175 785 210 L825 255 L615 255Z" fill="#152332" stroke="#aeb8c2" stroke-width="5"/>
+  <path d="M610 165 L610 255" stroke="#8c96a2" stroke-width="7"/>
+  <path d="M160 365 L255 350 L280 375 L180 390Z" fill="#d9e6f2"/>
+  <path d="M860 350 L945 365 L930 390 L850 382Z" fill="#e52335"/>
+  <path d="M110 415 L965 415" stroke="#272e38" stroke-width="12"/>
+  <circle cx="285" cy="425" r="82" fill="#0b0e13" stroke="#8b929b" stroke-width="12"/>
+  <circle cx="285" cy="425" r="37" fill="#78818c" stroke="#dce1e6" stroke-width="8"/>
+  <circle cx="790" cy="425" r="82" fill="#0b0e13" stroke="#8b929b" stroke-width="12"/>
+  <circle cx="790" cy="425" r="37" fill="#78818c" stroke="#dce1e6" stroke-width="8"/>
+</g>
+<rect x="72" y="65" width="14" height="90" rx="7" fill="url(#red)"/>
+<text x="112" y="115" fill="#ffffff" font-family="Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="4">AUTO_RAZBOR</text>
+<text x="112" y="163" fill="#aeb7c2" font-family="Arial,sans-serif" font-size="22" letter-spacing="7">АВТОМОБИЛЬНЫЕ НОВОСТИ</text>
+<text x="1090" y="740" fill="#aeb7c2" font-family="Arial,sans-serif" font-size="18" text-anchor="end">РЕДАКЦИОННАЯ ИЛЛЮСТРАЦИЯ</text>
+</svg>`;
+const imageBuffer = await sharp(Buffer.from(svg)).png().toBuffer();
+
 const caption = [
   "🚘 <b>AUTO_RAZBOR</b>",
   "",
-  "📰 <b>" + escapeHtml(article.title).slice(0, 180) + "</b>",
+  "📰 <b>" + escapeHtml(title) + "</b>",
   "",
-  escapeHtml(article.body).slice(0, 760),
+  escapeHtml(body),
   "",
   "<i>Автомобильный мир — без лишнего шума</i>"
 ].join("\n");
-if (caption.length > 1024) throw new Error("Generated Telegram caption exceeds 1024 characters");
+if (caption.length > 1024) throw new Error("Telegram caption exceeds 1024 characters");
 
 const form = new FormData();
 form.append("chat_id", channelId);
 form.append("caption", caption);
 form.append("parse_mode", "HTML");
-form.append("photo", new Blob([imageBuffer], { type: "image/png" }), "auto-razbor-ai.png");
+form.append("photo", new Blob([imageBuffer], { type: "image/png" }), "auto-razbor-card.png");
 
-const telegramResponse = await fetch("https://api.telegram.org/bot" + botToken + "/sendPhoto", {
-  method: "POST",
-  body: form,
-  signal: AbortSignal.timeout(60000)
+const response = await fetch("https://api.telegram.org/bot" + botToken + "/sendPhoto", {
+  method: "POST", body: form, signal: AbortSignal.timeout(60000)
 });
-const telegramResult = await telegramResponse.json();
-if (!telegramResponse.ok || !telegramResult.ok) {
-  throw new Error("Telegram sendPhoto failed: " + (telegramResult.description || telegramResponse.status));
-}
+const result = await response.json();
+if (!response.ok || !result.ok) throw new Error("Telegram sendPhoto failed: " + (result.description || response.status));
 
-sent.add(lead.url);
+sent.add(item.url);
 state.sent = [...sent].slice(-500);
-state.dailyCounts ||= {};
 state.dailyCounts[moscowDate] = (state.dailyCounts[moscowDate] || 0) + 1;
 for (const date of Object.keys(state.dailyCounts).sort().slice(0, -14)) delete state.dailyCounts[date];
 await fs.mkdir("data", { recursive: true });
 await fs.writeFile("data/news-posted.json", JSON.stringify(state, null, 2) + "\n");
-console.log("Published original AI-written news card:", article.title, "| lead:", lead.url, "| image bytes:", imageBuffer.length);
+console.log("Published free original AUTO_RAZBOR vector news card:", title);
