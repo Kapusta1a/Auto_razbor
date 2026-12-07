@@ -19,7 +19,9 @@
     "update:news": "node scripts/update-news-feed.mjs",
     "update:videos": "node scripts/update-video-feed.mjs",
     "sync:open-data": "node scripts/sync-open-vehicle-data.mjs",
-    "test:open-data": "node --test scripts/test-open-vehicle-data.mjs"
+    "test:open-data": "node --test scripts/test-open-vehicle-data.mjs",
+    "enrich:images": "node scripts/enrich-generation-images.mjs",
+    "test:images": "node scripts/enrich-generation-images.mjs --dry-run"
   },
   "dependencies": {
     "pg": "^8.16.3",
