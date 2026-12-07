@@ -15,10 +15,9 @@ function reusableLicense(meta) {
   const license = String(meta?.LicenseShortName?.value || "").trim();
   const url = String(meta?.LicenseUrl?.value || "").trim();
   const text = license.toLowerCase();
-  return Boolean(url) && (
-    /creative commons.*(by|zero)|\bcc\s*(by|zero)/i.test(text) ||
-    /public domain|cc0|cc-by|cc-by-sa/i.test(text)
-  ) ? { license, licenseUrl: url } : null;
+  const allowed = /^cc by(?:-sa)?(?:\\s|$)/i.test(text) ||
+    /^cc0(?:\\s|$)/i.test(text) || /public domain/i.test(text);
+  return Boolean(url) && allowed ? { license, licenseUrl: url } : null;
 }
 
 function plain(value) {
@@ -93,9 +92,10 @@ async function main() {
       const candidates = await searchCommons(query);
       const match = candidates.find(item => {
         const caption = norm(item.caption);
-        const modelTerms = norm(model).split(" ").filter(Boolean);
-        return modelTerms.some(term => caption.includes(term));
-      }) || candidates[0];
+        const brandName = norm(brand);
+        const modelName = norm(model);
+        return brandName && modelName && caption.includes(brandName) && caption.includes(modelName);
+      });
       if (match) {
         const extra = extraById.get(generation.id) || { id: generation.id, researchStatus: "partially-sourced" };
         extra.images ||= [];
