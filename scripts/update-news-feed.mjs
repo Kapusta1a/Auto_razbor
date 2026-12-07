@@ -2,25 +2,27 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const feeds = [
-  { label: "Автомобильные новости", url: "https://news.google.com/rss/search?q=автомобили+автопром+новинки+when:7d&hl=ru&gl=RU&ceid=RU:ru" },
-  { label: "Новости электромобилей", url: "https://news.google.com/rss/search?q=электромобили+автопроизводители+when:7d&hl=ru&gl=RU&ceid=RU:ru" },
-  { label: "Мировой автопром", url: "https://news.google.com/rss/search?q=автопроизводители+премьера+автомобиля+when:7d&hl=ru&gl=RU&ceid=RU:ru" }
+  { label: "Российский автопром", url: "https://news.google.com/rss/search?q=(автопром+OR+автомобили+OR+новые+модели)+when:2d&hl=ru&gl=RU&ceid=RU:ru" },
+  { label: "Мировые премьеры и модели", url: "https://news.google.com/rss/search?q=(премьера+автомобиля+OR+новая+модель+OR+обновление+модели)+when:2d&hl=ru&gl=RU&ceid=RU:ru" },
+  { label: "Электромобили и технологии", url: "https://news.google.com/rss/search?q=(электромобили+OR+гибриды+OR+автомобильные+технологии)+when:2d&hl=ru&gl=RU&ceid=RU:ru" },
+  { label: "Автопроизводители и бренды", url: "https://news.google.com/rss/search?q=(Toyota+OR+BMW+OR+Mercedes+OR+Nissan+OR+Hyundai+OR+Kia+OR+Geely)+автомобили+when:2d&hl=ru&gl=RU&ceid=RU:ru" },
+  { label: "Мировые автомобильные новости", url: "https://news.google.com/rss/search?q=automotive+car+industry+new+model+when:2d&hl=ru&gl=US&ceid=US:en" },
+  { label: "Электрокары мира", url: "https://news.google.com/rss/search?q=electric+vehicles+automakers+new+models+when:2d&hl=en&gl=US&ceid=US:en" }
 ];
 
-const decode = value => String(value || "")
+const decode = v => String(v || "")
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
   .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
   .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ")
   .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const getTag = (xml, name) => {
-  const match = xml.match(new RegExp("<" + name + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + name + ">", "i"));
-  return match ? decode(match[1]) : "";
+  const m = xml.match(new RegExp("<" + name + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + name + ">", "i"));
+  return m ? decode(m[1]) : "";
 };
-
-const rawItems = [];
-for (const feed of feeds) {
+const items = [];
+for (const source of feeds) {
   try {
-    const response = await fetch(feed.url, {
+    const response = await fetch(source.url, {
       headers: { "user-agent": "AUTO_RAZBOR-NewsBot/1.0", "accept": "application/rss+xml, application/xml, text/xml" },
       signal: AbortSignal.timeout(20000)
     });
@@ -33,21 +35,22 @@ for (const feed of feeds) {
       const date = getTag(block, "pubDate");
       if (!title || !/^https?:\/\//i.test(url)) continue;
       const publishedAt = date && !Number.isNaN(Date.parse(date)) ? new Date(date).toISOString() : null;
-      if (!publishedAt || Date.now() - Date.parse(publishedAt) > 36 * 60 * 60 * 1000) continue;
-      if (/подожг|погиб|авари|дтп|мошенн/i.test(title)) continue;
-      rawItems.push({ id: url, title, summary, url, sourceLabel: feed.label, publishedAt });
+      if (!publishedAt || Date.now() - Date.parse(publishedAt) > 48 * 60 * 60 * 1000) continue;
+      if (/погиб|пожар|дтп|авари|мошенн|crime|weather/i.test(title)) continue;
+      items.push({ id: url, title, summary, url, sourceLabel: source.label, publishedAt });
     }
-  } catch (error) {
-    console.warn("News feed failed:", feed.label, error.message);
-  }
+  } catch (e) { console.warn("Feed failed:", source.label, e.message); }
 }
-
-const unique = [...new Map(rawItems.map(item => [item.url, item])).values()]
-  .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
-  .slice(0, 30);
-
+const normalize = s => String(s || "").toLowerCase().replace(/ё/g, "е").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const unique = [];
+for (const item of items.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))) {
+  const title = normalize(item.title);
+  if (unique.some(x => normalize(x.title) === title)) continue;
+  unique.push(item);
+}
+const result = unique.slice(0, 80);
 const target = path.resolve("public/news-feed.json");
 await fs.mkdir(path.dirname(target), { recursive: true });
-await fs.writeFile(target, JSON.stringify({ updatedAt: new Date().toISOString(), items: unique }, null, 2) + "\n");
-console.log("Fresh automotive news leads collected:", unique.length);
-if (!unique.length) process.exitCode = 1;
+await fs.writeFile(target, JSON.stringify({ updatedAt: new Date().toISOString(), items: result }, null, 2) + "\n");
+console.log("Collected fresh automotive leads:", result.length, "from", feeds.length, "RSS searches");
+if (!result.length) process.exitCode = 1;
