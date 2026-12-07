@@ -32,9 +32,12 @@ const decode = value => String(value || "")
 const clean = value => decode(String(value || "").replace(/<[^>]*>/g, " "));
 const escapeHtml = value => clean(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 function meta(html, key) {
-  const a = html.match(new RegExp('<meta[^>]+(?:property|name)=["\\']' + key + '["\\'][^>]+content=["\\']([^"\\']+)["\\']', "i"));
-  const b = html.match(new RegExp('<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+(?:property|name)=["\\']' + key + '["\\']', "i"));
-  return clean((a && a[1]) || (b && b[1]) || "");
+  for (const tag of html.match(/<meta\\b[^>]*>/gi) || []) {
+    const attrs = {};
+    for (const match of tag.matchAll(/([\\w:-]+)\\s*=\\s*["']([^"']*)["']/g)) attrs[match[1].toLowerCase()] = match[2];
+    if ((attrs.property || attrs.name || "").toLowerCase() === key.toLowerCase()) return clean(attrs.content || "");
+  }
+  return "";
 }
 const tidyTitle = s => clean(s).replace(/\s+[|–—-]\s+[^|–—-]{2,70}$/, "").trim();
 
