@@ -73,17 +73,26 @@ function isAutomotiveNews(title, articleText) {
 }
 
 function editorial(article) {
-  const title = clean(article.title).toLowerCase();
+  const title = clean(article.title).toLowerCase().replace(/[«»"']/g, "").trim();
   const candidates = [article.body, article.description]
     .map(clean)
     .filter(s => s.length >= 65 && !/cookie|подпис|реклама|политик/i.test(s))
-    .filter(s => !s.toLowerCase().includes(title) && !title.includes(s.toLowerCase().slice(0, 80)));
+    .filter(s => {
+      const normalized = s.toLowerCase().replace(/[«»"']/g, "").trim();
+      return normalized !== title &&
+        !normalized.startsWith(title) &&
+        !title.startsWith(normalized.slice(0, Math.min(90, normalized.length)));
+    });
   const source = candidates.sort((a, b) => b.length - a.length)[0] || "";
   if (!source || !isAutomotiveNews(article.title, source)) return "";
   const sentences = (source.match(/[^.!?]+[.!?]?/g) || [source])
     .map(clean).filter(s => s.length > 25);
   const result = sentences.slice(0, 2).join(" ").slice(0, 360).trim();
-  return result.length >= 55 ? result : "";
+  if (result.length < 55) return "";
+  // Never repeat the headline in the body or publish raw URLs.
+  const normalized = result.toLowerCase().replace(/[«»"']/g, "");
+  if (title && normalized.includes(title)) return "";
+  return result.replace(/https?:\\/\\/\\S+/gi, "").replace(/\\s+/g, " ").trim();
 }
 
 // Original editorial stock photographs; used if the article has no accessible lead image.
@@ -131,9 +140,7 @@ for (const item of candidates) {
       "",
       "📰 <b>" + escapeHtml(title.slice(0, 180)) + "</b>",
       "",
-      escapeHtml(text),
-      "",
-      "<i>Автомобильный мир — без лишнего шума</i>"
+      escapeHtml(text)
     ].join("\n");
     if (caption.length > 1024) throw new Error("Telegram caption exceeds 1024 characters");
 
