@@ -2,93 +2,70 @@ import fs from "node:fs/promises";
 
 const botToken = process.env.TELEGRAM_BOT_TOKEN;
 const channelId = process.env.TELEGRAM_CHANNEL_ID;
-if (!botToken || !channelId) {
-  throw new Error("TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID GitHub Actions secrets are required");
-}
+if (!botToken || !channelId) throw new Error("TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID secrets are required");
 
-const feedPath = "public/news-feed.json";
-const statePath = "data/news-posted.json";
-const feed = JSON.parse(await fs.readFile(feedPath, "utf8"));
+const feed = JSON.parse(await fs.readFile("public/news-feed.json", "utf8"));
 let state = { sent: [] };
 try {
-  state = JSON.parse(await fs.readFile(statePath, "utf8"));
+  state = JSON.parse(await fs.readFile("data/news-posted.json", "utf8"));
 } catch (error) {
   if (error.code !== "ENOENT") throw error;
 }
 const sent = new Set(Array.isArray(state.sent) ? state.sent : []);
-
-const clean = value => String(value || "")
-  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-  .replace(/<[^>]*>/g, " ")
-  .replace(/&nbsp;/g, " ")
-  .replace(/&amp;/g, "&")
-  .replace(/&quot;/g, '"')
-  .replace(/&#39;/g, "'")
-  .replace(/&lt;/g, "<")
-  .replace(/&gt;/g, ">")
-  .replace(/\s+/g, " ")
-  .trim();
-const escapeHtml = value => clean(value)
-  .replace(/&/g, "&amp;")
-  .replace(/</g, "&lt;")
-  .replace(/>/g, "&gt;")
-  .replace(/"/g, "&quot;");
-
 const now = Date.now();
-const fresh = (feed.items || [])
-  .filter(item => item.url && item.title && !sent.has(item.url))
+const candidates = (feed.items || [])
+  .filter(item => item.url && item.title && item.imageUrl && !sent.has(item.url))
   .filter(item => {
     const time = Date.parse(item.publishedAt || "");
     return Number.isFinite(time) && time <= now + 5 * 60_000 && now - time <= 36 * 60 * 60_000;
   })
   .sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
 
-if (!fresh.length) {
-  console.log("No fresh unpublished automotive news; nothing posted.");
+if (!candidates.length) {
+  console.log("No fresh unpublished story with a verified article image; nothing posted.");
   process.exit(0);
 }
 
-const item = fresh[0];
-const title = escapeHtml(item.title).slice(0, 350);
-const summary = escapeHtml(item.summary).slice(0, 500);
-const source = escapeHtml(item.sourceLabel || "Автомобильные новости");
-const published = new Date(item.publishedAt).toLocaleString("ru-RU", {
-  timeZone: "Europe/Moscow",
-  day: "2-digit",
-  month: "long",
-  hour: "2-digit",
-  minute: "2-digit"
-});
-const message = [
-  "🚘 <b>AUTO_RAZBOR | АВТОНОВОСТИ</b>",
+const item = candidates[0];
+const clean = value => String(value || "")
+  .replace(/<[^>]*>/g, " ")
+  .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"')
+  .replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+  .replace(/\s+/g, " ").trim();
+const escapeHtml = value => clean(value)
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const title = escapeHtml(item.title).slice(0, 220);
+const summary = escapeHtml(item.summary).slice(0, 650);
+const caption = [
+  "🚘 <b>AUTO_RAZBOR</b>",
   "",
   "📰 <b>" + title + "</b>",
-  summary ? "\n" + summary : "",
   "",
-  "🔎 Источник: " + source,
-  "🕒 " + published + " (МСК)",
+  summary || "Свежая новость автомобильного мира.",
   "",
-  '<a href="' + escapeHtml(item.url) + '">Читать первоисточник</a>'
-].filter(Boolean).join("\n");
+  "<i>Новости автомобильного мира</i>"
+].join("\n").slice(0, 1024);
 
-const response = await fetch("https://api.telegram.org/bot" + botToken + "/sendMessage", {
+const response = await fetch("https://api.telegram.org/bot" + botToken + "/sendPhoto", {
   method: "POST",
   headers: { "content-type": "application/json" },
   body: JSON.stringify({
     chat_id: channelId,
-    text: message,
-    parse_mode: "HTML",
-    disable_web_page_preview: false
+    photo: item.imageUrl,
+    caption,
+    parse_mode: "HTML"
   }),
-  signal: AbortSignal.timeout(20000)
+  signal: AbortSignal.timeout(25000)
 });
 const result = await response.json();
 if (!response.ok || !result.ok) {
-  throw new Error("Telegram sendMessage failed: " + (result.description || response.status));
+  throw new Error("Telegram sendPhoto failed: " + (result.description || response.status));
 }
 
 sent.add(item.url);
 state.sent = [...sent].slice(-300);
 await fs.mkdir("data", { recursive: true });
-await fs.writeFile(statePath, JSON.stringify(state, null, 2) + "\n");
-console.log("Published automotive news:", item.title);
+await fs.writeFile("data/news-posted.json", JSON.stringify(state, null, 2) + "\n");
+console.log("Published image news card:", item.title, "| internal source:", item.url);
