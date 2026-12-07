@@ -90,13 +90,13 @@ async function inspect(item) {
 
 function makeText(article) {
   const titleNorm = normalizeTitle(article.title);
-  let body = article.body || "";
-  if (body.length < 250) return "";
-  const paragraphs = body.split(/(?<=[.!?])\s+/)
+  const body = article.body || "";
+  if (body.length < 160) return "";
+  const sentences = body.split(/(?<=[.!?])\\s+/)
     .map(clean)
-    .filter(s => s.length >= 35 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
+    .filter(s => s.length >= 30 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
   const unique = [];
-  for (const sentence of paragraphs) {
+  for (const sentence of sentences) {
     const n = normalizeTitle(sentence);
     if (!n || n === titleNorm || n.includes(titleNorm) || titleNorm.includes(n)) continue;
     if (unique.some(x => similarTitle(x, sentence))) continue;
@@ -105,12 +105,14 @@ function makeText(article) {
   let result = "";
   for (const sentence of unique) {
     const candidate = (result + " " + sentence).trim();
-    if (candidate.length > 720) break;
+    if (candidate.length > 350) {
+      if (!result && sentence.length > 350) result = sentence.slice(0, 347).replace(/\\s+\\S*$/, "") + "...";
+      break;
+    }
     result = candidate;
-    if (result.length >= 480) break;
   }
-  if (result.length < 350 || !isAutomotive(article.title, result)) return "";
-  return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
+  if (result.length < 140 || !isAutomotive(article.title, result)) return "";
+  return result.replace(/https?:\\/\\/\\S+/gi, "").replace(/\\s+/g, " ").trim();
 }
 
 // Curated automotive stock images are used when an article has no usable image.
