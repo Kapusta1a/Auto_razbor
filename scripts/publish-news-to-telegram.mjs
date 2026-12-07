@@ -18,6 +18,12 @@ try {
   if (error.code !== "ENOENT") throw error;
 }
 const sent = new Set(Array.isArray(state.sent) ? state.sent : []);
+const moscowDate = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Moscow", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+state.dailyCounts ||= {};
+if ((state.dailyCounts[moscowDate] || 0) >= 4) {
+  console.log("Daily AI publication limit reached (4 posts); skipping to protect API budget.");
+  process.exit(0);
+}
 const now = Date.now();
 const candidates = (feed.items || [])
   .filter(item => item.url && item.title && !sent.has(item.url))
@@ -141,6 +147,9 @@ if (!telegramResponse.ok || !telegramResult.ok) {
 
 sent.add(lead.url);
 state.sent = [...sent].slice(-500);
+state.dailyCounts ||= {};
+state.dailyCounts[moscowDate] = (state.dailyCounts[moscowDate] || 0) + 1;
+for (const date of Object.keys(state.dailyCounts).sort().slice(0, -14)) delete state.dailyCounts[date];
 await fs.mkdir("data", { recursive: true });
 await fs.writeFile("data/news-posted.json", JSON.stringify(state, null, 2) + "\n");
 console.log("Published original AI-written news card:", article.title, "| lead:", lead.url, "| image bytes:", imageBuffer.length);
