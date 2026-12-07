@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-07T17:59:33.942Z",
+  "updatedAt": "2026-12-07T18:01:03.557Z",
   "items": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamptVUUzS0RQbG5XR0NTT0t0TnJmdE45TkFRV0UxSTFKbTZaZXB2c0lGcEs1MkNGNW8zZTF2RDdaUnlPd2dfdU1yVjNHYXBFY2pBRy1aaTZRMHYyNzE2UDBTVmNVUnhKeUZNdnRZbjVla2t0WTdET3RlOFNLdFdnemoyWWh1YWJ5bDVRc0hNNA?oc=5",
-      "title": "Уют как новая роскошь: Джастин Бибер показал необычные кроссовки SKYLRK - Antenna Daily",
-      "summary": "Уют как новая роскошь: Джастин Бибер показал необычные кроссовки SKYLRK Antenna Daily",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamptVUUzS0RQbG5XR0NTT0t0TnJmdE45TkFRV0UxSTFKbTZaZXB2c0lGcEs1MkNGNW8zZTF2RDdaUnlPd2dfdU1yVjNHYXBFY2pBRy1aaTZRMHYyNzE2UDBTVmNVUnhKeUZNdnRZbjVla2t0WTdET3RlOFNLdFdnemoyWWh1YWJ5bDVRc0hNNA?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T17:37:33.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakFjS29aZmlZNkR1MGNKWFZvM2IxLWg5SFg3WDlDWkxmYmFGMkhBXzVTX29EaFp4emFlLWpJUnNpelhtRUdoTFJINkFSNkNDMjlXa2lXUnJ2WlpFQnFHRmNkWVp2Y3hkbExFSFNmbWlpSGthVmtzRFVtRURHaXdUSzhXUDg3LXN2Vlljblc1RVFnUEo0c0ZRaGVCQmlIU2p2TC1vOVQ1LUMzZkVZ?oc=5",
-      "title": "Странная тенденция: китайские автовладельцы устанавливают лидарные датчики стоимостью 1 доллар, чтобы их автомобили выглядели как дорогие беспилотные машины. - Vietnam.vn",
-      "summary": "Странная тенденция: китайские автовладельцы устанавливают лидарные датчики стоимостью 1 доллар, чтобы их автомобили выглядели как дорогие беспилотные машины. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakFjS29aZmlZNkR1MGNKWFZvM2IxLWg5SFg3WDlDWkxmYmFGMkhBXzVTX29EaFp4emFlLWpJUnNpelhtRUdoTFJINkFSNkNDMjlXa2lXUnJ2WlpFQnFHRmNkWVp2Y3hkbExFSFNmbWlpSGthVmtzRFVtRURHaXdUSzhXUDg3LXN2Vlljblc1RVFnUEo0c0ZRaGVCQmlIU2p2TC1vOVQ1LUMzZkVZ?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T17:12:34.000Z"
-    },
     {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNDlGWF81N2NKakMzVU5IM2I0blJQM053NndaYlZ6OTktNUZMNGtSUWpYUUZ3WG10SFdxbnI0eVlSQzRQYkpBVS1JSFMtSmZMS185MDJlRHhjaUE3cjhHcWp5ODNXWkdoYW9qYXBGVlNJdGRMVHBqUkJ0bEpRa09tbGFvbDNRODlYbGxjTWM3cldVT2poeXdsVTRkekPSAaIBQVVfeXFMTjlibjJSbDJKejY3TnBHZ0dXNmhXZFdKdmJtcmU1QzhhNDRKdTBtS1pSTTIybFNvUjFNQTBUTHlnYTE0V3NpaEpyaEdRYVBjYzdlMFJyMnlZN0FXZ0RnYkhJd0k3RFdGeUtsQmdRdTlLVXpNTlprakhpR3g4MjFDMmxOcS1kbDlBUUZNbE82NUhZWGRWZ3RlTWE3RGxLdTFZeGFR?oc=5",
       "title": "В российском городе на продажу выставили редчайший Jaguar - Lenta News",
@@ -26,10 +10,18 @@
       "publishedAt": "2026-12-07T16:17:46.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkctZ2NXM2RDZkR5VEFWam5CSDVzVUo3OGlXZ2pwa1BIR0lGLTBRRTZCOEFvdHJQblAxbWI4TUNkRkxYRHFpcUtwVml5VnlKNERiRnZXb3ZGNWxteHdvcmJoOXltUVJ0MURIQ2xWS0JrS1BkMEU3MndySkdRcGJ6TjU0YXZJVDJsOUtXRHB5VkF1SGRORGlOMFprZVZLSDRyOE5NaGIyQUJpT0MwX2NwakxQdHFFTUJC0gG-AUFVX3lxTFBtOHRpMElHMm9XcWtBdG9rWjQzbFVSbkM1LTZKak1QSnEzRWdIcGk5MlFMZFBjMmd3NkVIWEltUTdQN1pVNGlaeUFtYzJPXzJQZlZyOV9SbEt1UlhHeXBSZXVwSV9YQzVKanNEUEE4ekdoV1FwX1NQUDI2NnFZaW05U2tFVk5KSzZTNjNac1JEelRUdU5MRTNJTjJEUHVaZ1JUQ1pnb0JkcmdOYVZNOGF6Ui0tcjdwSVJReDhSbnc?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjg4ZEFhSVYzVUVJdEpHSUIwTzQxbkc1NnExUnB2Qk54RHFqQVA1QnBSM0RzNExCcjFidkNpSGVkdDJRemgweTZMajVDaUVrOGtnV3M1TEFCNTBRalFHcXl4Q3J2c3BTSFNmSjBLamNWX1pxajJCY1k3aUVoVUR6dg?oc=5",
+      "title": "Hagerty Names 11 Cars for Its 2027 Bull Market List - Wisevoter",
+      "summary": "Hagerty Names 11 Cars for Its 2027 Bull Market List Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjg4ZEFhSVYzVUVJdEpHSUIwTzQxbkc1NnExUnB2Qk54RHFqQVA1QnBSM0RzNExCcjFidkNpSGVkdDJRemgweTZMajVDaUVrOGtnV3M1TEFCNTBRalFHcXl4Q3J2c3BTSFNmSjBLamNWX1pxajJCY1k3aUVoVUR6dg?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T16:15:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTh0aTBJRzJvV3FrQXRva1o0M2xVUm5DNS02SmpNUEpxM0VnSHBpOTJRTGRQYzJndzZFSFhJbVE3UDdaVTRpWnlBbWMyT18yUGZWcjlfUmxLdVJYR3lwUmV1cElfWEM1SmpzRFBBOHpHaFdRcF9TUFAyNjZxWWltOVNrRVZOSks2UzYzWnNSRHpUVHVOTEUzSU4yRFB1WmdSVENaZ29CZHJnTmFWTThhelItLXI3cElSUXg4Um530gG-AUFVX3lxTFBtOHRpMElHMm9XcWtBdG9rWjQzbFVSbkM1LTZKak1QSnEzRWdIcGk5MlFMZFBjMmd3NkVIWEltUTdQN1pVNGlaeUFtYzJPXzJQZlZyOV9SbEt1UlhHeXBSZXVwSV9YQzVKanNEUEE4ekdoV1FwX1NQUDI2NnFZaW05U2tFVk5KSzZTNjNac1JEelRUdU5MRTNJTjJEUHVaZ1JUQ1pnb0JkcmdOYVZNOGF6Ui0tcjdwSVJReDhSbnc?oc=5",
       "title": "Xpeng targets global expansion with five new models in 2027 - The Manila Times",
       "summary": "Xpeng targets global expansion with five new models in 2027 The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkctZ2NXM2RDZkR5VEFWam5CSDVzVUo3OGlXZ2pwa1BIR0lGLTBRRTZCOEFvdHJQblAxbWI4TUNkRkxYRHFpcUtwVml5VnlKNERiRnZXb3ZGNWxteHdvcmJoOXltUVJ0MURIQ2xWS0JrS1BkMEU3MndySkdRcGJ6TjU0YXZJVDJsOUtXRHB5VkF1SGRORGlOMFprZVZLSDRyOE5NaGIyQUJpT0MwX2NwakxQdHFFTUJC0gG-AUFVX3lxTFBtOHRpMElHMm9XcWtBdG9rWjQzbFVSbkM1LTZKak1QSnEzRWdIcGk5MlFMZFBjMmd3NkVIWEltUTdQN1pVNGlaeUFtYzJPXzJQZlZyOV9SbEt1UlhHeXBSZXVwSV9YQzVKanNEUEE4ekdoV1FwX1NQUDI2NnFZaW05U2tFVk5KSzZTNjNac1JEelRUdU5MRTNJTjJEUHVaZ1JUQ1pnb0JkcmdOYVZNOGF6Ui0tcjdwSVJReDhSbnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTh0aTBJRzJvV3FrQXRva1o0M2xVUm5DNS02SmpNUEpxM0VnSHBpOTJRTGRQYzJndzZFSFhJbVE3UDdaVTRpWnlBbWMyT18yUGZWcjlfUmxLdVJYR3lwUmV1cElfWEM1SmpzRFBBOHpHaFdRcF9TUFAyNjZxWWltOVNrRVZOSks2UzYzWnNSRHpUVHVOTEUzSU4yRFB1WmdSVENaZ29CZHJnTmFWTThhelItLXI3cElSUXg4Um530gG-AUFVX3lxTFBtOHRpMElHMm9XcWtBdG9rWjQzbFVSbkM1LTZKak1QSnEzRWdIcGk5MlFMZFBjMmd3NkVIWEltUTdQN1pVNGlaeUFtYzJPXzJQZlZyOV9SbEt1UlhHeXBSZXVwSV9YQzVKanNEUEE4ekdoV1FwX1NQUDI2NnFZaW05U2tFVk5KSzZTNjNac1JEelRUdU5MRTNJTjJEUHVaZ1JUQ1pnb0JkcmdOYVZNOGF6Ui0tcjdwSVJReDhSbnc?oc=5",
       "sourceLabel": "Мировые автомобильные новости",
       "publishedAt": "2026-12-07T16:07:00.000Z"
     },
@@ -42,19 +34,11 @@
       "publishedAt": "2026-12-07T16:05:26.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iZFNPX2lhb1ZWeGdKSzdEMEhpcEtzd2ZDbGpOYml5eEs4NldyQkhFTnhVVk81Mk9tQ0FrcWlUZTdpT01wXzhNRkp0WVhVNUMtd1d1LWxqeTBSLWlnV3QxT1VHZVlKN0ZYWXpQZmozTFdyajRSNkZKbERDNV8?oc=5",
-      "title": "MiniMax выкладывает MFlashKV, KV-кэш на SSD для ИИ-инференса - Pasquale Pillitteri",
-      "summary": "MiniMax выкладывает MFlashKV, KV-кэш на SSD для ИИ-инференса Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iZFNPX2lhb1ZWeGdKSzdEMEhpcEtzd2ZDbGpOYml5eEs4NldyQkhFTnhVVk81Mk9tQ0FrcWlUZTdpT01wXzhNRkp0WVhVNUMtd1d1LWxqeTBSLWlnV3QxT1VHZVlKN0ZYWXpQZmozTFdyajRSNkZKbERDNV8?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T16:03:02.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMkNGNC1SMHRVRHBRLXFEYXRhV0VvMU9OeWI1MEJyNEV3cl81Rkw2Um5RekpIVktwWFV1bThUUTFHc2FOX2tvclMxX2JkNkRMb1k3TFFRNWNGOVJlU0RIUFhnVEpnX3AzT3hJc2pVOHFwVmRTbnAtWl94eE5WRThxYVF3?oc=5",
       "title": "АвтоВАЗ зарегистрировал загадочное название Tenor. Готовится новая модель Lada? - Южный автомобиль",
       "summary": "АвтоВАЗ зарегистрировал загадочное название Tenor. Готовится новая модель Lada? Южный автомобиль",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMkNGNC1SMHRVRHBRLXFEYXRhV0VvMU9OeWI1MEJyNEV3cl81Rkw2Um5RekpIVktwWFV1bThUUTFHc2FOX2tvclMxX2JkNkRMb1k3TFFRNWNGOVJlU0RIUFhnVEpnX3AzT3hJc2pVOHFwVmRTbnAtWl94eE5WRThxYVF3?oc=5",
-      "sourceLabel": "Российский автопром",
+      "sourceLabel": "Мировые премьеры и модели",
       "publishedAt": "2026-12-07T16:02:04.000Z"
     },
     {
@@ -74,44 +58,20 @@
       "publishedAt": "2026-12-07T16:00:00.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQXJWM3ZhQWJMdFlVV2x0SGpIZlZYcWJkcGk2am9SNlFfTlNiYWhWc0x4aWFpMjNRZkpkRmpieW94cHd1MTlaeUZsLXI1TTFNMVRhVVlEVThpWlBDT016LWdkdkJPOUlZVzBzMWlHR3pVV0U2WW5UUXZRUEVSUGRzM1pMeEltSkJjblN5XzRzQ3hSYjI5SEo1ZURISWptM0w5ZHc?oc=5",
-      "title": "TeamViewer закрыл цепочку уязвимостей с CVSS 10, обновитесь до 15.84.7 - Pasquale Pillitteri",
-      "summary": "TeamViewer закрыл цепочку уязвимостей с CVSS 10, обновитесь до 15.84.7 Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQXJWM3ZhQWJMdFlVV2x0SGpIZlZYcWJkcGk2am9SNlFfTlNiYWhWc0x4aWFpMjNRZkpkRmpieW94cHd1MTlaeUZsLXI1TTFNMVRhVVlEVThpWlBDT016LWdkdkJPOUlZVzBzMWlHR3pVV0U2WW5UUXZRUEVSUGRzM1pMeEltSkJjblN5XzRzQ3hSYjI5SEo1ZURISWptM0w5ZHc?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:56:49.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0FMWmh1S29sZXQ5YVhwVU95TlhOeVRVcDg4M1B3Zl9yLW5pcnd4SlpFVTVDUjdzX2NLNHNjQW90VEVpdUhMdEJ5YlVLQ0t1V09HZi0yQmZtNHlienlFbUxnQ29VOEZQdmtlNDF5eGgwQVJhZHctUFB0SEYxQVFJNXhBMDVGeDZjWmxCT05ZRy1od1p3LVh0LUZpYnNBRDVPYXAzSW9R?oc=5",
-      "title": "LG Energy Solution остановила все 15 заводов батарей после кибератаки - Pasquale Pillitteri",
-      "summary": "LG Energy Solution остановила все 15 заводов батарей после кибератаки Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0FMWmh1S29sZXQ5YVhwVU95TlhOeVRVcDg4M1B3Zl9yLW5pcnd4SlpFVTVDUjdzX2NLNHNjQW90VEVpdUhMdEJ5YlVLQ0t1V09HZi0yQmZtNHlienlFbUxnQ29VOEZQdmtlNDF5eGgwQVJhZHctUFB0SEYxQVFJNXhBMDVGeDZjWmxCT05ZRy1od1p3LVh0LUZpYnNBRDVPYXAzSW9R?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:56:43.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHdUWEdORTlRZTd3bzFiaVJLZUNIQ2V1akdMOC1uVkF4cThPdFRmWDNxYnNVUlhsV0JrWGNBTzhMdTJhc3JKUnVRNEdYZDFPYWZYR3N4dWsyV1NQMXAtekdhMm1CY1dHRThlWHpRbUM3RGN3YVh1LXBPczZjNEVGeU9oRWl3TWZIc2k4UTkyWVNHY2JsamRFUkU1ZlB1WkI0dVp3Y0UtOWx1M2c?oc=5",
-      "title": "Tencent опубликовала цепочки рассуждений Hy4 по 65 открытым задачам математики - Pasquale Pillitteri",
-      "summary": "Tencent опубликовала цепочки рассуждений Hy4 по 65 открытым задачам математики Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHdUWEdORTlRZTd3bzFiaVJLZUNIQ2V1akdMOC1uVkF4cThPdFRmWDNxYnNVUlhsV0JrWGNBTzhMdTJhc3JKUnVRNEdYZDFPYWZYR3N4dWsyV1NQMXAtekdhMm1CY1dHRThlWHpRbUM3RGN3YVh1LXBPczZjNEVGeU9oRWl3TWZIc2k4UTkyWVNHY2JsamRFUkU1ZlB1WkI0dVp3Y0UtOWx1M2c?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:56:39.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXByQlBQOS1EdHRRUlhfenVrQ2tLcEJsRU9lSllsVEJWT0JqbDc2eDlUTDg5cjZpRGdJeEFKN3NZaGpzYWZpQVZlVlhja1FfTDNjUnlkaWRFZzhBQU1hZFM4SEhIU2E3bHFNV1hKbzBhdEFCWGhvTTJIR2d4aDdiT2lKaWM1amNUbk0zbDJOU2tvVkUtWGg4?oc=5",
-      "title": "Exchange Server, эксплуатируемая уязвимость нулевого дня в Outlook Web Access без патча - Pasquale Pillitteri",
-      "summary": "Exchange Server, эксплуатируемая уязвимость нулевого дня в Outlook Web Access без патча Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXByQlBQOS1EdHRRUlhfenVrQ2tLcEJsRU9lSllsVEJWT0JqbDc2eDlUTDg5cjZpRGdJeEFKN3NZaGpzYWZpQVZlVlhja1FfTDNjUnlkaWRFZzhBQU1hZFM4SEhIU2E3bHFNV1hKbzBhdEFCWGhvTTJIR2d4aDdiT2lKaWM1amNUbk0zbDJOU2tvVkUtWGg4?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:55:17.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnllVEVUdGZiZUxwTmRUWjhob3FHRjFORXlyS3ZMTl9RTjV4MmU1WnE2R0dTbXI2WFZNTVE0N2ZWd2RfR3dBYjc5a0NZVTVTaWZmQXl4Z2lXNXpxWUtnY19wR05PeTZjTXROaU9RNDVkUkhEQm5YcEoybUtpb0p1ZWs4WUt0SUpjME1PdVFfc1hobFc1N2w3M0xiWno5a19xQ2dUVzFR0gGrAUFVX3lxTE5VSDhFMUtpbHVqemNiY1VMTTNxNkk4TDMzMkpDSmU2VTFnbU95SllHMzlUdUdNYnJJdkRDZjNsTGxRQjdOLU5xR2w2UG5jNWo3elhVZTd1VV9qUWdnWTJEc1JkODI5OVN4a1dNOXZvNWY3M3RQdG5QSi1VZm1SaFJ1UlRza1FnZDZmbHVGbnRMQjh6NVdNS2hoTmtKQk5POVNVSzVmMjVGNE92NA?oc=5",
       "title": "Toyota: следующий Corolla получит бензиновую и гибридную версии - iXBT.com",
       "summary": "Toyota: следующий Corolla получит бензиновую и гибридную версии iXBT.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnllVEVUdGZiZUxwTmRUWjhob3FHRjFORXlyS3ZMTl9RTjV4MmU1WnE2R0dTbXI2WFZNTVE0N2ZWd2RfR3dBYjc5a0NZVTVTaWZmQXl4Z2lXNXpxWUtnY19wR05PeTZjTXROaU9RNDVkUkhEQm5YcEoybUtpb0p1ZWs4WUt0SUpjME1PdVFfc1hobFc1N2w3M0xiWno5a19xQ2dUVzFR0gGrAUFVX3lxTE5VSDhFMUtpbHVqemNiY1VMTTNxNkk4TDMzMkpDSmU2VTFnbU95SllHMzlUdUdNYnJJdkRDZjNsTGxRQjdOLU5xR2w2UG5jNWo3elhVZTd1VV9qUWdnWTJEc1JkODI5OVN4a1dNOXZvNWY3M3RQdG5QSi1VZm1SaFJ1UlRza1FnZDZmbHVGbnRMQjh6NVdNS2hoTmtKQk5POVNVSzVmMjVGNE92NA?oc=5",
       "sourceLabel": "Автопроизводители и бренды",
       "publishedAt": "2026-12-07T15:53:24.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXaVF6VUdqaW93MEI4cXhVeDZSUlFmQkJTaGlDLURBU2JYU05TdUlZWjlaRFlRb0RXSHMtWktZSzhDTEpoWVlDRXp5aTREMjhNcVVQdFJtV0dOV2cybkpiRDdiT0kzN2RwR3pUUUNtbWFCUVdRUmszbw?oc=5",
+      "title": "Евросоюз ограничил ввоз Toyota Corolla и C-HR Hybrid из Британии - CenyAvto.com",
+      "summary": "Евросоюз ограничил ввоз Toyota Corolla и C-HR Hybrid из Британии CenyAvto.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXaVF6VUdqaW93MEI4cXhVeDZSUlFmQkJTaGlDLURBU2JYU05TdUlZWjlaRFlRb0RXSHMtWktZSzhDTEpoWVlDRXp5aTREMjhNcVVQdFJtV0dOV2cybkpiRDdiT0kzN2RwR3pUUUNtbWFCUVdRUmszbw?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T15:51:57.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQU1wYzA4ZEtFYjNHWkdqeHNNWXRUSi1QamtYc1BPNm5HRkN4UEtaX3M5ZXc0bWU4MHFUb3UwR2VNSDJMYmRGcS1jdVI2dWxCemRZZTU3b3RESXRCUDdWYmVzT2tyQ0FHcXNQb2dFTUsyWF9EcWJiZXdiUHFXUGVTbXhYUm41SWpYcEhsdWFBZkx0Nl8xblE?oc=5",
@@ -130,30 +90,6 @@
       "publishedAt": "2026-12-07T15:38:41.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUlQZXBKdlF0Mm5iaDlOWW9aYWpyYXBVRWFhSC16eFlMdnlXdWdRZ3QzWnllRl96S2FDRHdKdUxZSEJsRlJKNGtBdU1yVkNZYU01cFBtY2p5ekItLXZqRXJjLTVfSm1vOFJkWEd1SkNaV1VzbDFSNlNCUXZPdEVMdFJqMm8taUUycDFGbktueDR1STBwN0FRRlZSWk1FSzV5?oc=5",
-      "title": "Больше фальши: Mercedes-Benz патентует «пламенный выхлоп» для электромобилей - КОЛЕСА.ру",
-      "summary": "Больше фальши: Mercedes-Benz патентует «пламенный выхлоп» для электромобилей КОЛЕСА.ру",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUlQZXBKdlF0Mm5iaDlOWW9aYWpyYXBVRWFhSC16eFlMdnlXdWdRZ3QzWnllRl96S2FDRHdKdUxZSEJsRlJKNGtBdU1yVkNZYU01cFBtY2p5ekItLXZqRXJjLTVfSm1vOFJkWEd1SkNaV1VzbDFSNlNCUXZPdEVMdFJqMm8taUUycDFGbktueDR1STBwN0FRRlZSWk1FSzV5?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:32:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVY0LWt6bGxqSmc3dVVBT3RoU2RvMThONGMzNERLaHQ0d0ozdXlYenJtenJ4LXFmX2NsMnBkNEVTQUV6MlJmeXZEU1dHZGlySWZtOWJLTWl1TmZzOGFYNlpfWkd0NXFYaFF4UFB3NVQwVmJzUmhyUzNxRmJKTEUxZjY5N2pILXVIY04yYmx2cVlYOF92WE54QmRlNmhuWno2ZHE4Z2NNSHNrY1E?oc=5",
-      "title": "Chevrolet Caprice 1983 года продают в Казахстане за 25 млн тенге - Kursiv Media Узбекистан",
-      "summary": "Chevrolet Caprice 1983 года продают в Казахстане за 25 млн тенге Kursiv Media Узбекистан",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVY0LWt6bGxqSmc3dVVBT3RoU2RvMThONGMzNERLaHQ0d0ozdXlYenJtenJ4LXFmX2NsMnBkNEVTQUV6MlJmeXZEU1dHZGlySWZtOWJLTWl1TmZzOGFYNlpfWkd0NXFYaFF4UFB3NVQwVmJzUmhyUzNxRmJKTEUxZjY5N2pILXVIY04yYmx2cVlYOF92WE54QmRlNmhuWno2ZHE4Z2NNSHNrY1E?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T15:24:48.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkFRN3BkYk01RllHSmlPd2wwSzRNcGlLUTc0VXFFU3RmaWFxZ0hlZmY0V0trU2I3VFc1a2JOOTlyY0o3YjhsUVNVVVdCODBBbzBvTEEtd3dlRV8xNXpUcTRsNk1qT1FDSVJ1NGJVNWVCMDcxNUl4RHE3Ty1RSnIzMXliUEtsaFdSaUNSZXh3?oc=5",
-      "title": "Тиктокер Avilina подожгла автомобили ГИБДД в Москве - Ведомости",
-      "summary": "Тиктокер Avilina подожгла автомобили ГИБДД в Москве Ведомости",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkFRN3BkYk01RllHSmlPd2wwSzRNcGlLUTc0VXFFU3RmaWFxZ0hlZmY0V0trU2I3VFc1a2JOOTlyY0o3YjhsUVNVVVdCODBBbzBvTEEtd3dlRV8xNXpUcTRsNk1qT1FDSVJ1NGJVNWVCMDcxNUl4RHE3Ty1RSnIzMXliUEtsaFdSaUNSZXh3?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:23:15.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzEwV0psdUVnS0FnSnZzVWlhRVRabkNCWDh4RmRHS0c2Sk9wSjZ3Yml0d3d0UWRnekpTaGxycmVHNHFMenBjRWxPSmdzazJkaWRTOHhSY09fSTRlQm9IclJXb1AxX0dxMzBlM3dYVFRfdWRCbUt3ZGswYVFtOTFFMkJtR0JzY0RORmlCek5qQnloWG1UTU1ULVYyMWxaWTkwZ3dMeNIBqgFBVV95cUxNdEM2ZDJVV2hyNUFPTG1QM2RlQzFENmJIek90ZUhJRVVFSzQtZUlxYW1CRVJQMnpHcmVkS2hoUU1fMDdyXzFFN2w1Tm5DdzhMNERON2haS0Rad0x2eHkwOFVNNkM3X3RaOVJpREtGb2RLWHV0T05XNG5OWWQ2UVBVVmpJSnM2WnFEQkVPQUxLbTQtNG5MemJubGIzcDlPUnl5dWpVbGRBUWFfdw?oc=5",
       "title": "В России расширили и перезапустили программу льготного лизинга - Lenta News",
       "summary": "В России расширили и перезапустили программу льготного лизинга Lenta News",
@@ -162,44 +98,12 @@
       "publishedAt": "2026-12-07T15:19:00.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0RtcXVrVkdPODVVSFgtOTVjRFV4TnFZTF90MFUyNWNtRV9wcVJVLS1seXNXdkdPY2ZjZTBINzhIMzRTUmJNSG1WOGF2ZmNTX2VQYnV5MTVWLU1XeFBWYnBncHJYYU5YS0dhYXUtUlhFclBJTEVvTVBmUnBnTF9qNEhEb1Nyekttamw2Zk1IbHl0V3hZYUIzaFBPbDVoYllJWGRkclNNVW4zQWduWVYtTWZ6a9IBswFBVV95cUxQc0RtcXVrVkdPODVVSFgtOTVjRFV4TnFZTF90MFUyNWNtRV9wcVJVLS1seXNXdkdPY2ZjZTBINzhIMzRTUmJNSG1WOGF2ZmNTX2VQYnV5MTVWLU1XeFBWYnBncHJYYU5YS0dhYXUtUlhFclBJTEVvTVBmUnBnTF9qNEhEb1Nyekttamw2Zk1IbHl0V3hZYUIzaFBPbDVoYllJWGRkclNNVW4zQWduWVYtTWZ6aw?oc=5",
-      "title": "Uklon выходит на новый международный рынок: где сейчас работает украинский сервис - 24 Канал",
-      "summary": "Uklon выходит на новый международный рынок: где сейчас работает украинский сервис 24 Канал",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0RtcXVrVkdPODVVSFgtOTVjRFV4TnFZTF90MFUyNWNtRV9wcVJVLS1seXNXdkdPY2ZjZTBINzhIMzRTUmJNSG1WOGF2ZmNTX2VQYnV5MTVWLU1XeFBWYnBncHJYYU5YS0dhYXUtUlhFclBJTEVvTVBmUnBnTF9qNEhEb1Nyekttamw2Zk1IbHl0V3hZYUIzaFBPbDVoYllJWGRkclNNVW4zQWduWVYtTWZ6a9IBswFBVV95cUxQc0RtcXVrVkdPODVVSFgtOTVjRFV4TnFZTF90MFUyNWNtRV9wcVJVLS1seXNXdkdPY2ZjZTBINzhIMzRTUmJNSG1WOGF2ZmNTX2VQYnV5MTVWLU1XeFBWYnBncHJYYU5YS0dhYXUtUlhFclBJTEVvTVBmUnBnTF9qNEhEb1Nyekttamw2Zk1IbHl0V3hZYUIzaFBPbDVoYllJWGRkclNNVW4zQWduWVYtTWZ6aw?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T15:15:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPelZETV85T2RzTnVDWllSUkl6T1lqSGY2MTk0Vi0zb21RNmtHbXJPbU51ME1HR3YtRW1neWRDV3RjVXA0NzYxcGJmdUxQU2FRZ0VuTWprUnRZTk8yUFc3YldFbER0UE1nTm1qQ01rNmlZSERZLVFiTzB1T0JxcVpodjBoMmJRTnBBOVByU2xBZXNGT3JDUHh2eG5QdmIwNWFkZHBYcFBVWUV0RjR2REHSAa4BQVVfeXFMT3pWRE1fOU9kc051Q1pZUlJJek9ZakhmNjE5NFYtM29tUTZrR21yT21OdTBNR0d2LUVtZ3lkQ1d0Y1VwNDc2MXBiZnVMUFNhUWdFbk1qa1J0WU5PMlBXN2JXRWxEdFBNZ05takNNazZpWUhEWS1RYk8wdU9CcXFaaHYwaDJiUU5wQTlQclNsQWVzRk9yQ1B4dnhuUHZiMDVhZGRwWHBQVVlFdEY0dkRB?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0dHcjNVM3BKekF3a3Bua3U3SlVab29VbXpheWpmQXRWMFloRWVabHNzaEJOVWh0eUJ6cWFDVU1tTmtjM1RSaktST09GLVN1VWhUOEJWUHJTMnBkVjE3MVJhemlCYWZldXJJNUd5NWdyeThDejRTczY2azdGNkljeEZvYnVKZEpQSXljWnFjSkw2Ykh5c3QwQ1NicXVOcTI3TzBQaDBrTkhuQdIBrgFBVV95cUxPelZETV85T2RzTnVDWllSUkl6T1lqSGY2MTk0Vi0zb21RNmtHbXJPbU51ME1HR3YtRW1neWRDV3RjVXA0NzYxcGJmdUxQU2FRZ0VuTWprUnRZTk8yUFc3YldFbER0UE1nTm1qQ01rNmlZSERZLVFiTzB1T0JxcVpodjBoMmJRTnBBOVByU2xBZXNGT3JDUHh2eG5QdmIwNWFkZHBYcFBVWUV0RjR2REE?oc=5",
       "title": "«Автостат»: за первую неделю продаж в России реализовали 183 LADA Azimut - speedme.ru",
       "summary": "«Автостат»: за первую неделю продаж в России реализовали 183 LADA Azimut speedme.ru",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPelZETV85T2RzTnVDWllSUkl6T1lqSGY2MTk0Vi0zb21RNmtHbXJPbU51ME1HR3YtRW1neWRDV3RjVXA0NzYxcGJmdUxQU2FRZ0VuTWprUnRZTk8yUFc3YldFbER0UE1nTm1qQ01rNmlZSERZLVFiTzB1T0JxcVpodjBoMmJRTnBBOVByU2xBZXNGT3JDUHh2eG5QdmIwNWFkZHBYcFBVWUV0RjR2REHSAa4BQVVfeXFMT3pWRE1fOU9kc051Q1pZUlJJek9ZakhmNjE5NFYtM29tUTZrR21yT21OdTBNR0d2LUVtZ3lkQ1d0Y1VwNDc2MXBiZnVMUFNhUWdFbk1qa1J0WU5PMlBXN2JXRWxEdFBNZ05takNNazZpWUhEWS1RYk8wdU9CcXFaaHYwaDJiUU5wQTlQclNsQWVzRk9yQ1B4dnhuUHZiMDVhZGRwWHBQVVlFdEY0dkRB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0dHcjNVM3BKekF3a3Bua3U3SlVab29VbXpheWpmQXRWMFloRWVabHNzaEJOVWh0eUJ6cWFDVU1tTmtjM1RSaktST09GLVN1VWhUOEJWUHJTMnBkVjE3MVJhemlCYWZldXJJNUd5NWdyeThDejRTczY2azdGNkljeEZvYnVKZEpQSXljWnFjSkw2Ykh5c3QwQ1NicXVOcTI3TzBQaDBrTkhuQdIBrgFBVV95cUxPelZETV85T2RzTnVDWllSUkl6T1lqSGY2MTk0Vi0zb21RNmtHbXJPbU51ME1HR3YtRW1neWRDV3RjVXA0NzYxcGJmdUxQU2FRZ0VuTWprUnRZTk8yUFc3YldFbER0UE1nTm1qQ01rNmlZSERZLVFiTzB1T0JxcVpodjBoMmJRTnBBOVByU2xBZXNGT3JDUHh2eG5QdmIwNWFkZHBYcFBVWUV0RjR2REE?oc=5",
       "sourceLabel": "Мировые премьеры и модели",
       "publishedAt": "2026-12-07T15:10:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkM4ZmtVTnpDcldBNjdma1RLcDg0OWl0Z01zN3dDdE1QR2JSN1pGV1Q5Q0VnZWpnQk1oQ1kxZ3pycFlWY3Mwd3lnbzJuZnVRdEtONS1aOFB3bndYb0N4M3ZOUmJvUGFQUTMzRmR1NFVDZ0ZlUkEybm1RaDZ5NE55TWRHdkZTVWstLTNzUGprN3FOUFBNeG5vb0laa1NQT24yTlNsa0tyYTZSaTJ3d25zbHNCYXFZWkdCcXc?oc=5",
-      "title": "АвтоВАЗ зарегистрировал товарный знак Tenor для возможной новинки Lada - TKS.RU",
-      "summary": "АвтоВАЗ зарегистрировал товарный знак Tenor для возможной новинки Lada TKS.RU",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkM4ZmtVTnpDcldBNjdma1RLcDg0OWl0Z01zN3dDdE1QR2JSN1pGV1Q5Q0VnZWpnQk1oQ1kxZ3pycFlWY3Mwd3lnbzJuZnVRdEtONS1aOFB3bndYb0N4M3ZOUmJvUGFQUTMzRmR1NFVDZ0ZlUkEybm1RaDZ5NE55TWRHdkZTVWstLTNzUGprN3FOUFBNeG5vb0laa1NQT24yTlNsa0tyYTZSaTJ3d25zbHNCYXFZWkdCcXc?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T15:09:29.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEUwTUh1M1h2VVVnUExvMm1PandUajZweU13bWJzSWx1a2hfZkpaSmRja1dzY0w4WktJWUI3MlphVTBJUHZVc0U3Q0MzUG12eC1xUy1FRWVQbXhsaDVnNGtRaXVUV2tMaFRRaXNPaTV5b0piTHJoM29URDFmOVlvR3NOS3daV00zSTZB?oc=5",
-      "title": "«За рулем» развеял три мифа о Lada Azimut и ответил критикам - Главный Региональный",
-      "summary": "«За рулем» развеял три мифа о Lada Azimut и ответил критикам Главный Региональный",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEUwTUh1M1h2VVVnUExvMm1PandUajZweU13bWJzSWx1a2hfZkpaSmRja1dzY0w4WktJWUI3MlphVTBJUHZVc0U3Q0MzUG12eC1xUy1FRWVQbXhsaDVnNGtRaXVUV2tMaFRRaXNPaTV5b0piTHJoM29URDFmOVlvR3NOS3daV00zSTZB?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T15:04:55.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWUJ2OHI0b1RaYUxEVklEMzlwSDJvaV9RRTNfckUyV2JpNnFNSEkxZDhKbzZiNk9ScFl3R3lrRmZVWFdNZ0p0WVR3al93R3JCd1lWZDRaamxMNkZJaS12NUU3UkNJbVVvcU94QWJRd3RDUGRRV3hrT3RvdnlQNVVvQjhpVUhlbVEyZ3ZBbkZaM0xHb1ZGSmZ1LXZJSUxTTGhvZ1IyX0Y5S1pHYlgyTWJxS3VHT0p2SGFUbVZHRFN0R3FfdzZRQ005aFdkTVRzeDl3em5OOTF3Qlk?oc=5",
-      "title": "В Башкирии подержанные авто стали дешевле: продажи выросли на 9% — названы самые популярные модели - Стерлеград",
-      "summary": "В Башкирии подержанные авто стали дешевле: продажи выросли на 9% — названы самые популярные модели Стерлеград",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWUJ2OHI0b1RaYUxEVklEMzlwSDJvaV9RRTNfckUyV2JpNnFNSEkxZDhKbzZiNk9ScFl3R3lrRmZVWFdNZ0p0WVR3al93R3JCd1lWZDRaamxMNkZJaS12NUU3UkNJbVVvcU94QWJRd3RDUGRRV3hrT3RvdnlQNVVvQjhpVUhlbVEyZ3ZBbkZaM0xHb1ZGSmZ1LXZJSUxTTGhvZ1IyX0Y5S1pHYlgyTWJxS3VHT0p2SGFUbVZHRFN0R3FfdzZRQ005aFdkTVRzeDl3em5OOTF3Qlk?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T14:51:26.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnhiQjFJcVV0OXJQdGRuZDA3R3o0UGZpcUJTcURuMGFRWl9oZ0pJS3VWM3ZCcTFNSHRJZTR2eC1yU2tKVHMxX0huSy1VNEV2N1lSM3NrZjlCR0xFNENjRjhnakMzVFp0ZmdfYmJXX2lCUE9uUnlNYXljLWZaSFh6VmZMYnlWQjBEUnhiTlNCTTBfblFnV0szYmlzYXhCOHAyVmgyTtIBqAFBVV95cUxOYXpaemdBbUZmWW9HTzVmR0RESWVOa3JMc3hKWnNPenJuV3A5a0R5bWFpYmZHQkFrdm5NRDg3NlZyZkJETmE4Um10ZFlFY1RZczB3SV85Vlpqa3VyY00tMWFVLTNHUDE5SDFpNVpndF9qMEROaGRkMXBUU19DbUdFMnItMEMxN0NuQXJJamVPSm1MRVctTGRfMFJoc3hjclBvMXJlcTk1VVk?oc=5",
@@ -250,14 +154,6 @@
       "publishedAt": "2026-12-07T13:56:36.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UM1lxNmxDUWdFQUx2MnMyUE0zSU13RnBsVWNnQ25TdUVDNFBwSTU3WUNiUk9oVmVMdjR2VnVwWWx0Y3NUME8tUzhoakNHbHJWbFRN?oc=5",
-      "title": "Петербург не вошёл в топ-10 регионов по продажам Lada Azimut - Piter.tv",
-      "summary": "Петербург не вошёл в топ-10 регионов по продажам Lada Azimut Piter.tv",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UM1lxNmxDUWdFQUx2MnMyUE0zSU13RnBsVWNnQ25TdUVDNFBwSTU3WUNiUk9oVmVMdjR2VnVwWWx0Y3NUME8tUzhoakNHbHJWbFRN?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T13:51:19.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVZZcFhfQkdsNHAyRHUzYWFwUF9td1B0VzVHRFQ3aU4ya3EtZi1aVU9EUElLbVpMOEdQN3VaSVAzRzFCSVJZTGNobTA2enpmdGpMS0xHN21zMU9uZ1VHa3REbU5DRy1FR2pXaVdLN3o1UmR2RmFTMFNSUC1KdlI4WjljQlFNOE9OZEpaYkppaE0yOWPSAZMBQVVfeXFMTXVWWXBYX0JHbDRwMkR1M2FhcFBfbXdQdFc1R0RUN2lOMmtxLWYtWlVPRFBJS21aTDhHUDd1WklQM0cxQklSWUxjaG0wNnp6ZnRqTEtMRzdtczFPbmdVR2t0RG1OQ0ctRUdqV2lXSzd6NVJkdkZhUzBTUlAtSnZSOFo5Y0JRTThPTmRKWmJKaWhNMjlj?oc=5",
       "title": "Volkswagen Golf IX может сохранить платформу MQB Evo - speedme.ru",
       "summary": "Volkswagen Golf IX может сохранить платформу MQB Evo speedme.ru",
@@ -272,14 +168,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEtKZXdIWmZ3WklOTU4xZGc4TXhrRUxROEJ2OHR5YkFuUnJKZlB0NXg5QVpYUzlBS2RXeUdtZU5hMl8tdEl0UmIza0FFcnRmRTZSbVdzanpMQjZXbzNZbExVMlc0M0FnLV9BY0JvSmplTkhNY2RGUUZnaWlhUXAwUnNBTEFRdlE?oc=5",
       "sourceLabel": "Мировые премьеры и модели",
       "publishedAt": "2026-12-07T13:35:53.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejBkQkMxcWE4aGFsVkVqa0pWNFlkaTRONDNTRlRMOHFDeWItajdtd3huc1BSTTBES19DeWVFODRyS3k3ZEtkTzRNcnNYMjB6bjNhV3NFSmpuMGUzVGdVak5zSXotb0RkTVZWSUFNb3VtSm96U1JHMFUzSG03UFNoSm1n?oc=5",
-      "title": "Qwen4 35B вставляет в ответы английские и китайские слова, вышла LoRA для исправления - Pasquale Pillitteri",
-      "summary": "Qwen4 35B вставляет в ответы английские и китайские слова, вышла LoRA для исправления Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejBkQkMxcWE4aGFsVkVqa0pWNFlkaTRONDNTRlRMOHFDeWItajdtd3huc1BSTTBES19DeWVFODRyS3k3ZEtkTzRNcnNYMjB6bjNhV3NFSmpuMGUzVGdVak5zSXotb0RkTVZWSUFNb3VtSm96U1JHMFUzSG03UFNoSm1n?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T13:26:20.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONTR3TnVuRjdGNHotcmVHMExxNEN3YzJQN2pyWGtMZWZjcnFzTV90VldkZk5rSWI0WlpRNVUzeld2ZjBvb3pxbVJyVnJQX3J6dXF5d1hucE02YjZDT2RUMTVqYWc1SHBMdVJicF9fNjdqeUlVWHZPc0hYdHVUSWpNVEI2cFpfbEpBY211VEh0aXpKSGxCY1NOVHZKMXFxUkFOYXRiVC0wMmgzajVJUlRTTFV0VXFySEw3T2VkOWRSangtT19LOGpYR0ZYdTJvZUhwLXItMndYSVQ?oc=5",
@@ -322,30 +210,6 @@
       "publishedAt": "2026-12-07T13:05:20.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxOF80OTZETm5sd0NfTWE5bGlhZjNIR00zLU5BeDVnY0U0ZllMX1RoOG9ORnRfdEpYMGRrWDRnUi1RY25xZl9YVmpFVUptMUE0Z1lfTlI5Z3ltUkU2NVRNVnptUXhxLVA4T3R3d2R5bkl1d03SAXhBVV95cUxOYmJxakpQcG5SRHZjcEJhUDZQclZOdEZrd0FuNnNwcElEbHpzRjBJOWdXQVNDMDFOVV9ta2R3YndEMVhZVkpuU3VsZ0ExOUlpZXZSZ1RmTmVJWHJ1ZDBjY1JXRkNpc2lXQkdsRXh0XzM0SzRvZzJDMXc?oc=5",
-      "title": "Заводов стало больше, а машин — вдвое меньше: парадокс российского автопрома в сравнении с СССР - NewsInfo.Ru",
-      "summary": "Заводов стало больше, а машин — вдвое меньше: парадокс российского автопрома в сравнении с СССР NewsInfo.Ru",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxOF80OTZETm5sd0NfTWE5bGlhZjNIR00zLU5BeDVnY0U0ZllMX1RoOG9ORnRfdEpYMGRrWDRnUi1RY25xZl9YVmpFVUptMUE0Z1lfTlI5Z3ltUkU2NVRNVnptUXhxLVA4T3R3d2R5bkl1d03SAXhBVV95cUxOYmJxakpQcG5SRHZjcEJhUDZQclZOdEZrd0FuNnNwcElEbHpzRjBJOWdXQVNDMDFOVV9ta2R3YndEMVhZVkpuU3VsZ0ExOUlpZXZSZ1RmTmVJWHJ1ZDBjY1JXRkNpc2lXQkdsRXh0XzM0SzRvZzJDMXc?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T13:00:37.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHU1UlhRdGUtSHRmMzZqbmNibUxZZXNCenpwSmVMdzhlSFdGZFlleFRzaFN2TFdvQUl5SEVmajFsbFFzVlBGeWZDUXpjRHZvVklqWUd6dzA3bmlzZEhtVEVzcnZsY3JkN1BqZUk3WU84Q1NCeDJyTkxzTHE1YUVJcU5NMzhtNEo5elNEVmRUYWtwTC1xMWg2anZxUklRSkNncEFydTRTbWlnbF9wNG96bTM2SENnaTRPSWVUR1kxMXPSAcABQVVfeXFMTzR1NVJYUXRlLUh0ZjM2am5jYm1MWWVzQnp6cEplTHc4ZUhXRmRZZXhUc2hTdkxXb0FJeUhFZmoxbGxRc1ZQRnlmQ1F6Y0R2b1ZJallHencwN25pc2RIbVRFc3J2bGNyZDdQamVJN1lPOENTQngyck5Mc0xxNWFFSXFOTTM4bTRKOXpTRFZkVGFrcEwtcTFoNmp2cVJJUUpDZ3BBcnU0U21pZ2xfcDRvem0zNkhDZ2k0T0llVEdZMTFz?oc=5",
-      "title": "BYD тестирует быструю зарядку в условиях низких температур – до 97% за 12 минут - ABW.BY",
-      "summary": "BYD тестирует быструю зарядку в условиях низких температур – до 97% за 12 минут ABW.BY",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHU1UlhRdGUtSHRmMzZqbmNibUxZZXNCenpwSmVMdzhlSFdGZFlleFRzaFN2TFdvQUl5SEVmajFsbFFzVlBGeWZDUXpjRHZvVklqWUd6dzA3bmlzZEhtVEVzcnZsY3JkN1BqZUk3WU84Q1NCeDJyTkxzTHE1YUVJcU5NMzhtNEo5elNEVmRUYWtwTC1xMWg2anZxUklRSkNncEFydTRTbWlnbF9wNG96bTM2SENnaTRPSWVUR1kxMXPSAcABQVVfeXFMTzR1NVJYUXRlLUh0ZjM2am5jYm1MWWVzQnp6cEplTHc4ZUhXRmRZZXhUc2hTdkxXb0FJeUhFZmoxbGxRc1ZQRnlmQ1F6Y0R2b1ZJallHencwN25pc2RIbVRFc3J2bGNyZDdQamVJN1lPOENTQngyck5Mc0xxNWFFSXFOTTM4bTRKOXpTRFZkVGFrcEwtcTFoNmp2cVJJUUpDZ3BBcnU0U21pZ2xfcDRvem0zNkhDZ2k0T0llVEdZMTFz?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T13:00:10.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUIyY095VGh0V19yQTQxUktFQ0Q3a05xTUd5SXpCaGNXLW5xNUpWOG9VQnRJclFhYnFURmpNYXZlenA0eG9MV0FCaHZsS0MwU3AtREtMWjJQRWFPYzRDQkdjSi0tb3dQaE40ZnFybEgzdGwta2NfaVhPTUdhN25CbV94b2NEbjBEZDFQRUdMdi1kdk0tRHR5SG0zWGRlV3NUeHN6SWlB?oc=5",
-      "title": "Название Tenor запатентовано АвтоВАЗом: какие еще имена ждут Lada - Авто Mail",
-      "summary": "Название Tenor запатентовано АвтоВАЗом: какие еще имена ждут Lada Авто Mail",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUIyY095VGh0V19yQTQxUktFQ0Q3a05xTUd5SXpCaGNXLW5xNUpWOG9VQnRJclFhYnFURmpNYXZlenA0eG9MV0FCaHZsS0MwU3AtREtMWjJQRWFPYzRDQkdjSi0tb3dQaE40ZnFybEgzdGwta2NfaVhPTUdhN25CbV94b2NEbjBEZDFQRUdMdi1kdk0tRHR5SG0zWGRlV3NUeHN6SWlB?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T13:00:00.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHltRWhCRV9OM1J0aThsQnVkUjJTMkoxTWQ5c1RnYnlHR1FvVVNqdFczNmUwdEdDSTRsZFVHU0RxMGM3bHFVOUdWaFp6b1R5eHVlaDFGcEh3aXFNdXpNWHN2MFJ4THB0Uzg1cmo4V282VVIxeVE5UGVITGRaVzZzSHkzcDVuQ1pzUU5pOGVMSmRvVGNVSmhpemdfTGlVOEtHb0FwRF8wMTdGeWYy0gGsAUFVX3lxTFBkeW1FaEJFX04zUnRpOGxCdWRSMlMySjFNZDlzVGdieUdHUW9VU2p0VzM2ZTB0R0NJNGxkVUdTRHEwYzdscVU5R1ZoWnpvVHl4dWVoMUZwSHdpcU11ek1Yc3YwUnhMcHRTODVyajhXbzZVUjF5UTlQZUhMZFpXNnNIeTNwNW5DWnNRTmk4ZUxKZG9UY1VKaGl6Z19MaVU4S0dvQXBEXzAxN0Z5ZjI?oc=5",
       "title": "VOTOUR запустил онлайн-витрину с более чем тысячей новых автомобилей - speedme.ru",
       "summary": "VOTOUR запустил онлайн-витрину с более чем тысячей новых автомобилей speedme.ru",
@@ -376,78 +240,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2ppT29OTXhsS1E3WTZwQVJ0Y21ZQ0dwN1ZpQ3ZoS1BNeUQxVzlqTE5XemRlTGpzM1U4ekFhNUhhVFY5TWJiNWxLeGE0WU9jTFh5TkFrWEx5bjVoeUlLSnh2NG5aMGdFbVhSZGR4d3JsMEFhNFJnbGlLbTV4RlV0OGlhWklrc0Y2cFFWV2RKWWJhVlMyOHM5ZmpWc2xzQlp5aERkQTJSMNIBrAFBVV95cUxQTW5lOWF3cWk2RURkRFUwTGYwZ05fQjh4ZnN2SU5INWdUX2wwdFctT2VsYWp1UWt4SVRnRTYza2thREUxUXdqOG5MbTNRdjN5bTFIRF9pSElRRWJYTTNZRXNEbGx4OW1JUDR6YU0wR0NnS2pRS0tfbDB5Mm1aNkJRdlhmdnVQNnktQmFYUmVXTmxMQTJ4alZwU1R4b1h5R05VMWNRS1kyanhJRktZ?oc=5",
       "sourceLabel": "Автопроизводители и бренды",
       "publishedAt": "2026-12-07T12:49:06.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVA2QVFwZjAyOEJaQThkMmZmdjRVa0JiOU5XSm1Ob3JkUDZPMFRDX2JwZ3dNQlFISjlLUm45N3R1SlphWGFUWThGcGtYQjNlMWx4NEVxS3VnR1paSzlpeVV4S0t4N0RNMnNyb0VuQ3VyRk8ySGswNFc1WU11b1VkWGZEdnhSRUp5QW5ZbjBPczBFalFMb1AxQWJoWGVoVDViT2w5UlVwUQ?oc=5",
-      "title": "Исследователь раскрыл, что TV Hisense отправляет каждые 2,7 секунды - Pasquale Pillitteri",
-      "summary": "Исследователь раскрыл, что TV Hisense отправляет каждые 2,7 секунды Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVA2QVFwZjAyOEJaQThkMmZmdjRVa0JiOU5XSm1Ob3JkUDZPMFRDX2JwZ3dNQlFISjlLUm45N3R1SlphWGFUWThGcGtYQjNlMWx4NEVxS3VnR1paSzlpeVV4S0t4N0RNMnNyb0VuQ3VyRk8ySGswNFc1WU11b1VkWGZEdnhSRUp5QW5ZbjBPczBFalFMb1AxQWJoWGVoVDViT2w5UlVwUQ?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T12:48:02.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1hhdHRBMHdZZ2dGMkJlN2J3YjNvU2JqZXQ2YXQ2SlRtbEpVdDFZdGFCbXZxOTlocGc1aEZCbzhBX1NFUUVpZk0wLThOTnJWRmtkZ3ZUalhVNHZSbDZaMVNQcTRVWWxfRVpid05ZRFFyZ2UtdHRoVnpzV0FFNlJmNVBweThsOFN5a0xQaTcyMkVTc3RjN0t5amFMcndVYjdLSG82cnBVN2dCTHNIcFJtUWxxcDFzNjhSVUpr?oc=5",
-      "title": "Почему автомобили Kia, Hyundai и Toyota из Китая уступают моделям японской и корейской сборки - Подоляка",
-      "summary": "Почему автомобили Kia, Hyundai и Toyota из Китая уступают моделям японской и корейской сборки Подоляка",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1hhdHRBMHdZZ2dGMkJlN2J3YjNvU2JqZXQ2YXQ2SlRtbEpVdDFZdGFCbXZxOTlocGc1aEZCbzhBX1NFUUVpZk0wLThOTnJWRmtkZ3ZUalhVNHZSbDZaMVNQcTRVWWxfRVpid05ZRFFyZ2UtdHRoVnpzV0FFNlJmNVBweThsOFN5a0xQaTcyMkVTc3RjN0t5amFMcndVYjdLSG82cnBVN2dCTHNIcFJtUWxxcDFzNjhSVUpr?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T12:40:37.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0pENnNNQkViUVF4ZG5tLUZvbDZ0dmY0elp6SlpvVlBOV3Z5cHUwZlAtWVJXdWdZblNWMy1sUF9ZZUcwcWkta1NCanFueGRibWR1dTNXX29lZFo1WUFra3J1RU1FQ08weGg5RDJ3NW9lcFpPOXdnN1hrMDdidTgtdmV3SDQtcG1jcDNWaEhMTkh6UVozYzdBZXVsVDVwT1lYajU3UHcwUkFEOXk4OE9kSXYteHJsWjktcFpqbHhtWHZybG8xX2c?oc=5",
-      "title": "ИИ обнаружил слабые места в защите интернет-данных — OpenAI и Anthropic - Телеканал «Наука",
-      "summary": "ИИ обнаружил слабые места в защите интернет-данных — OpenAI и Anthropic Телеканал «Наука",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0pENnNNQkViUVF4ZG5tLUZvbDZ0dmY0elp6SlpvVlBOV3Z5cHUwZlAtWVJXdWdZblNWMy1sUF9ZZUcwcWkta1NCanFueGRibWR1dTNXX29lZFo1WUFra3J1RU1FQ08weGg5RDJ3NW9lcFpPOXdnN1hrMDdidTgtdmV3SDQtcG1jcDNWaEhMTkh6UVozYzdBZXVsVDVwT1lYajU3UHcwUkFEOXk4OE9kSXYteHJsWjktcFpqbHhtWHZybG8xX2c?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T12:32:17.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXV4bHVLa2tEVm84UXVWendRX0dTREdUYUhkZU1ma0FjeU1KRmFMNE5BWFhyLXBneXFBRVFCMlYwSHNmZlBkNmRWWEwtMlZUcXBJXzNBRmJzV0MxN0pYTWtpcm5FVzRSM3UyeHUzYVZ1SFVlamNBa2cxM1lWTnp2M0Fad1VhcUwzZ2Q0QU1tYUJCSGtlNmNN?oc=5",
-      "title": "Corsair остановила поставки Nautilus II из-за протечек жидкости - Pasquale Pillitteri",
-      "summary": "Corsair остановила поставки Nautilus II из-за протечек жидкости Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXV4bHVLa2tEVm84UXVWendRX0dTREdUYUhkZU1ma0FjeU1KRmFMNE5BWFhyLXBneXFBRVFCMlYwSHNmZlBkNmRWWEwtMlZUcXBJXzNBRmJzV0MxN0pYTWtpcm5FVzRSM3UyeHUzYVZ1SFVlamNBa2cxM1lWTnp2M0Fad1VhcUwzZ2Q0QU1tYUJCSGtlNmNN?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T12:27:49.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0p1TTZObERqUEgwblVtVkRCOTNUVEdjRFpCRkZfZFZNdUdwZjNnSkZUSWRiTEgtOFJJZ2lBVmtDQ1lpSzdZbG1ZcFNUSEV6V1FRY2tvNEtHN1N6UkpsNHZicFBmYzBhZjFqb05ob25yV1ZnbDFNZW9qeDZvSF84X1FLcEpYWmJxTk15U09ncm0?oc=5",
-      "title": "Уязвимость видеодекодера Zoom всё ещё не исправлена - Pasquale Pillitteri",
-      "summary": "Уязвимость видеодекодера Zoom всё ещё не исправлена Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0p1TTZObERqUEgwblVtVkRCOTNUVEdjRFpCRkZfZFZNdUdwZjNnSkZUSWRiTEgtOFJJZ2lBVmtDQ1lpSzdZbG1ZcFNUSEV6V1FRY2tvNEtHN1N6UkpsNHZicFBmYzBhZjFqb05ob25yV1ZnbDFNZW9qeDZvSF84X1FLcEpYWmJxTk15U09ncm0?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T12:27:48.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXdaNWd1d2Y2Nno3VzFyLVBSWnJ5MW1yUEhTN2k2MV94bW0yVzhhOWpuMnZnNXhjZXpOZk1uTlZyNnNMYlRzcjYyT2RPWF9rNUZKaFh3T05PV1BSb2V1Q1JQWkVhUzR0a2ZUODlrSDh3dVNQR0NlTnNyekllY0ZPRtIBgAFBVV95cUxOeXdaNWd1d2Y2Nno3VzFyLVBSWnJ5MW1yUEhTN2k2MV94bW0yVzhhOWpuMnZnNXhjZXpOZk1uTlZyNnNMYlRzcjYyT2RPWF9rNUZKaFh3T05PV1BSb2V1Q1JQWkVhUzR0a2ZUODlrSDh3dVNQR0NlTnNyekllY0ZPRg?oc=5",
-      "title": "Toyota Hilux получит полноценный гибрид - 24 Канал",
-      "summary": "Toyota Hilux получит полноценный гибрид 24 Канал",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXdaNWd1d2Y2Nno3VzFyLVBSWnJ5MW1yUEhTN2k2MV94bW0yVzhhOWpuMnZnNXhjZXpOZk1uTlZyNnNMYlRzcjYyT2RPWF9rNUZKaFh3T05PV1BSb2V1Q1JQWkVhUzR0a2ZUODlrSDh3dVNQR0NlTnNyekllY0ZPRtIBgAFBVV95cUxOeXdaNWd1d2Y2Nno3VzFyLVBSWnJ5MW1yUEhTN2k2MV94bW0yVzhhOWpuMnZnNXhjZXpOZk1uTlZyNnNMYlRzcjYyT2RPWF9rNUZKaFh3T05PV1BSb2V1Q1JQWkVhUzR0a2ZUODlrSDh3dVNQR0NlTnNyekllY0ZPRg?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T12:15:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EbHBwcTdOdjJ4QmV0dTVGZW5DcXpURmRCOWFrX2E3SWlTZ2llWjhBd0lGY0E2SnRrZTUyYTZrYTFtcFI2dkRNX3JMNDNxQ2hjWldoT3BfVHB5MDlpSTdBQVgxVXFSb2psWG9sdFJ4Ym9fcnp4MXc?oc=5",
-      "title": "В Екатеринбурге на маршрут вышел автобус новой модели большого класса - Newsroom24",
-      "summary": "В Екатеринбурге на маршрут вышел автобус новой модели большого класса Newsroom24",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EbHBwcTdOdjJ4QmV0dTVGZW5DcXpURmRCOWFrX2E3SWlTZ2llWjhBd0lGY0E2SnRrZTUyYTZrYTFtcFI2dkRNX3JMNDNxQ2hjWldoT3BfVHB5MDlpSTdBQVgxVXFSb2psWG9sdFJ4Ym9fcnp4MXc?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T12:05:30.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRG1IN1E3YmJ6aS1CbllURkpjN3JQaFNrOURyWHdkVV94WnBTOFFhLXpORm03ZUNYa3dSUVNsdXNSWlJZQmNIeDBvcGREWU9BemFSNEhXWXpYZmVaMGlHVVBpYVhCeDdkcS0zZjd2eXcya2xoLWl0X1JjYndXMmtwT2NFVHhlbHJHZ2Z4RV9vd0hqdXVwdUZPSWVjcDlDejZNaUF6SkQtN3ZGUDAtM3c?oc=5",
-      "title": "Casio представила новые часы AMW-910 с автономностью до десяти лет - prospect.com.ru",
-      "summary": "Casio представила новые часы AMW-910 с автономностью до десяти лет prospect.com.ru",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRG1IN1E3YmJ6aS1CbllURkpjN3JQaFNrOURyWHdkVV94WnBTOFFhLXpORm03ZUNYa3dSUVNsdXNSWlJZQmNIeDBvcGREWU9BemFSNEhXWXpYZmVaMGlHVVBpYVhCeDdkcS0zZjd2eXcya2xoLWl0X1JjYndXMmtwT2NFVHhlbHJHZ2Z4RV9vd0hqdXVwdUZPSWVjcDlDejZNaUF6SkQtN3ZGUDAtM3c?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T12:01:44.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OM19zaThlVU5aYWowRXdDTG9CMXFfVTRyLWxlLURwZFh0bk4tRjVUZVJWOGN2eWxITUs2cmlkWmI3dXVsOWVKY29uVkxWNWg5aENJSQ?oc=5",
-      "title": "Зачем Россия легализовала криптовалюты - Эксперт",
-      "summary": "Зачем Россия легализовала криптовалюты Эксперт",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OM19zaThlVU5aYWowRXdDTG9CMXFfVTRyLWxlLURwZFh0bk4tRjVUZVJWOGN2eWxITUs2cmlkWmI3dXVsOWVKY29uVkxWNWg5aENJSQ?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T12:00:00.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUxNQkNHV0RyQVR4dHN3dllEblpFSmV4NjlVN19rU1AyLXlqTGU5eV9WZGcwYjc3WTRFemhZZi01UDNkRmlCN3pFdnQydTExV0NfWEVfaEhvWXFVRjgzSnpHSVNyMXZTdkhkRmpBdTJNSUNLOXZTYWpfTjBEUDBOOEl6OTg1SWNUVy1GUU05dW9jN1piYUk3VHZ2dEllcEk0NUduUjdUS3FBbk9HN3ZiN21zRFQ1bjJTS08yOdIBvAFBVV95cUxQVUxNQkNHV0RyQVR4dHN3dllEblpFSmV4NjlVN19rU1AyLXlqTGU5eV9WZGcwYjc3WTRFemhZZi01UDNkRmlCN3pFdnQydTExV0NfWEVfaEhvWXFVRjgzSnpHSVNyMXZTdkhkRmpBdTJNSUNLOXZTYWpfTjBEUDBOOEl6OTg1SWNUVy1GUU05dW9jN1piYUk3VHZ2dEllcEk0NUduUjdUS3FBbk9HN3ZiN21zRFQ1bjJTS08yOQ?oc=5",
@@ -482,30 +274,6 @@
       "publishedAt": "2026-12-07T11:37:00.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONW1PM3hwLVF3YjdSS3pXMkkwT1hXUm1wY05HZ1RoeEc0cFJHZ2g1TUltSEdTQ04wemVoajhtdnhfaHlwOTYweTR0Y1RJaDRXUFBBNnotYzdnN0ZDMGVXd0t5OE9ObHVfWU1zYkVlYzAteG1zVXFSRlV2Mk5Nb19LN0RfZE5TWTdvbDBsQ18yRy1QREpDUmlOQTJkT2ZSbnQxU1hNQl9KOA?oc=5",
-      "title": "Единственный акционер Рольфа утвердил дивиденды за 9 месяцев на 2.97 млрд руб. - AKM.RU",
-      "summary": "Единственный акционер Рольфа утвердил дивиденды за 9 месяцев на 2.97 млрд руб. AKM.RU",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONW1PM3hwLVF3YjdSS3pXMkkwT1hXUm1wY05HZ1RoeEc0cFJHZ2g1TUltSEdTQ04wemVoajhtdnhfaHlwOTYweTR0Y1RJaDRXUFBBNnotYzdnN0ZDMGVXd0t5OE9ObHVfWU1zYkVlYzAteG1zVXFSRlV2Mk5Nb19LN0RfZE5TWTdvbDBsQ18yRy1QREpDUmlOQTJkT2ZSbnQxU1hNQl9KOA?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T11:35:23.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yMEdTN3AtNFpBa0p1Z3U0TVRZY2NVbVRoQWlkMDNQTE9fcUpMLWxjbWFDaGN0THlxdGxxa3ROQ0RXR3EwcVdVaks3QjAyaG5pY1JMLW5YM2RyQXR3UnViSFFMWlNMdjN4MmRYaVBsNVkwal94R1o4UQ?oc=5",
-      "title": "Новые аспекты работы по массовой мобилизации в районе Нам Триеу. - Vietnam.vn",
-      "summary": "Новые аспекты работы по массовой мобилизации в районе Нам Триеу. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yMEdTN3AtNFpBa0p1Z3U0TVRZY2NVbVRoQWlkMDNQTE9fcUpMLWxjbWFDaGN0THlxdGxxa3ROQ0RXR3EwcVdVaks3QjAyaG5pY1JMLW5YM2RyQXR3UnViSFFMWlNMdjN4MmRYaVBsNVkwal94R1o4UQ?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T11:31:38.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQam1PYzFKTWJLbE9vbFhjYmJsV0ctaGVaWko0VExPOUxxTTU5aEpTU2NVaDJGTGdWWnUxcTF0Q0FjXzBrVnNESGhKUmxMdldEQ09TWm4ycHZub1h1NkF2dkVpQVlGbG8tQ2lINGRLTTU4RGFFSGVRcThoN2xVYVM5RFQtQlg5Q1BBMTBVM0VKQV9KV3M?oc=5",
-      "title": "Электромобили в ценовом диапазоне до 500 миллионов донгов: Geely EX2 или BYD Dolphin? - Vietnam.vn",
-      "summary": "Электромобили в ценовом диапазоне до 500 миллионов донгов: Geely EX2 или BYD Dolphin? Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQam1PYzFKTWJLbE9vbFhjYmJsV0ctaGVaWko0VExPOUxxTTU5aEpTU2NVaDJGTGdWWnUxcTF0Q0FjXzBrVnNESGhKUmxMdldEQ09TWm4ycHZub1h1NkF2dkVpQVlGbG8tQ2lINGRLTTU4RGFFSGVRcThoN2xVYVM5RFQtQlg5Q1BBMTBVM0VKQV9KV3M?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T11:29:58.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3ViejVUamVxNXZsS2JZV0NfLWZXZVY5dlhjY0R5ZmhKLUhMbUdyT3RHOWxJNURybDVnMk5kcnI4VzFmMnBDNk53dmlWUk1GUXhwbjBuVU1yOWV0QXNfaV9kTzZlQ2EydUprT3lRRmVELUc1bW14aGhTdVJKbGctUHloMnNsTUhnSC05VGhaMGJXYUJSUmJXM0E4TGNLNUszVkliUllJQWc?oc=5",
       "title": "Новый Nissan Skyline показали до премьеры: V6, механика и задний привод - Авто Mail",
       "summary": "Новый Nissan Skyline показали до премьеры: V6, механика и задний привод Авто Mail",
@@ -520,14 +288,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1FfNmpoa203MU12S2NqUXR1amR5MDJvekdwUVV3QVowdGpXNDBXUGpvQVFiby1HZEpaWGhNRV9xS0paX0kyLU53OWFuUlRxVFp1TmdPUzBJakkybW82U1lOSnhlR1pPM212bVU4WXdkYktRY0o5ckk4TElidkl0OU5VUzZnaVdCaDRwWGtNNE5CWFRVUUxfelo0eFBOTjRsa0hRcmxvcS1LaEs1WFctQU10QjlqNzVE?oc=5",
       "sourceLabel": "Мировые премьеры и модели",
       "publishedAt": "2026-12-07T11:24:37.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTFlbVlZVEVFV09henRHMTlRRGxoQWlKcjdHaWNpcWU0bWxxNDBSN2ZzdVFOTDNyblVDVUFHUFZxSGxGa1JPUUpsdTAwMTE5LUFVb2JKRV9WdGowMWFHcUlYdVZodmlDcDQ2YmNyWnBmSnlNU3Q0eXZ6Q1NrRW5FQlQ5NTRUNWd4VDNfODZRVTUwZlJ4ME54RmlnajdoX280blhPTmZwVnQ4Z09XanhHZngxdkJqaGNLRFE?oc=5",
-      "title": "ИИ начал ругаться от бессилия: почему современные нейросети все чаще используют мат - REGIONS.ru",
-      "summary": "ИИ начал ругаться от бессилия: почему современные нейросети все чаще используют мат REGIONS.ru",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTFlbVlZVEVFV09henRHMTlRRGxoQWlKcjdHaWNpcWU0bWxxNDBSN2ZzdVFOTDNyblVDVUFHUFZxSGxGa1JPUUpsdTAwMTE5LUFVb2JKRV9WdGowMWFHcUlYdVZodmlDcDQ2YmNyWnBmSnlNU3Q0eXZ6Q1NrRW5FQlQ5NTRUNWd4VDNfODZRVTUwZlJ4ME54RmlnajdoX280blhPTmZwVnQ4Z09XanhHZngxdkJqaGNLRFE?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T11:15:00.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWtkVWpQV3E2dTNIRHIxaERTLWZ4Rl9PUWFzMzVLT3p0cHNqVnI2VWdWZjF0R08xejhQdVVrT2VxeGIxeU9HR0VRZnRMYW40Z3c0aGQ3ZnVwRFJUV3gySGN4NGpKRDVpNVRXZHFoblVzRmdMblYyeFZFYm92MjdzOVg2eW5VU0ZKNy1RRkx2RQ?oc=5",
@@ -546,28 +306,12 @@
       "publishedAt": "2026-12-07T11:09:00.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3h6UnFlZWUtck4zbjFLZTFfOHZ2TV9xYXVSS0N5M0pDcTkycUJaek01ZUNHSHBRZG9ya2hCWGZzN3gydHBuLTE5NjhXR3gzZk9iT0pUa2wzaTU3a1hVVF9tOGZYakNaTVp3UjZLUGJfMzVBcXFUMzJQcmhHRXFzb2VNSDhQdXdkOUhkREZ6Y09vRlQzT1BhWUhKdGwxaXpFRGQyVGpqV0U2ZHpRMWt2VHotUEQ1d0dHNjNLMXRDNXVXMEZKaWfSAcYBQVVfeXFMTkN4elJxZWVlLXJOM24xS2UxXzh2dk1fcWF1UktDeTNKQ3E5MnFCWnpNNWVDR0hwUWRvcmtoQlhmczd4MnRwbi0xOTY4V0d4M2ZPYk9KVGtsM2k1N2tYVVRfbThmWGpDWk1ad1I2S1BiXzM1QXFxVDMyUHJoR0Vxc29lTUg4UHV3ZDlIZERGemNPb0ZUM09QYVlISnRsMWl6RURkMlRqaldFNmR6UTFrdlR6LVBENXdHRzYzSzF0QzV1VzBGSmln?oc=5",
-      "title": "Vivo отказалась от камеры на 200 Мп в новом V80 FE: смартфон получил три сенсора Zeiss - iXBT.com",
-      "summary": "Vivo отказалась от камеры на 200 Мп в новом V80 FE: смартфон получил три сенсора Zeiss iXBT.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3h6UnFlZWUtck4zbjFLZTFfOHZ2TV9xYXVSS0N5M0pDcTkycUJaek01ZUNHSHBRZG9ya2hCWGZzN3gydHBuLTE5NjhXR3gzZk9iT0pUa2wzaTU3a1hVVF9tOGZYakNaTVp3UjZLUGJfMzVBcXFUMzJQcmhHRXFzb2VNSDhQdXdkOUhkREZ6Y09vRlQzT1BhWUhKdGwxaXpFRGQyVGpqV0U2ZHpRMWt2VHotUEQ1d0dHNjNLMXRDNXVXMEZKaWfSAcYBQVVfeXFMTkN4elJxZWVlLXJOM24xS2UxXzh2dk1fcWF1UktDeTNKQ3E5MnFCWnpNNWVDR0hwUWRvcmtoQlhmczd4MnRwbi0xOTY4V0d4M2ZPYk9KVGtsM2k1N2tYVVRfbThmWGpDWk1ad1I2S1BiXzM1QXFxVDMyUHJoR0Vxc29lTUg4UHV3ZDlIZERGemNPb0ZUM09QYVlISnRsMWl6RURkMlRqaldFNmR6UTFrdlR6LVBENXdHRzYzSzF0QzV1VzBGSmln?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T11:04:56.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEZ1MVdyOGpRUmNJLUtTQUh6a0hWMkc0Zk55MjdlLTNNaTF2TnBtQXlvWDAzYUJBUE9Yc2RmRG15NGdDY0hjUU9UQVg5UGprX3ZCUUktSTB4YlEyZ3VaMzRybkFfQ09DVTd5aVlzblN4UnlBNVQ5aGU0Y3dORjFDaEVKZ3BGaVNtb1JxbVVMYWd3d3JZMDRjb0t2b2pTV0pGVjdGQXRLY2FTc1BLSWlLY0lrc01NZTRxSTdzZw?oc=5",
-      "title": "Миллиарды на рекламе, сотни рублей за ролик: как устроен новый рынок труда российских блогеров - Новости Севастополя",
-      "summary": "Миллиарды на рекламе, сотни рублей за ролик: как устроен новый рынок труда российских блогеров Новости Севастополя",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEZ1MVdyOGpRUmNJLUtTQUh6a0hWMkc0Zk55MjdlLTNNaTF2TnBtQXlvWDAzYUJBUE9Yc2RmRG15NGdDY0hjUU9UQVg5UGprX3ZCUUktSTB4YlEyZ3VaMzRybkFfQ09DVTd5aVlzblN4UnlBNVQ5aGU0Y3dORjFDaEVKZ3BGaVNtb1JxbVVMYWd3d3JZMDRjb0t2b2pTV0pGVjdGQXRLY2FTc1BLSWlLY0lrc01NZTRxSTdzZw?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T11:02:51.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzJXYjE3T1hJdEdFTHY1YWRCVURlSk1DX1JNYTgwTE04bUNqRmVjSWdQY3ZOajF6ZkNIYkRRZHhCTXZabzFtQzg0MUlweFo0RWtnQzI4SDJRWFg4aDhsSFlFQkh3VnB4ZHYxbWVjUmlBT0h3VDhpS2t2S2RqR2VVbmFDdk1XQ3Y4bVgwMjVzZC0zNldjM3V5cFI0bTFtcE95aDlPbmd3cFVkajhCZTBVN1l3QnlTU0MzM0VTWUpRU29Gd1hy?oc=5",
-      "title": "Необычный внедорожник СССР, о котором почти никто не слышал: ИЖ-14 — история легендарной машины - Gorodkirov.ru",
-      "summary": "Необычный внедорожник СССР, о котором почти никто не слышал: ИЖ-14 — история легендарной машины Gorodkirov.ru",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzJXYjE3T1hJdEdFTHY1YWRCVURlSk1DX1JNYTgwTE04bUNqRmVjSWdQY3ZOajF6ZkNIYkRRZHhCTXZabzFtQzg0MUlweFo0RWtnQzI4SDJRWFg4aDhsSFlFQkh3VnB4ZHYxbWVjUmlBT0h3VDhpS2t2S2RqR2VVbmFDdk1XQ3Y4bVgwMjVzZC0zNldjM3V5cFI0bTFtcE95aDlPbmd3cFVkajhCZTBVN1l3QnlTU0MzM0VTWUpRU29Gd1hy?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-07T11:00:00.000Z"
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
+      "title": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe - InsideEVs",
+      "summary": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T11:08:38.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXNnYVFBNnEtaHp5TnE2Sl9ucVh0TVVlMlBRRjhTWHJHVzNtZktOcGpjQ1JCR2Y3NEpTcXpmTE1WVWNNTFN3UkN0UnlmMUlkQ2I1bzNRZ3AyODRMZ2ExYV9lWVR0TzFJR0JIbzlLcExobXRISG9VLVZ4cmlDU1ZSVUZiWjlfM0Nla29vbEdxVFp1dnlkZk5QVFpaR0VNb3RRdHRF0gGnAUFVX3lxTE44eVZSRFFPZzhwcmp1c0ZxZnAwUHo4b19NcE8wYzJVTDdMTXlTRjNNU3AtaUJPN3hJNjhma0l2Z2hrQzJ1ZWNLMzZrdWF0bWh6UnBnLVlyV1h0MzNkbzQteTZrb3J2LVpNamZpV2ROdUR2SGJJM20weVlLUDVnVjF5YzJTajM3NjhDMUtUSzk1SUgzblYwdko2LXpHN3dDVjV3aUU2bWk4?oc=5",
@@ -578,44 +322,12 @@
       "publishedAt": "2026-12-07T10:59:35.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHRZQkhoX1htMWw2NEhTbU5HYVBzcWRqMmVQeGRvRnp1VlFBYklhLU44VmZtRmxBRVpuREpJbllXQzFIek9GT1N0eWlfS3lna0NLUk9YYmxCQU1CcGVYM0JWQkJDZXRIT0hvcUJZbS00Sy1qS2E0dWxxYW04dFo2WFdyUFkwdm1wdlN6RXdJTUc0M0VhMmFoc1FhTzlwLUg4RHJaZmxsUXRyRGl6R0HSAa4BQVVfeXFMTUx0WUJIaF9YbTFsNjRIU21OR2FQc3FkajJlUHhkb0Z6dVZRQWJJYS1OOFZmbUZsQUVabkRKSW5ZV0MxSHpPRk9TdHlpX0t5Z2tDS1JPWGJsQkFNQnBlWDNCVkJCQ2V0SE9Ib3FCWW0tNEstakthNHVscWFtOHRaNlhXclBZMHZtcHZTekV3SU1HNDNFYTJhaHNRYU85cC1IOERyWmZsbFF0ckRpekdB?oc=5",
-      "title": "Toyota рассматривает полный гибрид или плагин-гибрид для пикапа Hilux - iXBT.com",
-      "summary": "Toyota рассматривает полный гибрид или плагин-гибрид для пикапа Hilux iXBT.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHRZQkhoX1htMWw2NEhTbU5HYVBzcWRqMmVQeGRvRnp1VlFBYklhLU44VmZtRmxBRVpuREpJbllXQzFIek9GT1N0eWlfS3lna0NLUk9YYmxCQU1CcGVYM0JWQkJDZXRIT0hvcUJZbS00Sy1qS2E0dWxxYW04dFo2WFdyUFkwdm1wdlN6RXdJTUc0M0VhMmFoc1FhTzlwLUg4RHJaZmxsUXRyRGl6R0HSAa4BQVVfeXFMTUx0WUJIaF9YbTFsNjRIU21OR2FQc3FkajJlUHhkb0Z6dVZRQWJJYS1OOFZmbUZsQUVabkRKSW5ZV0MxSHpPRk9TdHlpX0t5Z2tDS1JPWGJsQkFNQnBlWDNCVkJCQ2V0SE9Ib3FCWW0tNEstakthNHVscWFtOHRaNlhXclBZMHZtcHZTekV3SU1HNDNFYTJhaHNRYU85cC1IOERyWmZsbFF0ckRpekdB?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T10:56:03.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTVVakVqWVhfeldaYjRDcjBIM2JkU2hOUG9kNHEtLTdLem1GcDdhRWhUZG10NnA3LXZVTUJScWdQYk8yNWtTdWJJbGt0MWkydjdGWm53WElMdEpRTFZ0X3hXTGt3TmVjUm5haTZjLU42OGJVRGZGSzJfX0hKd1FHSC1KOA?oc=5",
       "title": "Покупатели \"Лады\" могут передумать: Toyota Raize появилась в продаже с неожиданно низкой ценой - Правда.Ру",
       "summary": "Покупатели \"Лады\" могут передумать: Toyota Raize появилась в продаже с неожиданно низкой ценой Правда.Ру",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTVVakVqWVhfeldaYjRDcjBIM2JkU2hOUG9kNHEtLTdLem1GcDdhRWhUZG10NnA3LXZVTUJScWdQYk8yNWtTdWJJbGt0MWkydjdGWm53WElMdEpRTFZ0X3hXTGt3TmVjUm5haTZjLU42OGJVRGZGSzJfX0hKd1FHSC1KOA?oc=5",
       "sourceLabel": "Автопроизводители и бренды",
       "publishedAt": "2026-12-07T10:52:00.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWN5VGUyTjVnZjJEQ0xjQ3B6a0ZxOVhzeGhfQnpsU05ON09zNHQwVTIwQWFoMldVUjVrZ0l0bUQ5V0cyTFpVSEZsRU83TURkWW9uYl91MFZPNFdNc25JMjhoVWNOWlNVVjdHN0VZV2ZzWXdQZGh4WWoyOVl4cHNuM294RVB2VVVEd2Vuc2hFUUJpdGxwZ0ZtYTZ6R3hrT2pfazNkXzh3RUhKNVRXR25PaDZTSko?oc=5",
-      "title": "General Motors запатентовала систему отопления электромобилей за счет тормозов - Компьютерра",
-      "summary": "General Motors запатентовала систему отопления электромобилей за счет тормозов Компьютерра",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWN5VGUyTjVnZjJEQ0xjQ3B6a0ZxOVhzeGhfQnpsU05ON09zNHQwVTIwQWFoMldVUjVrZ0l0bUQ5V0cyTFpVSEZsRU83TURkWW9uYl91MFZPNFdNc25JMjhoVWNOWlNVVjdHN0VZV2ZzWXdQZGh4WWoyOVl4cHNuM294RVB2VVVEd2Vuc2hFUUJpdGxwZ0ZtYTZ6R3hrT2pfazNkXzh3RUhKNVRXR25PaDZTSko?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T10:48:12.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVVFendwTjVMY1B6bHRRN29GeFlGalg0ekxqaWpFWl82Y2I1YWlVS3RBU2ZMQW5NbmVQZEhLaUw0XzA1R2tZUXVzaUxXRE5BekRIYTVxOVh0UWtJSUxzNDc1UVZSamJCTzVSWDdNZS1tcHEzeUh1RXdJM0RJLUdlcG52UHAyXzBSRGdXR3BkQ2J5VGxaenZB?oc=5",
-      "title": "Xiaomi представила компактную посудомойку на 46 предметов - Компьютерра",
-      "summary": "Xiaomi представила компактную посудомойку на 46 предметов Компьютерра",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVVFendwTjVMY1B6bHRRN29GeFlGalg0ekxqaWpFWl82Y2I1YWlVS3RBU2ZMQW5NbmVQZEhLaUw0XzA1R2tZUXVzaUxXRE5BekRIYTVxOVh0UWtJSUxzNDc1UVZSamJCTzVSWDdNZS1tcHEzeUh1RXdJM0RJLUdlcG52UHAyXzBSRGdXR3BkQ2J5VGxaenZB?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T10:48:11.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVpTaV9scXhzbUFRa3VsT0Jkc210OFRvUVQ0VVhFcTBWZHRlejBPTElnY1Zqd1lzZUFyRkR2OERScmxnUklHUk82RTZRd2d4TTBtMUl4ODNtd2hETWtEMVlNbmdYUk1hc1ZSdUl3b25BcGRBdEtqQXRsX1ZHRmxmOXQxVXdnYTVMak1uREtKVlRXcm1xR0xRZGhscFI4Zw?oc=5",
-      "title": "BYD проверила быструю зарядку электромобилей при −30°C - Kursiv Media",
-      "summary": "BYD проверила быструю зарядку электромобилей при −30°C Kursiv Media",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVpTaV9scXhzbUFRa3VsT0Jkc210OFRvUVQ0VVhFcTBWZHRlejBPTElnY1Zqd1lzZUFyRkR2OERScmxnUklHUk82RTZRd2d4TTBtMUl4ODNtd2hETWtEMVlNbmdYUk1hc1ZSdUl3b25BcGRBdEtqQXRsX1ZHRmxmOXQxVXdnYTVMak1uREtKVlRXcm1xR0xRZGhscFI4Zw?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T10:46:42.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYU9CeUxnX1ZLcXBBZmZ0R0g3LXpPekNfcDIzVjI5TEVLM0xTdWJZcXk0UjJVZGF4YXhnaU5XVENuODE2Mzk3aXRlOWExemFBeTFHSmt0TUdmSzVuSzdjREpzbGpRMGtBR1ZQQ0x1MDVxU3p1RjFlYUJReHZNcW11ZTItR0g?oc=5",
@@ -634,12 +346,300 @@
       "publishedAt": "2026-12-07T10:44:25.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHVrdGVxd3VLaE1XTHgxWk10ZS1zSzJmdGVfTThKS2FVc2ctbEp3ZTNLaEpmWV96cUxYaG0zaGFkRGc5UmN5elRSeUlTVUdXQktTOHJkWDYyWG9lb21kNEVoMDh0eDEzU2FXYXNaNktCbV80c3k1ZnFILWFnbVRjSlN6dVlsMnN5S3dJTk5fMmFaMldCSHdpeW42bkNsQXQ1dGJZaXh6blBrNUFQZkllampaR3JKYjlPR0pB?oc=5",
-      "title": "Тормоза вместо печки: General Motors нашла способ экономить заряд электромобилей зимой - WTFTime.ru",
-      "summary": "Тормоза вместо печки: General Motors нашла способ экономить заряд электромобилей зимой WTFTime.ru",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHVrdGVxd3VLaE1XTHgxWk10ZS1zSzJmdGVfTThKS2FVc2ctbEp3ZTNLaEpmWV96cUxYaG0zaGFkRGc5UmN5elRSeUlTVUdXQktTOHJkWDYyWG9lb21kNEVoMDh0eDEzU2FXYXNaNktCbV80c3k1ZnFILWFnbVRjSlN6dVlsMnN5S3dJTk5fMmFaMldCSHdpeW42bkNsQXQ1dGJZaXh6blBrNUFQZkllampaR3JKYjlPR0pB?oc=5",
-      "sourceLabel": "Электромобили и технологии",
-      "publishedAt": "2026-12-07T10:44:14.000Z"
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnZlNGYmMxdGN1MTEzQUNhS2YzWXNXWnU0TVBjLXZVMWNSS2RsdTd4N3dxaElUMEdnbFQ3OGxySlZaaVhZcWRLc29MR1RzZ1lCOGxZSEtCOFdWckZTMUNZMkRqWQ?oc=5",
+      "title": "В Екатеринбурге заметили автобусы новой модели. Рассказываем, что о них известно - Е1.ру",
+      "summary": "В Екатеринбурге заметили автобусы новой модели. Рассказываем, что о них известно Е1.ру",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnZlNGYmMxdGN1MTEzQUNhS2YzWXNXWnU0TVBjLXZVMWNSS2RsdTd4N3dxaElUMEdnbFQ3OGxySlZaaVhZcWRLc29MR1RzZ1lCOGxZSEtCOFdWckZTMUNZMkRqWQ?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T10:33:48.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYURKTUotcHJEdjk2eFZaWm5JMFlyRWh5VDU2a0FTYzM0Rkw3RDB1T0M0eEVIMjNVb1VxbHVUYTVIemZMcGJ0akwxVUVSTUVWaVhhdnpxRE9Qc1YxRm90TDVwWWowa1dDSnE0ZWpNV1Vvc29HeUh0WE9lRkhELUpNWWkyRUpFb1Rrak5iZ2Y0NENjWWRUUWNVYXczR1U4UUNwN05tVTFiWlRKbHlwSjNIdzN2MkpvN2tFa2t5d1JZdkRRdHZIV2dFZW13UXFtdw?oc=5",
+      "title": "Second-hand car buyers tend to choose models that are newer than the national average - Business Review",
+      "summary": "Second-hand car buyers tend to choose models that are newer than the national average Business Review",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYURKTUotcHJEdjk2eFZaWm5JMFlyRWh5VDU2a0FTYzM0Rkw3RDB1T0M0eEVIMjNVb1VxbHVUYTVIemZMcGJ0akwxVUVSTUVWaVhhdnpxRE9Qc1YxRm90TDVwWWowa1dDSnE0ZWpNV1Vvc29HeUh0WE9lRkhELUpNWWkyRUpFb1Rrak5iZ2Y0NENjWWRUUWNVYXczR1U4UUNwN05tVTFiWlRKbHlwSjNIdzN2MkpvN2tFa2t5d1JZdkRRdHZIV2dFZW13UXFtdw?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T10:29:09.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDdTc2RjOEF5ZWtpNk1sZ3ppZU5XWmlJYjFqa3dfeGREb0VkNDF2d3Fjbk9zTGdPMGg4dVpCR1oxYzVDNTBrRVlZckQ1RC1QNWtXY3ZIWUNUdFpxZXA3NzJHSXFfbWc1dV9WRGhSN3VnN3padVFGTlZQUnk5RHdqQU1iTEtiWVJqVXN3UVFocDRUX3JLVDlDempuNDR0UEY5S2c?oc=5",
+      "title": "The top 10 most popular cars in the UK - RAC",
+      "summary": "The top 10 most popular cars in the UK RAC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDdTc2RjOEF5ZWtpNk1sZ3ppZU5XWmlJYjFqa3dfeGREb0VkNDF2d3Fjbk9zTGdPMGg4dVpCR1oxYzVDNTBrRVlZckQ1RC1QNWtXY3ZIWUNUdFpxZXA3NzJHSXFfbWc1dV9WRGhSN3VnN3padVFGTlZQUnk5RHdqQU1iTEtiWVJqVXN3UVFocDRUX3JLVDlDempuNDR0UEY5S2c?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T10:22:31.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzZ2RGVwcllabVZuSnpaN09YY1M1aDVkMl85aFMwQU1rMkdTc1RaS2xWMDgxRVN6ckd1R3ZUZDByTjE1T1QtdlZ4RzBTdmZkNGtILUYxOUYwS2MzVFNPZlhpS0NBZ29LM2lKMXVkakxYdjN4YVFGMFNJdHI0c0pYTGVPaDNRS2ZSMk5QR2k1ZHNHNHM1X2JqYUtnZw?oc=5",
+      "title": "Превращение институтов в подлинную движущую силу и конкурентное преимущество для страны. - Vietnam.vn",
+      "summary": "Превращение институтов в подлинную движущую силу и конкурентное преимущество для страны. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzZ2RGVwcllabVZuSnpaN09YY1M1aDVkMl85aFMwQU1rMkdTc1RaS2xWMDgxRVN6ckd1R3ZUZDByTjE1T1QtdlZ4RzBTdmZkNGtILUYxOUYwS2MzVFNPZlhpS0NBZ29LM2lKMXVkakxYdjN4YVFGMFNJdHI0c0pYTGVPaDNRS2ZSMk5QR2k1ZHNHNHM1X2JqYUtnZw?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T10:17:28.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2hpTUViUnRnSUNhQ3prdW5GMWdiYnh2dExJUERfalZTWnFxb0NMaWdLcEkwbmpIQUNWM0lyUjY4Wk5lVHJtQkRFaEN2T3JPbU1UMF9LaGdWb1VGa2hQTXN5eV9tcnJ2cjhzUk9STVJUdU0zSzAxdWU3RW5LNW10OUdBNGRjaWFncjZCUkNVYzFfM1JlS0RiTjIzbWREZFlOdExibUMxV2LSAagBQVVfeXFMUG9oaU1FYlJ0Z0lDYUN6a3VuRjFnYmJ4dnRMSVBEX2pWU1pxcW9DTGlnS3BJMG5qSEFDVjNJclI2OFpOZVRybUJERWhDdk9yT21NVDBfS2hnVm9VRmtoUE1zeXlfbXJydnI4c1JPUk1SVHVNM0swMXVlN0VuSzVtdDlHQTRkY2lhZ3I2QlJDVWMxXzNSZUtEYk4yM21kRGRZTnRMYm1DMVdi?oc=5",
+      "title": "В России представили реанимобиль AVIOR V90 MED и медицинский SKM M11 - speedme.ru",
+      "summary": "В России представили реанимобиль AVIOR V90 MED и медицинский SKM M11 speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2hpTUViUnRnSUNhQ3prdW5GMWdiYnh2dExJUERfalZTWnFxb0NMaWdLcEkwbmpIQUNWM0lyUjY4Wk5lVHJtQkRFaEN2T3JPbU1UMF9LaGdWb1VGa2hQTXN5eV9tcnJ2cjhzUk9STVJUdU0zSzAxdWU3RW5LNW10OUdBNGRjaWFncjZCUkNVYzFfM1JlS0RiTjIzbWREZFlOdExibUMxV2LSAagBQVVfeXFMUG9oaU1FYlJ0Z0lDYUN6a3VuRjFnYmJ4dnRMSVBEX2pWU1pxcW9DTGlnS3BJMG5qSEFDVjNJclI2OFpOZVRybUJERWhDdk9yT21NVDBfS2hnVm9VRmtoUE1zeXlfbXJydnI4c1JPUk1SVHVNM0swMXVlN0VuSzVtdDlHQTRkY2lhZ3I2QlJDVWMxXzNSZUtEYk4yM21kRGRZTnRMYm1DMVdi?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T10:15:46.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkI0N0J3c3cySW1wb0syOGFPQzZnQ3RKZU1XR0o0ODVFLXUxTG84ekdSQzBseVNHM2VWUUhheFVyeS1UeDJmQ0V4bXp6VE04RVdUNVMzTThhbXpaY29qT3NFTy04MXFOc3BsVlVpQ3RkdFVTUlFPV2pxRXdIYXdHMmtlQ1hoaGsxbWJTN3NFZ1dLNEtwT3ppLWxiMnc?oc=5",
+      "title": "Три новинки на одном стенде: LADA Iskra KUB и спецавтомобили SKM - За рулем Кубань",
+      "summary": "Три новинки на одном стенде: LADA Iskra KUB и спецавтомобили SKM За рулем Кубань",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkI0N0J3c3cySW1wb0syOGFPQzZnQ3RKZU1XR0o0ODVFLXUxTG84ekdSQzBseVNHM2VWUUhheFVyeS1UeDJmQ0V4bXp6VE04RVdUNVMzTThhbXpaY29qT3NFTy04MXFOc3BsVlVpQ3RkdFVTUlFPV2pxRXdIYXdHMmtlQ1hoaGsxbWJTN3NFZ1dLNEtwT3ppLWxiMnc?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T10:04:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JWl9hRXcyRl84YWxhWjAyQVJCWDlaSHdMVGw5YWJOMENwN3p2Zi1IdW5ySzgxaVJNTUt5aE5DZWxfUzVJQy1aeW4yQkhwaXl6cURYTEVEZDMxcDJSYU5NYXhGS0U2SUtxNkE?oc=5",
+      "title": "iQOO Z12 Turbo получит турбину охлаждения и выйдет в феврале 2027 года - AndroidLime",
+      "summary": "iQOO Z12 Turbo получит турбину охлаждения и выйдет в феврале 2027 года AndroidLime",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JWl9hRXcyRl84YWxhWjAyQVJCWDlaSHdMVGw5YWJOMENwN3p2Zi1IdW5ySzgxaVJNTUt5aE5DZWxfUzVJQy1aeW4yQkhwaXl6cURYTEVEZDMxcDJSYU5NYXhGS0U2SUtxNkE?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T09:50:58.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZTEVXZU5CRWtUTlJoY2ZEekRTeXgyVEh6aEQyRmJvUm9MM2FoMkhQNEFpUG9HbloxbVdfbmtiYkxrcWJneFdfNlFJQng?oc=5",
+      "title": "Nissan показала новый седан Skyline перед мировой премьерой - autopilot.ru",
+      "summary": "Nissan показала новый седан Skyline перед мировой премьерой autopilot.ru",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZTEVXZU5CRWtUTlJoY2ZEekRTeXgyVEh6aEQyRmJvUm9MM2FoMkhQNEFpUG9HbloxbVdfbmtiYkxrcWJneFdfNlFJQng?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T09:45:12.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Tk5pTjBxb1Q0X3R0ZkZla3dGTlVha2JsT1ZHRktyb1ozZnVRbTlXM3BxWXdQWWp5cnQwSTI4Z253ZVZMZS1rcGd4bXpPWXU1QmFWYWdnM3p2WXdYSkhsVkowQlpxS2JYR3k4?oc=5",
+      "title": "EV Sales Crashed 41% In January—But These Brands Still Grew - InsideEVs",
+      "summary": "EV Sales Crashed 41% In January—But These Brands Still Grew InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Tk5pTjBxb1Q0X3R0ZkZla3dGTlVha2JsT1ZHRktyb1ozZnVRbTlXM3BxWXdQWWp5cnQwSTI4Z253ZVZMZS1rcGd4bXpPWXU1QmFWYWdnM3p2WXdYSkhsVkowQlpxS2JYR3k4?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T09:39:11.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUxXektVWHdraEllNllZRll2dXJidTJQVjVsVklQbHhFV0trUl81VW9xXzBjU0NWNWZIU1BoVEVHaEYyMmtjZEhFUDJ1YnBwQ1hzbXdDUzdvaVhBcDVrVDdYTGJUT1NJQ1ZkTlZ4Nks0cVQzS0VpZk5EcVZfZnoxa25ZU19zclRVSWNwZkgzMVZqbDVVQXd0R3F5U1JPeF9iNDFrclRwUG1Dc3ltMFYzdWROVk5yaEFrQmxaLU9xZG9VcFXSAccBQVVfeXFMUGYxS2JwLUFUeG1UUmVabV9FaFVnaVhaaFFFemdGaFVWU2RuaV81NDM4emowQUVydFdCTlJaMnVJRjVGTVpCUC1zbzBITGhrX2w4WU1scnVQNTB0ajRJN3pxeVFmT1k5NlR3TEp4cVVzUlZPRmg5MnowRFRZTWIxMUpBRFAtMXR4SkRBOUk3RWJCOXBxdXFOWUR0UXJEYTV5OGJNT05hZ0hLWFZZWlluZWw1Z0J4R2pwX0lkWjN2MlB3WnVKMmxNcw?oc=5",
+      "title": "«Авито Авто»: пикап JAC T9 вошёл в тройку самых востребованных китайских автомобилей в России - speedme.ru",
+      "summary": "«Авито Авто»: пикап JAC T9 вошёл в тройку самых востребованных китайских автомобилей в России speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUxXektVWHdraEllNllZRll2dXJidTJQVjVsVklQbHhFV0trUl81VW9xXzBjU0NWNWZIU1BoVEVHaEYyMmtjZEhFUDJ1YnBwQ1hzbXdDUzdvaVhBcDVrVDdYTGJUT1NJQ1ZkTlZ4Nks0cVQzS0VpZk5EcVZfZnoxa25ZU19zclRVSWNwZkgzMVZqbDVVQXd0R3F5U1JPeF9iNDFrclRwUG1Dc3ltMFYzdWROVk5yaEFrQmxaLU9xZG9VcFXSAccBQVVfeXFMUGYxS2JwLUFUeG1UUmVabV9FaFVnaVhaaFFFemdGaFVWU2RuaV81NDM4emowQUVydFdCTlJaMnVJRjVGTVpCUC1zbzBITGhrX2w4WU1scnVQNTB0ajRJN3pxeVFmT1k5NlR3TEp4cVVzUlZPRmg5MnowRFRZTWIxMUpBRFAtMXR4SkRBOUk3RWJCOXBxdXFOWUR0UXJEYTV5OGJNT05hZ0hLWFZZWlluZWw1Z0J4R2pwX0lkWjN2MlB3WnVKMmxNcw?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T09:33:28.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3lrRWoySmJhajVKTmpEdzNHWlhDSUw2d2FpZ1hsbzBjQlVlVHhWNmRRX01IS01EajJRTlRwcjc0Y1JDemE0TEltdnkzZzVNUHVhWWpYLU9KWklRc3Vkdl9tQk5BLWZNQ0JrSUlLVWwyeDFTTjdVSUpBcFRHUEJ4OWo4bVV0SVRfd3RXT2hmekd5ck5zU1lwVVJ1cEpvdXZy?oc=5",
+      "title": "При принятии любой политики необходимо четко указать, какие именно узкие места будут устранены. - Vietnam.vn",
+      "summary": "При принятии любой политики необходимо четко указать, какие именно узкие места будут устранены. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3lrRWoySmJhajVKTmpEdzNHWlhDSUw2d2FpZ1hsbzBjQlVlVHhWNmRRX01IS01EajJRTlRwcjc0Y1JDemE0TEltdnkzZzVNUHVhWWpYLU9KWklRc3Vkdl9tQk5BLWZNQ0JrSUlLVWwyeDFTTjdVSUpBcFRHUEJ4OWo4bVV0SVRfd3RXT2hmekd5ck5zU1lwVVJ1cEpvdXZy?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T09:27:21.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcV9EaE5IRU9YMEwxRG5KWWhoM1lBNFFfSXljYTBKWm5Zc0xwaFdQTjkyRmx5M3N6VUJidVAteVFzZUl5ZkFKdGxDR19wRGpzbnFKbkhlQTVPMWxoaGZPQmxfV3QtMDVWMXVTY29HWjJ3WmhjVlptRzZDVjJJejJGY3B3TUhPeVducEVVb3g1ZmVpM2RMaC1oNmxpOFZQNk52QWtBTUFxcXJfRUVTS241YURoN1LSAbQBQVVfeXFMUHFfRGhOSEVPWDBMMURuSlloaDNZQTRRX0l5Y2EwSlpuWXNMcGhXUE45MkZseTNzelVCYnVQLXlRc2VJeWZBSnRsQ0dfcERqc25xSm5IZUE1TzFsaGhmT0JsX1d0LTA1VjF1U2NvR1oyd1poY1ZabUc2Q1YySXoyRmNwd01IT3lXbnBFVW94NWZlaTNkTGgtaDZsaThWUDZOdkFrQU1BcXFyX0VFU0tuNWFEaDdS?oc=5",
+      "title": "SkyDrive и LODD договорились о развитии воздушного транспорта в Японии и ОАЭ - speedme.ru",
+      "summary": "SkyDrive и LODD договорились о развитии воздушного транспорта в Японии и ОАЭ speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcV9EaE5IRU9YMEwxRG5KWWhoM1lBNFFfSXljYTBKWm5Zc0xwaFdQTjkyRmx5M3N6VUJidVAteVFzZUl5ZkFKdGxDR19wRGpzbnFKbkhlQTVPMWxoaGZPQmxfV3QtMDVWMXVTY29HWjJ3WmhjVlptRzZDVjJJejJGY3B3TUhPeVducEVVb3g1ZmVpM2RMaC1oNmxpOFZQNk52QWtBTUFxcXJfRUVTS241YURoN1LSAbQBQVVfeXFMUHFfRGhOSEVPWDBMMURuSlloaDNZQTRRX0l5Y2EwSlpuWXNMcGhXUE45MkZseTNzelVCYnVQLXlRc2VJeWZBSnRsQ0dfcERqc25xSm5IZUE1TzFsaGhmT0JsX1d0LTA1VjF1U2NvR1oyd1poY1ZabUc2Q1YySXoyRmNwd01IT3lXbnBFVW94NWZlaTNkTGgtaDZsaThWUDZOdkFrQU1BcXFyX0VFU0tuNWFEaDdS?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T09:15:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55N3pYR1Y2Z2FubFJ2X1RDaW00T2pmM3BHd2xUUldNN2Fkb0xzTXVldmdRWFRJbnAzTk1FZmp2SlEyRFdhUFB4b2NYRTNvSGozTDJMeWptZmtXem50NnNiRlZCMjRiOHBrdWRWWGlB?oc=5",
+      "title": "5 Takeaways From Q1's EV Sales In The U.S. - InsideEVs",
+      "summary": "5 Takeaways From Q1's EV Sales In The U.S. InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55N3pYR1Y2Z2FubFJ2X1RDaW00T2pmM3BHd2xUUldNN2Fkb0xzTXVldmdRWFRJbnAzTk1FZmp2SlEyRFdhUFB4b2NYRTNvSGozTDJMeWptZmtXem50NnNiRlZCMjRiOHBrdWRWWGlB?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T09:08:10.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWldlTjZlV1dYdjBBZzFvaXJ0WEV6NnJkSzFoVkE0RXZOUjkzcUozODlCQUNKMjFfY01nMEw3MWFqX3RtWXdjclByWWxFc2Y1Y2plMk11SC14eHRvWUpBMUJrNEl2dE5lZHV6aGdZeXZtVk9MYzlMaXdMWFpMUHA2Unh1dkRGUUJITlFJSmZlaWswZEhNSG9yLXZURHdCdFF5aG5ucXVfUlpLOGh3dU0zeno5aDI3TDFsdkRvX0NZdG1XOUkw?oc=5",
+      "title": "Nissan to hold online preview of next-generation Skyline on December 14 - AutoIndustriya",
+      "summary": "Nissan to hold online preview of next-generation Skyline on December 14 AutoIndustriya",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWldlTjZlV1dYdjBBZzFvaXJ0WEV6NnJkSzFoVkE0RXZOUjkzcUozODlCQUNKMjFfY01nMEw3MWFqX3RtWXdjclByWWxFc2Y1Y2plMk11SC14eHRvWUpBMUJrNEl2dE5lZHV6aGdZeXZtVk9MYzlMaXdMWFpMUHA2Unh1dkRGUUJITlFJSmZlaWswZEhNSG9yLXZURHdCdFF5aG5ucXVfUlpLOGh3dU0zeno5aDI3TDFsdkRvX0NZdG1XOUkw?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T09:06:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGptZFVJWG9FcGRxZ0Nnd0RJa0ozZ2VYaGVONzJucS1BN2hSRDIyVUstOG9TdzdGcGQ0TWdzcW80ZXYyYjJPeERuWkdFX1lfWTRhT3ZHTEdXOVN0dEo2cVZiUEJkR1hHTmVRZ1VzbC1oVGZkc3JQMVk3UURmd1hWbHRyaWFOU1ZaMmZhR3NaNWFLYWJvWVh3eGo0aERqMFBQTHBoN2tucF9Hc0l0b2VrUWtLRQ?oc=5",
+      "title": "Honda впервые обошла Toyota в рейтинге надёжности - Авто.ру",
+      "summary": "Honda впервые обошла Toyota в рейтинге надёжности Авто.ру",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGptZFVJWG9FcGRxZ0Nnd0RJa0ozZ2VYaGVONzJucS1BN2hSRDIyVUstOG9TdzdGcGQ0TWdzcW80ZXYyYjJPeERuWkdFX1lfWTRhT3ZHTEdXOVN0dEo2cVZiUEJkR1hHTmVRZ1VzbC1oVGZkc3JQMVk3UURmd1hWbHRyaWFOU1ZaMmZhR3NaNWFLYWJvWVh3eGo0aERqMFBQTHBoN2tucF9Hc0l0b2VrUWtLRQ?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T09:02:24.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTk5FVVBScHplcEJBdGR2ZjI4UWdueXpXWlJOTXE3WjdFQ2Z2Zjc0U2ZTMFZKOXVtTXQwT3IwZmtFaHFfWDFlS2x0Skptc3VHTWM2OFc5NXRLMm9qb1B1Q0N6YzdnOUgzblhVbUEwdU5oN2JKamdZVzhiRDd4enNLMk1kMi13LUZjR3luSnVuTm01QU9KYUgxbERwVzJISEV0SzdWNzdJc1R6ZGtLZ1g3ODdReHVILXo2RDBfYVN1a2RCdDJwTDdITnNNMmt0cUNtSDF5RWRBOA?oc=5",
+      "title": "Открыто очередное предприятие по сборке грузовиков Mercedes-Benz - autocentre.ua",
+      "summary": "Открыто очередное предприятие по сборке грузовиков Mercedes-Benz autocentre.ua",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTk5FVVBScHplcEJBdGR2ZjI4UWdueXpXWlJOTXE3WjdFQ2Z2Zjc0U2ZTMFZKOXVtTXQwT3IwZmtFaHFfWDFlS2x0Skptc3VHTWM2OFc5NXRLMm9qb1B1Q0N6YzdnOUgzblhVbUEwdU5oN2JKamdZVzhiRDd4enNLMk1kMi13LUZjR3luSnVuTm01QU9KYUgxbERwVzJISEV0SzdWNzdJc1R6ZGtLZ1g3ODdReHVILXo2RDBfYVN1a2RCdDJwTDdITnNNMmt0cUNtSDF5RWRBOA?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T09:00:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGhaOGl5anhzampYUHhHaFQ4Z3BZQjZObDRENXlrLUx5ZUdiM1BFa1R5VEpxTEdDMVY5RFBGMzQ5bVZIRkxzZmJ5U0FYY3Jra2QwQzhLU2hjaFVDbk5CZ2lGNnk0M3g2QVE0Tmt4di0yV0ctdV8wYXhZVF9sb2tBOTdzd3FEMHBEa0d4X1ZRako5OFI0WEllaUNXcw?oc=5",
+      "title": "Владельцам автомобилей класса люкс марки Mercedes-Benz следует немедленно ознакомиться с уведомлением об отзыве. - Vietnam.vn",
+      "summary": "Владельцам автомобилей класса люкс марки Mercedes-Benz следует немедленно ознакомиться с уведомлением об отзыве. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGhaOGl5anhzampYUHhHaFQ4Z3BZQjZObDRENXlrLUx5ZUdiM1BFa1R5VEpxTEdDMVY5RFBGMzQ5bVZIRkxzZmJ5U0FYY3Jra2QwQzhLU2hjaFVDbk5CZ2lGNnk0M3g2QVE0Tmt4di0yV0ctdV8wYXhZVF9sb2tBOTdzd3FEMHBEa0d4X1ZRako5OFI0WEllaUNXcw?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T08:55:11.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkt4ck9BTVVEdS1seURqUGV0QkFrMGw5b1g4aVFYREhzbERSX2RCSHpVQm92bTdRc0l0d2t1TDZDd3dETUFGekZGWG5fLXF1QWN6Zmw0bGNTNHZueFJINklPcW96MHBVbDBVMG4yeHpvUkN1aGRQV2I3M2JGM3Q3enNFeTJoeXpKMEszMDRiZlBoSDlYQ3ItM01IaWRqTkFmSWZvdXZsX2NCeWFDS01idUxBX3p6VUtvbElwMmJKb0UwZw?oc=5",
+      "title": "Mercedes-Benz научит автомобили работать с умными очками Meta - Авто.ру",
+      "summary": "Mercedes-Benz научит автомобили работать с умными очками Meta Авто.ру",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkt4ck9BTVVEdS1seURqUGV0QkFrMGw5b1g4aVFYREhzbERSX2RCSHpVQm92bTdRc0l0d2t1TDZDd3dETUFGekZGWG5fLXF1QWN6Zmw0bGNTNHZueFJINklPcW96MHBVbDBVMG4yeHpvUkN1aGRQV2I3M2JGM3Q3enNFeTJoeXpKMEszMDRiZlBoSDlYQ3ItM01IaWRqTkFmSWZvdXZsX2NCeWFDS01idUxBX3p6VUtvbElwMmJKb0UwZw?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T08:51:19.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNC1KdnVTbTZrM016TWcyUWtVUGZLVlhGd0ZiYmw2X2swYXZueWFVS3J3ejdzN0VSUGV0OEx1Wks1aTJrVU9WTU5TYUZBMURsVnJ4Z3NKQV9uNWxYWktzekZyZFZWOHFnVldLRV8wVldORWwwQXQwaS1GVkdEQTQyTEVXOWJOOGlISHNrSHFSdFNiOXpLczh1T0stNUNWRG1HUGVTN3kzUERTWnc5cFRhb3Z30gGyAUFVX3lxTE80LUp2dVNtNmszTXpNZzJRa1VQZktWWEZ3RmJibDZfazBhdm55YVVLcnd6N3M3RVJQZXQ4THVaSzVpMmtVT1ZNTlNhRkExRGxWcnhnc0pBX241bFhaS3N6RnJkVlY4cWdWV0tFXzBWV05FbDBBdDBpLUZWR0RBNDJMRVc5Yk44aUhIc2tIcVJ0U2I5ektzOHVPSy01Q1ZEbUdQZVM3eTNQRFNadzlwVGFvdnc?oc=5",
+      "title": "«Автостат Инфо»: российский авторынок потерял накопленный с начала года рост - speedme.ru",
+      "summary": "«Автостат Инфо»: российский авторынок потерял накопленный с начала года рост speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNC1KdnVTbTZrM016TWcyUWtVUGZLVlhGd0ZiYmw2X2swYXZueWFVS3J3ejdzN0VSUGV0OEx1Wks1aTJrVU9WTU5TYUZBMURsVnJ4Z3NKQV9uNWxYWktzekZyZFZWOHFnVldLRV8wVldORWwwQXQwaS1GVkdEQTQyTEVXOWJOOGlISHNrSHFSdFNiOXpLczh1T0stNUNWRG1HUGVTN3kzUERTWnc5cFRhb3Z30gGyAUFVX3lxTE80LUp2dVNtNmszTXpNZzJRa1VQZktWWEZ3RmJibDZfazBhdm55YVVLcnd6N3M3RVJQZXQ4THVaSzVpMmtVT1ZNTlNhRkExRGxWcnhnc0pBX241bFhaS3N6RnJkVlY4cWdWV0tFXzBWV05FbDBBdDBpLUZWR0RBNDJMRVc5Yk44aUhIc2tIcVJ0U2I5ektzOHVPSy01Q1ZEbUdQZVM3eTNQRFNadzlwVGFvdnc?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T08:36:38.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jZkppX1FtTk8ySjJYNHFTcXpvQ1J3dU5MQi1LRUtmMmJUeTY1X2hRbmVqbVFkclhSNkVNemFseW5xUXJTa1ZSQ2F2Q0pndWtXa3NvSGhoUzNMRHFRdGxxSE9GVTl5QdIBa0FVX3lxTFBzUWYtZlJ1MDF3eTZ6QUNOOFVnR3BVQlpmclVtSGxVby02UzNTR1UwZFl5NDNicm1GRXpHTFY1R0Z5bEZFemFzY2lZUjVxQ1FabTNtMDd0aGdFQUdYMHdGVVZQS3lOMjM2SExz?oc=5",
+      "title": "Названы самые надежные автомобили. Список из 10 моделей, которые реже всего ломаются - Автоновости дня",
+      "summary": "Названы самые надежные автомобили. Список из 10 моделей, которые реже всего ломаются Автоновости дня",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jZkppX1FtTk8ySjJYNHFTcXpvQ1J3dU5MQi1LRUtmMmJUeTY1X2hRbmVqbVFkclhSNkVNemFseW5xUXJTa1ZSQ2F2Q0pndWtXa3NvSGhoUzNMRHFRdGxxSE9GVTl5QdIBa0FVX3lxTFBzUWYtZlJ1MDF3eTZ6QUNOOFVnR3BVQlpmclVtSGxVby02UzNTR1UwZFl5NDNicm1GRXpHTFY1R0Z5bEZFemFzY2lZUjVxQ1FabTNtMDd0aGdFQUdYMHdGVVZQS3lOMjM2SExz?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T08:36:10.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamEyWFRneFJSZmdGbWJEWERwTDVYV1lDdmhsdDNqZFZzeGw5bkxvRUdGOUJGM2NHdV91cjFYdTVCMWczbXMyelNfS2R4dzVrQlFFQUY5YXp5OVhMUnJMY2RWMUwxdDBUUGEySV9NSjRZY2dzRG5Ic3o2VklIRHhRZTllZW1YQ2dqY3VFUENoelVndllWM3V3dVJkWkd5YWR4?oc=5",
+      "title": "Подготовка материалов для исследования и составление резюме в поддержку общего пересмотра Конституции 2013 года. - Vietnam.vn",
+      "summary": "Подготовка материалов для исследования и составление резюме в поддержку общего пересмотра Конституции 2013 года. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamEyWFRneFJSZmdGbWJEWERwTDVYV1lDdmhsdDNqZFZzeGw5bkxvRUdGOUJGM2NHdV91cjFYdTVCMWczbXMyelNfS2R4dzVrQlFFQUY5YXp5OVhMUnJMY2RWMUwxdDBUUGEySV9NSjRZY2dzRG5Ic3o2VklIRHhRZTllZW1YQ2dqY3VFUENoelVndllWM3V3dVJkWkd5YWR4?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T08:35:16.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmQ4NzZ5Q0VlQ2JjNUdVRm1MbGktRnZmRGdJRU92UW1DdDBqTkpxNXQwZjNyeXZCVnRDQTdnelpWMVFCWEo5X3hjRDJGZHpyT1h1c2RuNE52MzZCM0lLRGpscEZqQXhTQXZrbnJlcHUtRk10XzdwZEVTUmtiakxIU00zUDdFVnlPWXk0aXVnMk9CYVRLRXVJWFBXWG5adnF6QlhIMkRHRVJUM09vSVFr0gGvAUFVX3lxTE1aZDg3NnlDRWVDYmM1R1VGbUxsaS1GdmZEZ0lFT3ZRbUN0MGpOSnE1dDBmM3J5dkJWdENBN2d6WlYxUUJYSjlfeGNEMkZkenJPWHVzZG40TnYzNkIzSUtEamxwRmpBeFNBdmtucmVwdS1GTXRfN3BkRVNSa2JqTEhTTTNQN0VWeU9ZeTRpdWcyT0JhVEtFdUlYUFdYblp2cXpCWEgyREdFUlQzT29JUWs?oc=5",
+      "title": "«Автокод» назвал основные проблемы пяти популярных автомобилей с пробегом - speedme.ru",
+      "summary": "«Автокод» назвал основные проблемы пяти популярных автомобилей с пробегом speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmQ4NzZ5Q0VlQ2JjNUdVRm1MbGktRnZmRGdJRU92UW1DdDBqTkpxNXQwZjNyeXZCVnRDQTdnelpWMVFCWEo5X3hjRDJGZHpyT1h1c2RuNE52MzZCM0lLRGpscEZqQXhTQXZrbnJlcHUtRk10XzdwZEVTUmtiakxIU00zUDdFVnlPWXk0aXVnMk9CYVRLRXVJWFBXWG5adnF6QlhIMkRHRVJUM09vSVFr0gGvAUFVX3lxTE1aZDg3NnlDRWVDYmM1R1VGbUxsaS1GdmZEZ0lFT3ZRbUN0MGpOSnE1dDBmM3J5dkJWdENBN2d6WlYxUUJYSjlfeGNEMkZkenJPWHVzZG40TnYzNkIzSUtEamxwRmpBeFNBdmtucmVwdS1GTXRfN3BkRVNSa2JqTEhTTTNQN0VWeU9ZeTRpdWcyT0JhVEtFdUlYUFdYblp2cXpCWEgyREdFUlQzT29JUWs?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T08:12:30.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmpCWm5hdE82WGdac0RtVXJWbVBuN3hpaWlvS3JfLThjb2hkNWM2UHllMmgyMmZlX3hobkNYX0ctaDlzSjJKcnJUOENtM3Q5YXNWNGg0MGdHSFU4ckptbjhYYjRrdWo2RW1WeGxhTmFwQnBDWE9PMl9wZk9KQXUwZzVxcTllVjVaUHVEU1lWVU1EZkVzamgw?oc=5",
+      "title": "One Year Without EV Tax Credits: 4 Key Takeaways - InsideEVs",
+      "summary": "One Year Without EV Tax Credits: 4 Key Takeaways InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmpCWm5hdE82WGdac0RtVXJWbVBuN3hpaWlvS3JfLThjb2hkNWM2UHllMmgyMmZlX3hobkNYX0ctaDlzSjJKcnJUOENtM3Q5YXNWNGg0MGdHSFU4ckptbjhYYjRrdWo2RW1WeGxhTmFwQnBDWE9PMl9wZk9KQXUwZzVxcTllVjVaUHVEU1lWVU1EZkVzamgw?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T08:10:08.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0V4ZkllMy1oMWNTVm43dWlDSVZDM3hjY1J6ajVzbGlMblYyZVZ5c1J6dGM2Zll6LWpaTE1zcVZjc3F2QXB1QzJubXB4dFBYdHZFbklIaTA0Ti02eHN1Nm95cHFscGtmSjl3ek9xdnREOHk2Z0puOGJ0S2pZeWxtUUVTZnY4Sjc3SVp1Tw?oc=5",
+      "title": "Какие возможности открывает для модели MG Urban, цена которой начинается от 566 миллионов донгов, во Вьетнаме? - Vietnam.vn",
+      "summary": "Какие возможности открывает для модели MG Urban, цена которой начинается от 566 миллионов донгов, во Вьетнаме? Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0V4ZkllMy1oMWNTVm43dWlDSVZDM3hjY1J6ajVzbGlMblYyZVZ5c1J6dGM2Zll6LWpaTE1zcVZjc3F2QXB1QzJubXB4dFBYdHZFbklIaTA0Ti02eHN1Nm95cHFscGtmSjl3ek9xdnREOHk2Z0puOGJ0S2pZeWxtUUVTZnY4Sjc3SVp1Tw?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T07:59:09.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWJBRXlKbG03SmNrVEVZODV2bk5vdjFsSEV3SEJnMEhOaUFaQkdzUWsxb2pXZ2g1aG5yOWdmdzdiaUlUMmtNXzgtRWVaTkZSaTcwTlFyVDdkcTc2U2RFQXN1VXdvVGxiZ1RNR1J4OWJBb1NCTmxiRkJMSXNHNm1pRE9CeXBqVTVUZjhaWHloeWNIcGV0NHc?oc=5",
+      "title": "Старт продаж Geely Monjaro Plus объявили в Китае. Новинка за 1,85 млн рублей - Китайские автомобили",
+      "summary": "Старт продаж Geely Monjaro Plus объявили в Китае. Новинка за 1,85 млн рублей Китайские автомобили",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWJBRXlKbG03SmNrVEVZODV2bk5vdjFsSEV3SEJnMEhOaUFaQkdzUWsxb2pXZ2g1aG5yOWdmdzdiaUlUMmtNXzgtRWVaTkZSaTcwTlFyVDdkcTc2U2RFQXN1VXdvVGxiZ1RNR1J4OWJBb1NCTmxiRkJMSXNHNm1pRE9CeXBqVTVUZjhaWHloeWNIcGV0NHc?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T07:58:23.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81ZFF5dXRnd09hckhyQXQ1cjJnY0p3UVBlNDJqNi1mYmMxdWc5eFlXZTVNTkxQNUd3NThnQU9uOEtrNkdtY08xNFRhbU1nRlU?oc=5",
+      "title": "Hyundai ищет инженеров для разработки нового большого рамного вездехода - Daily-Motor.Ru",
+      "summary": "Hyundai ищет инженеров для разработки нового большого рамного вездехода Daily-Motor.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81ZFF5dXRnd09hckhyQXQ1cjJnY0p3UVBlNDJqNi1mYmMxdWc5eFlXZTVNTkxQNUd3NThnQU9uOEtrNkdtY08xNFRhbU1nRlU?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T07:41:18.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkF3WGRfM1NXRDJxUzhUSGtmWFl5amZVOWc0VjVyc2MtdXNMbmdSWjlzLUFQYUNGWFJCeU1kMmdEeFNOdXN1dlpQUjJnNk9SOGtydVdxVkhOOXNodWFxNk5nT0Y4RVhoNHpGaTV2dGZ3MkxOODRHTnBRajZLSF9feU9wSHl0VXl5S2VHaDZZNWJDalFZ?oc=5",
+      "title": "Новый Nissan Skyline показали на гоночной трассе - Kursiv Media",
+      "summary": "Новый Nissan Skyline показали на гоночной трассе Kursiv Media",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkF3WGRfM1NXRDJxUzhUSGtmWFl5amZVOWc0VjVyc2MtdXNMbmdSWjlzLUFQYUNGWFJCeU1kMmdEeFNOdXN1dlpQUjJnNk9SOGtydVdxVkhOOXNodWFxNk5nT0Y4RVhoNHpGaTV2dGZ3MkxOODRHTnBRajZLSF9feU9wSHl0VXl5S2VHaDZZNWJDalFZ?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T07:35:50.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnJDQWpTTlowNXZWNHBzUHpURXlWRy14QjBGQ0RKcW9GMTNqNGM4bk1GU3J6b1JvYWhzOUFBb1NBbGNGcmtLTEk4eGRXUlRzNkVSSjgxVVRrTTdEdWQwclpCYXhtcURnVXBOWFJ0aTZadDNTeEE?oc=5",
+      "title": "Guangzhou Auto Show Reflects Multilayered Chinese Market as Japanese Automakers Play Catch-Up - BigGo Finance",
+      "summary": "Guangzhou Auto Show Reflects Multilayered Chinese Market as Japanese Automakers Play Catch-Up BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnJDQWpTTlowNXZWNHBzUHpURXlWRy14QjBGQ0RKcW9GMTNqNGM4bk1GU3J6b1JvYWhzOUFBb1NBbGNGcmtLTEk4eGRXUlRzNkVSSjgxVVRrTTdEdWQwclpCYXhtcURnVXBOWFJ0aTZadDNTeEE?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-07T07:25:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNidFo0VGU5VklXby1FYmJJdVRRWVdtVllhanhoWGx0TWZvZ25QUFF1LTA5Q2pVcTd3cGpOYnMyaGxRREo5TERWUUFHWlNlR05aN1JCak9nS0tjcS14eXM0RkU0SkVCUlpsVmhTck05ZmU5YWN2cGFoZVFGanBSV0NIeUxTYjk2Z1VoWDRJcXF6eHhqakJfNjVZWTJfZ3JMbURpSEpsczd3MlFZUVJ5MloxMWlzcDJkUGxJ0gG_AUFVX3lxTE1IUDNSNklyb2hfNEwzZWVOLTZ4akJ1djdfYWxPRlFmTUpIaFVuVTdEdTU3ZUhxdmxOSFNLbDNvM0xiS0tjUHg5RW0zU2Y1TzBrckJlUGs0RXBKZkpwTldaY0E0cU1XN0FCWERTMW5DWm5pUjR4OXpBU25WYi1xc1B1NlJ5enI1ODF4bTJxb05MSkpKQVY5ZnFBUEV5ZHV3UUxhTjFWVllSQVFoUXJSd1BnY0kxcGNDdXhNaXNpdW4w?oc=5",
+      "title": "Российским автомобилистам напомнили об условиях лишения прав после приёма лекарств - speedme.ru",
+      "summary": "Российским автомобилистам напомнили об условиях лишения прав после приёма лекарств speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNidFo0VGU5VklXby1FYmJJdVRRWVdtVllhanhoWGx0TWZvZ25QUFF1LTA5Q2pVcTd3cGpOYnMyaGxRREo5TERWUUFHWlNlR05aN1JCak9nS0tjcS14eXM0RkU0SkVCUlpsVmhTck05ZmU5YWN2cGFoZVFGanBSV0NIeUxTYjk2Z1VoWDRJcXF6eHhqakJfNjVZWTJfZ3JMbURpSEpsczd3MlFZUVJ5MloxMWlzcDJkUGxJ0gG_AUFVX3lxTE1IUDNSNklyb2hfNEwzZWVOLTZ4akJ1djdfYWxPRlFmTUpIaFVuVTdEdTU3ZUhxdmxOSFNLbDNvM0xiS0tjUHg5RW0zU2Y1TzBrckJlUGs0RXBKZkpwTldaY0E0cU1XN0FCWERTMW5DWm5pUjR4OXpBU25WYi1xc1B1NlJ5enI1ODF4bTJxb05MSkpKQVY5ZnFBUEV5ZHV3UUxhTjFWVllSQVFoUXJSd1BnY0kxcGNDdXhNaXNpdW4w?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T07:08:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZQ1Y3UjJQNDg3X3lmd0xDQS1za0tzLXV4QUZmN2RhOW5HelAxMG00RVhXb3BadVZORTVQV2l1ZUhZN2RpWFdFczJR?oc=5",
+      "title": "Юный водитель автомобиля Nissan ночью сбил насмерть женщину и вылетел в кювет - Коммерческие вести",
+      "summary": "Юный водитель автомобиля Nissan ночью сбил насмерть женщину и вылетел в кювет Коммерческие вести",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZQ1Y3UjJQNDg3X3lmd0xDQS1za0tzLXV4QUZmN2RhOW5HelAxMG00RVhXb3BadVZORTVQV2l1ZUhZN2RpWFdFczJR?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T07:03:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWdIclpLMTNmTEFBOFRqczBMMzJWNVJiUFBfS2lvRHJZNU1Zb0hRYU1Bb2pXMnUwMU1Wb3Rob1JFZ1lteF9lcWltZlhySGRCMW5NbVJvR0x6Qm9haWlUaWhuUVJSVTQwcFZmLTVnb2xTeDd0SG9rSGdObDZIY1o3RmVWNGFPaFV1dnlQWlY4RnhUdzVpUWRDM1ZjMkxXTEFyZG1Za2lHS2JDQ1VFbFJmZ0RB?oc=5",
+      "title": "Вице-премьер Ле Тьен Чау: Каждая политика должна устранять узкие места и высвобождать ресурсы. - Vietnam.vn",
+      "summary": "Вице-премьер Ле Тьен Чау: Каждая политика должна устранять узкие места и высвобождать ресурсы. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWdIclpLMTNmTEFBOFRqczBMMzJWNVJiUFBfS2lvRHJZNU1Zb0hRYU1Bb2pXMnUwMU1Wb3Rob1JFZ1lteF9lcWltZlhySGRCMW5NbVJvR0x6Qm9haWlUaWhuUVJSVTQwcFZmLTVnb2xTeDd0SG9rSGdObDZIY1o3RmVWNGFPaFV1dnlQWlY4RnhUdzVpUWRDM1ZjMkxXTEFyZG1Za2lHS2JDQ1VFbFJmZ0RB?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T07:01:19.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWZrd0F4TXNoY0g2cWdlZVhiUzhLZUVfT3doWkdndEpPbE5CenE3YkhMUHRucWQxdFlnNHJHWXFLNFpQUzB0cHpOWi03M00xdGRDb1FiWENJTWdHRkQ0cmppN3M3YnNrVTBEdVZtNnFKTGY3VjQtTjlHam1iVDRWc0pZSWtCc0NRRTByQl9FZzVYWTQzRXZtZXB1NlVneVpn?oc=5",
+      "title": "Jeland C4: старт продаж в России перенесен на февраль 2027 года - Carexpo.ru_ все авто на одном сайте",
+      "summary": "Jeland C4: старт продаж в России перенесен на февраль 2027 года Carexpo.ru_ все авто на одном сайте",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWZrd0F4TXNoY0g2cWdlZVhiUzhLZUVfT3doWkdndEpPbE5CenE3YkhMUHRucWQxdFlnNHJHWXFLNFpQUzB0cHpOWi03M00xdGRDb1FiWENJTWdHRkQ0cmppN3M3YnNrVTBEdVZtNnFKTGY3VjQtTjlHam1iVDRWc0pZSWtCc0NRRTByQl9FZzVYWTQzRXZtZXB1NlVneVpn?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T06:25:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndzcWI2aDk4QnVRVWVXUzI4TWZFWndfY0tEWXVtaGUwNHVrdnhTUE5MUkhZOXFoTnVtNlpqYnFWSFRRUUJ1cHR2VzFuajBLSUFxTlN1Y3BGZENQaHFCeUJ0ZTBvUVBacVNTRTlGTTZWRk9MR0VPWktQSm9hU2pMUWFnX3ptd0NSc01HVUNiSU1haUNsclNrWXJpTjNoaWFnYmtlNmNKX0tZUng2dXFWTTh30gG3AUFVX3lxTE95Q0FFd3VyWHpYVzRKQl9ETUR6d3VMWW5MWWp4b1FxR01jSzFtX3F1RGtDenB6Q1BoUU02Y09sNEpBZklfbVFSaEFVaUtka3hERXpIck05S182YlNiY1hmNkU2a0lZZ3oyeFdibGY0WGpXR0puOExBUTM2RFVFWTdYdDBMbHVFdDNxbW02OFdtSXV0UElieXV1a0d4d2o2SGNUQmJLU0RrWi1xRG95VTgzNVZSUzJYdw?oc=5",
+      "title": "Из автопарка ГАИ продают BMW 550i GT и Chrysler 300C – сколько стоят автомобили - ABW.BY",
+      "summary": "Из автопарка ГАИ продают BMW 550i GT и Chrysler 300C – сколько стоят автомобили ABW.BY",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndzcWI2aDk4QnVRVWVXUzI4TWZFWndfY0tEWXVtaGUwNHVrdnhTUE5MUkhZOXFoTnVtNlpqYnFWSFRRUUJ1cHR2VzFuajBLSUFxTlN1Y3BGZENQaHFCeUJ0ZTBvUVBacVNTRTlGTTZWRk9MR0VPWktQSm9hU2pMUWFnX3ptd0NSc01HVUNiSU1haUNsclNrWXJpTjNoaWFnYmtlNmNKX0tZUng2dXFWTTh30gG3AUFVX3lxTE95Q0FFd3VyWHpYVzRKQl9ETUR6d3VMWW5MWWp4b1FxR01jSzFtX3F1RGtDenB6Q1BoUU02Y09sNEpBZklfbVFSaEFVaUtka3hERXpIck05S182YlNiY1hmNkU2a0lZZ3oyeFdibGY0WGpXR0puOExBUTM2RFVFWTdYdDBMbHVFdDNxbW02OFdtSXV0UElieXV1a0d4d2o2SGNUQmJLU0RrWi1xRG95VTgzNVZSUzJYdw?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2026-12-07T06:00:10.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYk95NnBTanE0VFBoWFVrang5djlPWE1CQ1ZzSEd0MnBjYThtVkFyV2hfTUFHUW1FUE1SNjRxUDdCcHk3dWVrTmVHOWlWX0ZnUndZQ1o5eTFBMTIxYW1jLXlmRi00bjNTVjN0OE5ITkF4UzJpcTBHbjdSdjFZaDFnc1cwd1Y2ZVdwdzhXSW1Lb1F6UmpPeXJrbUhiNEnSAZwBQVVfeXFMTWJPeTZwU2pxNFRQaFhVa2p4OXY5T1hNQkNWc0hHdDJwY2E4bVZBcldoX01BR1FtRVBNUjY0cVA3QnB5N3Vla05lRzlpVl9GZ1J3WUNaOXkxQTEyMWFtYy15ZkYtNG4zU1YzdDhOSE5BeFMyaXEwR243UnYxWWgxZ3NXMHdWNmVXcHc4V0ltS29RelJqT3lya21IYjRJ?oc=5",
+      "title": "Завод Tesla в Шанхае выпустил пятимиллионный электромобиль - speedme.ru",
+      "summary": "Завод Tesla в Шанхае выпустил пятимиллионный электромобиль speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYk95NnBTanE0VFBoWFVrang5djlPWE1CQ1ZzSEd0MnBjYThtVkFyV2hfTUFHUW1FUE1SNjRxUDdCcHk3dWVrTmVHOWlWX0ZnUndZQ1o5eTFBMTIxYW1jLXlmRi00bjNTVjN0OE5ITkF4UzJpcTBHbjdSdjFZaDFnc1cwd1Y2ZVdwdzhXSW1Lb1F6UmpPeXJrbUhiNEnSAZwBQVVfeXFMTWJPeTZwU2pxNFRQaFhVa2p4OXY5T1hNQkNWc0hHdDJwY2E4bVZBcldoX01BR1FtRVBNUjY0cVA3QnB5N3Vla05lRzlpVl9GZ1J3WUNaOXkxQTEyMWFtYy15ZkYtNG4zU1YzdDhOSE5BeFMyaXEwR243UnYxWWgxZ3NXMHdWNmVXcHc4V0ltS29RelJqT3lya21IYjRJ?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T05:48:00.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SemxjUjl0QVk2Y0kyd0JTRUlLSzV6dE1ScG0wQ2RSWVhaS0JvOXktQUczUTlLZUNseTFqc3pzY0hnemFJbFJEVVd1M3NxM00?oc=5",
+      "title": "Toyota Corolla Cross второго поколения будет расходовать 3,6 литра бензина на 100 км - Daily-Motor.Ru",
+      "summary": "Toyota Corolla Cross второго поколения будет расходовать 3,6 литра бензина на 100 км Daily-Motor.Ru",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SemxjUjl0QVk2Y0kyd0JTRUlLSzV6dE1ScG0wQ2RSWVhaS0JvOXktQUczUTlLZUNseTFqc3pzY0hnemFJbFJEVVd1M3NxM00?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T05:46:02.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGFiVTF3LUVHdGZJLW9hNjUxajRKeWd2VERjSVphVmZ6MHBicExNZkVGb2paVkdiQ0oyamR3VVplQ1VtMzItNGt4dUcwTE1aQS1DMWsxbDBnelBLS21VQUd3ZzFlWlZ1ZjRKcUc0RUV1RklpdjJ6SmpTM0YwWnVCZXBfbzFESkthSjl3VGRyaERjTUVrYTMzWWdNUVZjeWY0N1JweWx5RFVCVHZRYlNyTExZNy1WRElBY01jSl9R0gG-AUFVX3lxTE5EYWJVMXctRUd0Zkktb2E2NTFqNEp5Z3ZURGNJWmFWZnowcGJwTE1mRUZvalpWR2JDSjJqZHdVWmVDVW0zMi00a3h1RzBMTVpBLUMxazFsMGd6UEtLbVVBR3dnMWVaVnVmNEpxRzRFRXVGSWl2MnpKalMzRjBadUJlcF9vMURKS2FKOXdUZHJoRGNNRWthMzNZZ01RVmN5ZjQ3UnB5bHlEVUJUdlFiU3JMTFk3LVZESUFjTWNKX1E?oc=5",
+      "title": "В России за первую неделю декабря изменились условия покупки автомобилей 16 марок - speedme.ru",
+      "summary": "В России за первую неделю декабря изменились условия покупки автомобилей 16 марок speedme.ru",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGFiVTF3LUVHdGZJLW9hNjUxajRKeWd2VERjSVphVmZ6MHBicExNZkVGb2paVkdiQ0oyamR3VVplQ1VtMzItNGt4dUcwTE1aQS1DMWsxbDBnelBLS21VQUd3ZzFlWlZ1ZjRKcUc0RUV1RklpdjJ6SmpTM0YwWnVCZXBfbzFESkthSjl3VGRyaERjTUVrYTMzWWdNUVZjeWY0N1JweWx5RFVCVHZRYlNyTExZNy1WRElBY01jSl9R0gG-AUFVX3lxTE5EYWJVMXctRUd0Zkktb2E2NTFqNEp5Z3ZURGNJWmFWZnowcGJwTE1mRUZvalpWR2JDSjJqZHdVWmVDVW0zMi00a3h1RzBMTVpBLUMxazFsMGd6UEtLbVVBR3dnMWVaVnVmNEpxRzRFRXVGSWl2MnpKalMzRjBadUJlcF9vMURKS2FKOXdUZHJoRGNNRWthMzNZZ01RVmN5ZjQ3UnB5bHlEVUJUdlFiU3JMTFk3LVZESUFjTWNKX1E?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T05:37:07.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fa25tNDEtYlZTc0EwNjBWeVZlanVZbzdvX1pUV2pVN1BIUmgxOHBxTGRaeC11X0FPQ3FjVk1RZnZiekJ2clZ4cXFaTWNOcUJKWTJkRGN2bkhweGJ5eG0xNEJjT0RZQQ?oc=5",
+      "title": "Пять новых моделей Toyota, которые появятся в начале 2027 года - Ukr.net",
+      "summary": "Пять новых моделей Toyota, которые появятся в начале 2027 года Ukr.net",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fa25tNDEtYlZTc0EwNjBWeVZlanVZbzdvX1pUV2pVN1BIUmgxOHBxTGRaeC11X0FPQ3FjVk1RZnZiekJ2clZ4cXFaTWNOcUJKWTJkRGN2bkhweGJ5eG0xNEJjT0RZQQ?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2026-12-07T05:35:58.000Z"
     }
   ]
 }
