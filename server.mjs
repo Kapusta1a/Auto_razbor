@@ -613,7 +613,7 @@ const server = http.createServer(async (req, res) => {
     }
     if (req.method === "PUT" && url.pathname === "/api/admin/catalog") {
       if (!requireAdmin(req, res)) return;
-      const body = JSON.parse(await readBody(req, 12 * 1024 * 1024));
+      const body = JSON.parse(await readBody(req, 80 * 1024 * 1024));
       await saveAdminCatalog(body);
       return json(res, 200, { ok: true, brands: body.brands.length });
     }
