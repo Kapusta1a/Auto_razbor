@@ -20,6 +20,16 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
+
+      - name: Restore duplicate protection history
+        run: |
+          mkdir -p data
+          if git fetch origin news-state; then
+            git show FETCH_HEAD:data/news-posted.json > data/news-posted.json || printf '{"sent":[]}\n' > data/news-posted.json
+          else
+            printf '{"sent":[]}\n' > data/news-posted.json
+          fi
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -35,14 +45,15 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
         run: node scripts/publish-news-to-telegram.mjs
 
-      - name: Save feed and duplicate protection state
+      - name: Save duplicate protection history on a separate branch
         run: |
+          cp data/news-posted.json /tmp/news-posted.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/news-feed.json data/news-posted.json
-          if git diff --cached --quiet; then
-            echo "No feed or state changes to commit."
-            exit 0
-          fi
-          git commit -m "chore(news): refresh feed and publication history"
-          git push origin HEAD:main
+          git checkout --orphan news-state
+          git rm -rf . >/dev/null 2>&1 || true
+          mkdir -p data
+          cp /tmp/news-posted.json data/news-posted.json
+          git add data/news-posted.json
+          git commit -m "chore(news): update publication history"
+          git push --force origin HEAD:news-state
