@@ -92,7 +92,7 @@ function makeText(article) {
   const titleNorm = normalizeTitle(article.title);
   const body = article.body || "";
   if (body.length < 160) return "";
-  const sentences = body.split(/(?<=[.!?])\\s+/)
+  const sentences = body.split(/(?<=[.!?])\s+/)
     .map(clean)
     .filter(s => s.length >= 30 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
   const unique = [];
@@ -106,13 +106,13 @@ function makeText(article) {
   for (const sentence of unique) {
     const candidate = (result + " " + sentence).trim();
     if (candidate.length > 350) {
-      if (!result && sentence.length > 350) result = sentence.slice(0, 347).replace(/\\s+\\S*$/, "") + "...";
+      if (!result && sentence.length > 350) result = sentence.slice(0, 347).replace(/\s+\S*$/, "") + "...";
       break;
     }
     result = candidate;
   }
   if (result.length < 140 || !isAutomotive(article.title, result)) return "";
-  return result.replace(/https?:\\/\\/\\S+/gi, "").replace(/\\s+/g, " ").trim();
+  return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
 }
 
 // Curated automotive stock images are used when an article has no usable image.
