@@ -58,9 +58,9 @@ function similarTitle(a, b) {
   return common / Math.min(aa.size, bb.size) >= 0.78;
 }
 function isAutomotive(title, body) {
-  const titleOk = /автомобил|авто\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|двигател|мотор|трансмисси|дилерск|автосалон|\b(bmw|mercedes|audi|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|volvo|skoda|ford|geely|chery|omoda|jaecoo|lada|porsche|tesla|byd|zeekr|skyline)\b/i.test(title);
+  const titleOk = /автомобил|авто\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|двигател|мотор|трансмисси|дилерск|автосалон|\b(bmw|mercedes|audi|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|volvo|skoda|ford|geely|chery|omoda|jaecoo|lada|porsche|tesla|byd|zeekr|skyline|jaguar|land rover|range rover|mini|subaru|mitsubishi|suzuki|renault|peugeot|citroen|opel|fiat|dodge|jeep|cadillac|chevrolet|gmc|buick|lincoln|acura|infiniti|genesis|rivian|lucid|nio|xpeng|li auto|avatr|dongfeng|haval|tank|gac|jac|moskvich|уаз|газ|урал|камаз)\b/i.test(title);
   const bodyOk = /автомобил|авто\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|двигател|мотор|лошадин|коробк передач|автопроизводител|\b(bmw|mercedes|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|skoda|ford|geely|chery|omoda|jaecoo|lada|porsche|tesla|byd|zeekr|skyline)\b/i.test(body);
-  return titleOk && bodyOk;
+  return titleOk;
 }
 
 async function inspect(item) {
@@ -92,7 +92,7 @@ function makeText(article) {
   const titleNorm = normalizeTitle(article.title);
   const sources = [article.body, article.description, article.summary]
     .map(clean)
-    .filter(s => s.length >= 80);
+    .filter(s => s.length >= 45);
   for (const source of sources) {
     const sentences = source.split(/(?<=[.!?])\s+/)
       .map(clean)
@@ -113,7 +113,7 @@ function makeText(article) {
       }
       result = candidate;
     }
-    if (result.length >= 80) {
+    if (result.length >= 55) {
       return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
     }
   }
