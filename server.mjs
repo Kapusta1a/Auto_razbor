@@ -427,6 +427,11 @@ async function handleWebhook(req, res) {
     await answerProPreCheckout(update.pre_checkout_query);
     return json(res, 200, { ok: true });
   }
+  const channelPost = update.channel_post;
+  if (channelPost?.chat?.type === "channel") {
+    console.log("AUTO_RAZBOR channel ID detected:", channelPost.chat.id);
+    return json(res, 200, { ok: true });
+  }
   const message = update.message;
   if (message?.successful_payment) {
     await saveSuccessfulProPayment(message);
@@ -729,7 +734,7 @@ async function configureTelegram() {
     await telegram("setWebhook", {
       url: webhookUrl,
       secret_token: WEBHOOK_SECRET,
-      allowed_updates: ["message", "pre_checkout_query"]
+      allowed_updates: ["message", "channel_post", "pre_checkout_query"]
     });
     console.log("Telegram webhook configured by explicit opt-in.");
   }
