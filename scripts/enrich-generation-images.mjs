@@ -15,8 +15,8 @@ function reusableLicense(meta) {
   const license = String(meta?.LicenseShortName?.value || "").trim();
   const url = String(meta?.LicenseUrl?.value || "").trim();
   const text = license.toLowerCase();
-  const allowed = /^cc by(?:-sa)?(?:\\s|$)/i.test(text) ||
-    /^cc0(?:\\s|$)/i.test(text) || /public domain/i.test(text);
+  const allowed = /^cc by(?:-sa)?(?:\s|$)/i.test(text) ||
+    /^cc0(?:\s|$)/i.test(text) || /public domain/i.test(text);
   return Boolean(url) && allowed ? { license, licenseUrl: url } : null;
 }
 
