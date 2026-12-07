@@ -23,9 +23,9 @@ const candidates = (feed.items || [])
   .filter(x => x.url && x.title && !sent.has(x.url))
   .filter(x => {
     const t = Date.parse(x.publishedAt || "");
-    return Number.isFinite(t) && t <= now + 5 * 60_000 && now - t <= 48 * 60 * 60_000;
+    return Number.isFinite(t) && t <= now + 5 * 60_000 && now - t <= 36 * 60 * 60_000;
   })
-  .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+  .sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
 
 const decode = v => String(v || "")
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
@@ -57,12 +57,6 @@ function similarTitle(a, b) {
   for (const w of aa) if (bb.has(w)) common++;
   return common / Math.min(aa.size, bb.size) >= 0.78;
 }
-function isAutomotive(title, body) {
-  const titleOk = /автомобил|авто\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|двигател|мотор|трансмисси|дилерск|автосалон|\b(bmw|mercedes|audi|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|volvo|skoda|ford|geely|chery|omoda|jaecoo|lada|porsche|tesla|byd|zeekr|skyline|jaguar|land rover|range rover|mini|subaru|mitsubishi|suzuki|renault|peugeot|citroen|opel|fiat|dodge|jeep|cadillac|chevrolet|gmc|buick|lincoln|acura|infiniti|genesis|rivian|lucid|nio|xpeng|li auto|avatr|dongfeng|haval|tank|gac|jac|moskvich|уаз|газ|урал|камаз)\b/i.test(title);
-  const bodyOk = /автомобил|авто\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|двигател|мотор|лошадин|коробк передач|автопроизводител|\b(bmw|mercedes|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|skoda|ford|geely|chery|omoda|jaecoo|lada|porsche|tesla|byd|zeekr|skyline)\b/i.test(body);
-  return titleOk;
-}
-
 async function inspect(item) {
   const res = await fetch(item.url, {
     redirect: "follow",
@@ -92,11 +86,11 @@ function makeText(article) {
   const titleNorm = normalizeTitle(article.title);
   const sources = [article.body, article.description, article.summary]
     .map(clean)
-    .filter(s => s.length >= 45);
+    .filter(s => s.length >= 30);
   for (const source of sources) {
     const sentences = source.split(/(?<=[.!?])\s+/)
       .map(clean)
-      .filter(s => s.length >= 25 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
+      .filter(s => s.length >= 20 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
     const unique = [];
     for (const sentence of sentences) {
       const n = normalizeTitle(sentence);
@@ -113,7 +107,7 @@ function makeText(article) {
       }
       result = candidate;
     }
-    if (result.length >= 55) {
+    if (result.length >= 30) {
       return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
     }
   }
@@ -145,11 +139,16 @@ for (const item of candidates) {
       console.log("Skipped duplicate headline:", item.title);
       continue;
     }
-    const article = await inspect(item);
+    let article;
+    try {
+      article = await inspect(item);
+    } catch (error) {
+      console.log("Article page unavailable; using original RSS headline and summary:", item.title, "-", error.message);
+      article = { title: tidyTitle(item.title), description: clean(item.summary), body: "" };
+    }
     const title = article.title || tidyTitle(item.title);
-    const articleText = [article.body, article.description, item.summary].filter(Boolean).join(" ");
-    if (!title || title.length < 12 || !isAutomotive(title + " " + item.title, articleText)) {
-      console.log("Skipped non-automotive or weak article:", item.title);
+    if (!title) {
+      console.log("Skipped article without a headline:", item.title);
       continue;
     }
     if ([...sentTitles].some(old => similarTitle(old, title))) {
