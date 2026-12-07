@@ -90,29 +90,34 @@ async function inspect(item) {
 
 function makeText(article) {
   const titleNorm = normalizeTitle(article.title);
-  const body = article.body || "";
-  if (body.length < 160) return "";
-  const sentences = body.split(/(?<=[.!?])\s+/)
+  const sources = [article.body, article.description, article.summary]
     .map(clean)
-    .filter(s => s.length >= 30 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
-  const unique = [];
-  for (const sentence of sentences) {
-    const n = normalizeTitle(sentence);
-    if (!n || n === titleNorm || n.includes(titleNorm) || titleNorm.includes(n)) continue;
-    if (unique.some(x => similarTitle(x, sentence))) continue;
-    unique.push(sentence);
-  }
-  let result = "";
-  for (const sentence of unique) {
-    const candidate = (result + " " + sentence).trim();
-    if (candidate.length > 350) {
-      if (!result && sentence.length > 350) result = sentence.slice(0, 347).replace(/\s+\S*$/, "") + "...";
-      break;
+    .filter(s => s.length >= 80);
+  for (const source of sources) {
+    const sentences = source.split(/(?<=[.!?])\s+/)
+      .map(clean)
+      .filter(s => s.length >= 25 && !/cookie|подпис|реклама|политик|читайте также/i.test(s));
+    const unique = [];
+    for (const sentence of sentences) {
+      const n = normalizeTitle(sentence);
+      if (!n || n === titleNorm || n.includes(titleNorm) || titleNorm.includes(n)) continue;
+      if (unique.some(x => similarTitle(x, sentence))) continue;
+      unique.push(sentence);
     }
-    result = candidate;
+    let result = "";
+    for (const sentence of unique) {
+      const candidate = (result + " " + sentence).trim();
+      if (candidate.length > 350) {
+        if (!result) result = sentence.slice(0, 347).replace(/\s+\S*$/, "") + "...";
+        break;
+      }
+      result = candidate;
+    }
+    if (result.length >= 80 && isAutomotive(article.title, result)) {
+      return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
+    }
   }
-  if (result.length < 140 || !isAutomotive(article.title, result)) return "";
-  return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
+  return "";
 }
 
 // Curated automotive stock images are used when an article has no usable image.
@@ -150,7 +155,7 @@ for (const item of candidates) {
       console.log("Skipped syndicated duplicate:", title);
       continue;
     }
-    const text = makeText({ ...article, title });
+    const text = makeText({ ...article, title, summary: item.summary });
     if (!text) {
       console.log("Skipped: no substantial unique article body:", title);
       continue;
