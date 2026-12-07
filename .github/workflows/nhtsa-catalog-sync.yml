@@ -14,7 +14,7 @@ on:
       - "package.json"
       - "server.mjs"
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,7 +28,7 @@ permissions:
 
 concurrency:
   group: nhtsa-catalog-sync
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   sync:
