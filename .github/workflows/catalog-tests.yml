@@ -1,0 +1,48 @@
+name: Catalog tests
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "lib/**"
+      - "data/catalog.seed.json"
+      - "data/catalog.enrichment.json"
+      - "package.json"
+      - ".github/workflows/catalog-tests.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "lib/**"
+      - "data/catalog.seed.json"
+      - "data/catalog.enrichment.json"
+      - "package.json"
+      - ".github/workflows/catalog-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: npm install --no-package-lock --ignore-scripts
+      - name: Test NHTSA importer
+        run: npm run test:nhtsa
+      - name: Test NHTSA specification mapping
+        run: npm run test:nhtsa-specs
+      - name: Test VehiclesDB importer
+        run: npm run test:vehiclesdb
+      - name: Test admin API protections
+        run: npm run test:admin
+      - name: Test open vehicle data and generation enrichment
+        run: npm run test:open-data
+      - name: Validate catalog
+        run: npm run validate:data
