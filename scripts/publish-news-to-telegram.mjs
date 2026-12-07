@@ -92,7 +92,7 @@ function editorial(article) {
   // Never repeat the headline in the body or publish raw URLs.
   const normalized = result.toLowerCase().replace(/[«»"']/g, "");
   if (title && normalized.includes(title)) return "";
-  return result.replace(/https?:\\/\\/\\S+/gi, "").replace(/\\s+/g, " ").trim();
+  return result.replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
 }
 
 // Original editorial stock photographs; used if the article has no accessible lead image.
