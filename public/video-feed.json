@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-12-07T08:04:03.380Z",
+  "updatedAt": "2026-12-07T16:38:39.259Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "tzBuGe3XHVw",
+      "videoId": "tzBuGe3XHVw",
+      "title": "A Billionaire Just Ruined Every Future Supercar Event in Japan",
+      "url": "https://www.youtube.com/watch?v=tzBuGe3XHVw",
+      "channel": "TheStradman",
+      "category": "Суперкары",
+      "region": "USA",
+      "publishedAt": "2026-12-07T16:30:03.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tzBuGe3XHVw/hqdefault.jpg"
+    },
+    {
+      "id": "t0ysBYKK1Bw",
+      "videoId": "t0ysBYKK1Bw",
+      "title": "Pontiac Solstice & Saturn Sky vs NC - Which Is The Best Miata? — Carmudgeon w/ Cammisa & DTS Ep. 254",
+      "url": "https://www.youtube.com/watch?v=t0ysBYKK1Bw",
+      "channel": "Hagerty",
+      "category": "Классика и автоспорт",
+      "region": "USA",
+      "publishedAt": "2026-12-07T16:00:35.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/t0ysBYKK1Bw/hqdefault.jpg"
+    },
+    {
+      "id": "zwWqGkHgmg8",
+      "videoId": "zwWqGkHgmg8",
+      "title": "Mercedes Innenraum: Wo beim Preis sichtbar gespart wurde #shorts",
+      "url": "https://www.youtube.com/shorts/zwWqGkHgmg8",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-07T15:02:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/zwWqGkHgmg8/hqdefault.jpg"
+    },
+    {
+      "id": "0e59J_G4Uvo",
+      "videoId": "0e59J_G4Uvo",
+      "title": "Crazy Cars to Buy at Every Price Point! Cars & Friends!",
+      "url": "https://www.youtube.com/watch?v=0e59J_G4Uvo",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-07T14:55:11.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/0e59J_G4Uvo/hqdefault.jpg"
+    },
+    {
+      "id": "O7sjh6tgEXY",
+      "videoId": "O7sjh6tgEXY",
+      "title": "Lexus LM 350h review - It’s trending in Bollywood!￼ | First Drive | Autocar India",
+      "url": "https://www.youtube.com/watch?v=O7sjh6tgEXY",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T14:18:46.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/O7sjh6tgEXY/hqdefault.jpg"
+    },
+    {
+      "id": "7JE9qwrtLvs",
+      "videoId": "7JE9qwrtLvs",
+      "title": "Когда твой друг Урод!",
+      "url": "https://www.youtube.com/watch?v=7JE9qwrtLvs",
+      "channel": "Максим Шелков",
+      "category": "Проверка автомобилей",
+      "region": "Россия",
+      "publishedAt": "2026-12-07T14:17:39.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/7JE9qwrtLvs/hqdefault.jpg"
+    },
+    {
+      "id": "w6Y7EISgc3s",
+      "videoId": "w6Y7EISgc3s",
+      "title": "Mustang RTR v ND3 Miata v GR86 | Affordable RWD Fun",
+      "url": "https://www.youtube.com/watch?v=w6Y7EISgc3s",
+      "channel": "savagegeese",
+      "category": "Техника и подробные обзоры",
+      "region": "USA",
+      "publishedAt": "2026-12-07T14:00:13.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/w6Y7EISgc3s/hqdefault.jpg"
+    },
+    {
+      "id": "1SHhla4-xy4",
+      "videoId": "1SHhla4-xy4",
+      "title": "JSW Combat colour options #shorts",
+      "url": "https://www.youtube.com/shorts/1SHhla4-xy4",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T14:00:02.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/1SHhla4-xy4/hqdefault.jpg"
+    },
+    {
+      "id": "r-6O352aFOg",
+      "videoId": "r-6O352aFOg",
+      "title": "Не пропусти главные автомобильные новости последних дней",
+      "url": "https://www.youtube.com/shorts/r-6O352aFOg",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-07T13:34:48.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/r-6O352aFOg/hqdefault.jpg"
+    },
+    {
+      "id": "yHQn9tupLb4",
+      "videoId": "yHQn9tupLb4",
+      "title": "Aston Martin DB12 Goldfinger Edition arrived in India #shorts",
+      "url": "https://www.youtube.com/shorts/yHQn9tupLb4",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T13:30:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yHQn9tupLb4/hqdefault.jpg"
+    },
+    {
+      "id": "tzYwCP1HeKk",
+      "videoId": "tzYwCP1HeKk",
+      "title": "У Rockstar море денег, так почему же в GTA нет настоящих машин? #авто #тачки",
+      "url": "https://www.youtube.com/shorts/tzYwCP1HeKk",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-07T13:27:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tzYwCP1HeKk/hqdefault.jpg"
+    },
+    {
+      "id": "At0sYnPHUCQ",
+      "videoId": "At0sYnPHUCQ",
+      "title": "Italjet Scooters are launched in India #shorts",
+      "url": "https://www.youtube.com/shorts/At0sYnPHUCQ",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T12:45:02.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/At0sYnPHUCQ/hqdefault.jpg"
+    },
+    {
+      "id": "rYE3ND1vAyw",
+      "videoId": "rYE3ND1vAyw",
+      "title": "A quick walk through of Rynox ECE 22.06 certified helmets #shorts",
+      "url": "https://www.youtube.com/shorts/rYE3ND1vAyw",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T12:00:27.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/rYE3ND1vAyw/hqdefault.jpg"
+    },
+    {
+      "id": "-nwiVMR7-T4",
+      "videoId": "-nwiVMR7-T4",
+      "title": "Harley-Davidson X350 T debutes in India #shorts",
+      "url": "https://www.youtube.com/shorts/-nwiVMR7-T4",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T11:15:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/-nwiVMR7-T4/hqdefault.jpg"
+    },
+    {
+      "id": "Rgkag8HDesI",
+      "videoId": "Rgkag8HDesI",
+      "title": "Take a look at India-bound BMW iX3 #shorts",
+      "url": "https://www.youtube.com/shorts/Rgkag8HDesI",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T10:30:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rgkag8HDesI/hqdefault.jpg"
+    },
+    {
+      "id": "BEwHkPosiN4",
+      "videoId": "BEwHkPosiN4",
+      "title": "Sound Check: RE Classic 350 vs Honda CB350 vs Triumph Bonneville T40 #shorts",
+      "url": "https://www.youtube.com/shorts/BEwHkPosiN4",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T09:30:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/BEwHkPosiN4/hqdefault.jpg"
+    },
+    {
+      "id": "jby0mtpEAVw",
+      "videoId": "jby0mtpEAVw",
+      "title": "Here's how Italjet Dragster 700 sounds #shorts",
+      "url": "https://www.youtube.com/shorts/jby0mtpEAVw",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-07T08:30:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/jby0mtpEAVw/hqdefault.jpg"
+    },
     {
       "id": "UsvmhPkrlDg",
       "videoId": "UsvmhPkrlDg",
@@ -389,17 +576,6 @@
       "thumbnail": "https://i.ytimg.com/vi/SsNwKBPWecQ/hqdefault.jpg"
     },
     {
-      "id": "jmbtYSQfpTE",
-      "videoId": "jmbtYSQfpTE",
-      "title": "Why the Alpha marks the start of a new Honda | Deep Drive Podcast Ep. 141 | Autocar India",
-      "url": "https://www.youtube.com/watch?v=jmbtYSQfpTE",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-05T05:30:15.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/jmbtYSQfpTE/hqdefault.jpg"
-    },
-    {
       "id": "COCCz4-NTsM",
       "videoId": "COCCz4-NTsM",
       "title": "This Massive New Ford Recall Scares the Crap Out of Me (704K Cars & No Fix!)",
@@ -521,70 +697,15 @@
       "thumbnail": "https://i.ytimg.com/vi/dNenZQqrGFU/hqdefault.jpg"
     },
     {
-      "id": "_FQprpC2Sxo",
-      "videoId": "_FQprpC2Sxo",
-      "title": "The 8 colours of the Honda Alpha #shorts",
-      "url": "https://www.youtube.com/shorts/_FQprpC2Sxo",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-04T07:30:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/_FQprpC2Sxo/hqdefault.jpg"
-    },
-    {
       "id": "z8zjOX2f7EE",
       "videoId": "z8zjOX2f7EE",
-      "title": "Первый тест Лада азимут, который никто не видел! Предсерийные образцы",
+      "title": "Первый тест драйв Лада азимут. Не думала, что скажу это: механика лучше!￼",
       "url": "https://www.youtube.com/watch?v=z8zjOX2f7EE",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
       "region": "Россия",
       "publishedAt": "2026-12-04T07:22:04.000Z",
       "thumbnail": "https://i.ytimg.com/vi/z8zjOX2f7EE/hqdefault.jpg"
-    },
-    {
-      "id": "mJTgtheUsWY",
-      "videoId": "mJTgtheUsWY",
-      "title": "Honda Rebel 300 E-Clutch Review – Easy Riding, Unique Styling | Autocar India",
-      "url": "https://www.youtube.com/watch?v=mJTgtheUsWY",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-04T06:41:46.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/mJTgtheUsWY/hqdefault.jpg"
-    },
-    {
-      "id": "dRcdqoDXiDg",
-      "videoId": "dRcdqoDXiDg",
-      "title": "Take a detailed look at the JSW Combat #shorts",
-      "url": "https://www.youtube.com/shorts/dRcdqoDXiDg",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-04T06:15:32.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/dRcdqoDXiDg/hqdefault.jpg"
-    },
-    {
-      "id": "UD3TS1e1tcM",
-      "videoId": "UD3TS1e1tcM",
-      "title": "JSW Motors debuts with the Combat SUV #shorts",
-      "url": "https://www.youtube.com/shorts/UD3TS1e1tcM",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-04T05:43:32.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/UD3TS1e1tcM/hqdefault.jpg"
-    },
-    {
-      "id": "gdwxVwsEVVs",
-      "videoId": "gdwxVwsEVVs",
-      "title": "JSW Combat - Mini Defender for Toyota Fortuner money | First Look | Autocar India",
-      "url": "https://www.youtube.com/watch?v=gdwxVwsEVVs",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-04T03:00:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/gdwxVwsEVVs/hqdefault.jpg"
     },
     {
       "id": "ml7wmm0-Lq4",
@@ -653,28 +774,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Cw-dvGWDRd4/hqdefault.jpg"
     },
     {
-      "id": "n_75YcgFqek",
-      "videoId": "n_75YcgFqek",
-      "title": "Самые странные автомобильные новости России. Какая больше удивила?",
-      "url": "https://www.youtube.com/shorts/n_75YcgFqek",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-03T16:28:44.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/n_75YcgFqek/hqdefault.jpg"
-    },
-    {
-      "id": "tasmju3TBxs",
-      "videoId": "tasmju3TBxs",
-      "title": "В 69 году Mercedes-Benz представил концепт C111-II, который мог перевернуть историю немецкого бренда",
-      "url": "https://www.youtube.com/shorts/tasmju3TBxs",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-03T16:27:26.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/tasmju3TBxs/hqdefault.jpg"
-    },
-    {
       "id": "vb-oThbrGsg",
       "videoId": "vb-oThbrGsg",
       "title": "The Best Upgrade a Truck Can EVER Get!",
@@ -719,28 +818,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0lZxPnGeSR0/hqdefault.jpg"
     },
     {
-      "id": "OlPVMR7OTQg",
-      "videoId": "OlPVMR7OTQg",
-      "title": "Honda Alpha: The engineering behind the key decisions - Toshikazu Hirose | Interview | Autocar India",
-      "url": "https://www.youtube.com/watch?v=OlPVMR7OTQg",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-03T07:53:21.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/OlPVMR7OTQg/hqdefault.jpg"
-    },
-    {
-      "id": "-cUiiUAL1r8",
-      "videoId": "-cUiiUAL1r8",
-      "title": "TVS Jupiter 125 ABS SXC launched #shorts",
-      "url": "https://www.youtube.com/shorts/-cUiiUAL1r8",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-03T05:30:02.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/-cUiiUAL1r8/hqdefault.jpg"
-    },
-    {
       "id": "XRT5jf1DDxU",
       "videoId": "XRT5jf1DDxU",
       "title": "SavageGeese Boyz Club Livestream | How to Win at Losing",
@@ -750,17 +827,6 @@
       "region": "USA",
       "publishedAt": "2026-12-03T05:01:20.000Z",
       "thumbnail": "https://i.ytimg.com/vi/XRT5jf1DDxU/hqdefault.jpg"
-    },
-    {
-      "id": "UP9xgLuaC18",
-      "videoId": "UP9xgLuaC18",
-      "title": "A quick look at the new Honda Alpha EV #shorts",
-      "url": "https://www.youtube.com/shorts/UP9xgLuaC18",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-03T05:00:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/UP9xgLuaC18/hqdefault.jpg"
     },
     {
       "id": "VFjG1wcRIzU",
@@ -1421,17 +1487,6 @@
       "region": "USA",
       "publishedAt": "2026-11-27T16:00:25.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ouqTqbLWFqk/hqdefault.jpg"
-    },
-    {
-      "id": "b6z_B6O9gOg",
-      "videoId": "b6z_B6O9gOg",
-      "title": "Sportwagen mit Handschaltung: Dieses Getriebe fühlt sich fantastisch an #shorts",
-      "url": "https://www.youtube.com/shorts/b6z_B6O9gOg",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-11-27T15:03:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/b6z_B6O9gOg/hqdefault.jpg"
     },
     {
       "id": "q1ZfW-6hU4o",
@@ -2147,61 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-17T17:00:12.000Z",
       "thumbnail": "https://i.ytimg.com/vi/njgsTs5hPXQ/hqdefault.jpg"
-    },
-    {
-      "id": "_1WdQtsPhCI",
-      "videoId": "_1WdQtsPhCI",
-      "title": "Mercedes GLE53 AMG 2027 - Это вам не Хунцы!!!",
-      "url": "https://www.youtube.com/watch?v=_1WdQtsPhCI",
-      "channel": "Клубный сервис",
-      "category": "Ремонт и надёжность",
-      "region": "Россия",
-      "publishedAt": "2026-11-17T16:26:01.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/_1WdQtsPhCI/hqdefault.jpg"
-    },
-    {
-      "id": "1qLi_lMdVj4",
-      "videoId": "1qLi_lMdVj4",
-      "title": "This Might Be The NASTIEST Car I've Ever Cleaned!",
-      "url": "https://www.youtube.com/watch?v=1qLi_lMdVj4",
-      "channel": "The Detail Geek",
-      "category": "Детейлинг",
-      "region": "Canada",
-      "publishedAt": "2026-11-17T14:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/1qLi_lMdVj4/hqdefault.jpg"
-    },
-    {
-      "id": "UEz5P0GaBSw",
-      "videoId": "UEz5P0GaBSw",
-      "title": "Toyota GRMN Corolla | Can You Justify the Price?",
-      "url": "https://www.youtube.com/watch?v=UEz5P0GaBSw",
-      "channel": "savagegeese",
-      "category": "Техника и подробные обзоры",
-      "region": "USA",
-      "publishedAt": "2026-11-17T13:00:39.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/UEz5P0GaBSw/hqdefault.jpg"
-    },
-    {
-      "id": "__xIjQMRUpM",
-      "videoId": "__xIjQMRUpM",
-      "title": "RIP TYPE R! 2026 Toyota Corolla GR MN Corolla Review",
-      "url": "https://www.youtube.com/watch?v=__xIjQMRUpM",
-      "channel": "TheStraightPipes",
-      "category": "Тест-драйвы",
-      "region": "Canada",
-      "publishedAt": "2026-11-17T13:00:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/__xIjQMRUpM/hqdefault.jpg"
-    },
-    {
-      "id": "wOsnSThZLVc",
-      "videoId": "wOsnSThZLVc",
-      "title": "СКОЛЬКО ДОЛЖНА СТОИТЬ НОВАЯ ЛАДА ВЕСТА В СПЕЦМОДИФИКАЦИИ НА ГАЗУ. Цена, Опыт эксплуатации, расход",
-      "url": "https://www.youtube.com/watch?v=wOsnSThZLVc",
-      "channel": "Лиса Рулит",
-      "category": "Покупка и тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-11-17T05:51:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/wOsnSThZLVc/hqdefault.jpg"
     }
   ]
 }
