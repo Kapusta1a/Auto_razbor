@@ -618,6 +618,949 @@
       "researchUrl": "https://www.volkswagen-newsroom.com/en/golf-2-gti-19841991-19502",
       "researchStatus": "partially-sourced",
       "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "toyota-camry-xv80",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Toyota_Camry_%28XV80%29_Washington_DC_Metro_Area%2C_USA.jpg/1920px-Toyota_Camry_%28XV80%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_(XV80)_Washington_DC_Metro_Area,_USA.jpg",
+          "author": "OWS Photography",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "caption": "Toyota Camry (XV80) Washington DC, USA",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry (XV80) Washington DC Metro Area, USA.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/TOYOTA_CAMRY_%28XV80%29_China_%2839%29.jpg/1920px-TOYOTA_CAMRY_%28XV80%29_China_%2839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_CAMRY_(XV80)_China_(39).jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA CAMRY (XV80) China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA CAMRY (XV80) China (39).jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2024_Pennzoil_400_Toyota_Camry_Pace_Car.jpg/1920px-2024_Pennzoil_400_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pennzoil_400_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2024 Pennzoil 400 at Las Vegas.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2024 Pennzoil 400 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2024_General_Tire_200_Toyota_Camry_Pace_Car.jpg/1920px-2024_General_Tire_200_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_General_Tire_200_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2024 General Tire 200 at Sonoma Raceway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2024 General Tire 200 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2024_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg/1920px-2024_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2024 Toyota/Save Mart 350 at Sonoma Raceway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2024 Toyota Save Mart 350 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2024_South_Point_400_Toyota_Camry_Pace_Car.jpg/1920px-2024_South_Point_400_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_South_Point_400_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2024 South Point 400 at Las Vegas Motor Speedway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2024 South Point 400 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2025_General_Tire_200_Toyota_Camry_Pace_Car.jpg/1920px-2025_General_Tire_200_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_General_Tire_200_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2025 General Tire 200 at Sonoma Raceway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2025 General Tire 200 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic%2C_rear_left.jpg/1920px-2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic,_rear_left.jpg",
+          "author": "Mr.choppers",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2025 Toyota Camry Hybrid LE (base model; a Hertz rental car, since sold) in Celestial Silver Metallic. Model code AXVH80, 184hp A25A-FXS engine with a CVT.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2025 Toyota Camry Hybrid LE in Celestial Silver Metallic, rear left.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic%2C_front_left.jpg/1920px-2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic,_front_left.jpg",
+          "author": "Mr.choppers",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2025 Toyota Camry Hybrid LE (base model; a Hertz rental car, since sold) in Celestial Silver Metallic. Model code AXVH80, 184hp A25A-FXS engine with a CVT.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2025 Toyota Camry Hybrid LE in Celestial Silver Metallic, front left.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2026_Pennzoil_400_Toyota_Camry_Pace_Car.jpg/1920px-2026_Pennzoil_400_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Pennzoil_400_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car of the 2026 Pennzoil 400 at Las Vegas Motor Speedway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2026 Pennzoil 400 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2026_The_LiUNA%21_Toyota_Camry_Pace_Car.jpg/1920px-2026_The_LiUNA%21_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_The_LiUNA!_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2026 The LiUNA! at Las Vegas Motor Speedway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2026 The LiUNA! Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2026_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg/1920px-2026_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car for the 2026 Toyota/Save Mart 350 at Sonoma Raceway.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2026 Toyota Save Mart 350 Toyota Camry Pace Car.jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T19:52:18.745Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-camry-camry-2021-2021",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/NASCAR_68_Toyota_Camry_Sonoma_Raceway_2021.jpg/1920px-NASCAR_68_Toyota_Camry_Sonoma_Raceway_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASCAR_68_Toyota_Camry_Sonoma_Raceway_2021.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "NASCAR Toyota Camry",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "NASCAR 68 Toyota Camry Sonoma Raceway 2021.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Roseville_Toyota_Camry_Pace_Car_2021.jpg/1920px-Roseville_Toyota_Camry_Pace_Car_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roseville_Toyota_Camry_Pace_Car_2021.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "A Toyota Camry pace car at the All American Speedway in 2021",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Roseville Toyota Camry Pace Car 2021.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Toyota_Camry_HEV_%26_BMW_i3_BEV_CRI_07_2021_0159.jpg/1920px-Toyota_Camry_HEV_%26_BMW_i3_BEV_CRI_07_2021_0159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_HEV_%26_BMW_i3_BEV_CRI_07_2021_0159.jpg",
+          "author": "Mariordo (Mario Roberto Durán Ortiz)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Conventional hybrid electric car (Toyota Camry Hybrid) and all-electric car (BMW i3) in Costa Rica",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry HEV & BMW i3 BEV CRI 07 2021 0159.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Toyota_Camry_HEV_%26_BMW_i3_BEV_CRI_09_2021_0773.jpg/1920px-Toyota_Camry_HEV_%26_BMW_i3_BEV_CRI_09_2021_0773.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_HEV_%26_BMW_i3_BEV_CRI_09_2021_0773.jpg",
+          "author": "Mariordo (Mario Roberto Durán Ortiz)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Hybrid electric car (Toyota Camry Hybrid) and all-electric car (BMW i3) in Costa Rica",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry HEV & BMW i3 BEV CRI 09 2021 0773.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Toyota_Camry_Hybrid_EV_parking_RD_02_2021_7270.jpg/1920px-Toyota_Camry_Hybrid_EV_parking_RD_02_2021_7270.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_Hybrid_EV_parking_RD_02_2021_7270.jpg",
+          "author": "Mariordo (Mario Roberto Durán Ortiz)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota Camry Hybrid at a dedicated EV parking space in Santo Domingo, Dominican Republic",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry Hybrid EV parking RD 02 2021 7270.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pala_Casino_400_Toyota_Camry_Pace_Car_2023.jpg/1920px-Pala_Casino_400_Toyota_Camry_Pace_Car_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pala_Casino_400_Toyota_Camry_Pace_Car_2023.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The official pace car of the Pala Casino 400 at the Los Angeles Memorial Coliseum.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Pala Casino 400 Toyota Camry Pace Car 2023.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Phoenix_Raceway_Toyota_Camry_2023.jpg/1920px-Phoenix_Raceway_Toyota_Camry_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_Raceway_Toyota_Camry_2023.jpg",
+          "author": "TaurusEmerald",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "A Toyota Camry advertising the Phoenix Raceway at Auto Club Speedway in 2023.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Phoenix Raceway Toyota Camry 2023.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Toyota_Camry_2.5_V_HEV_Hybrid_2023_%2816%29.jpg/1920px-Toyota_Camry_2.5_V_HEV_Hybrid_2023_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_2.5_V_HEV_Hybrid_2023_(16).jpg",
+          "author": "Captainmorlypogi1959",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota Camry 2.5 V HEV Hybrid was displayed at Venzo Cars. Photo locationː Km. 109 Maharlika Highway, Barangay Sumacab South, Cabanatuan City, Nueva Ecija 🇵🇭 Note: \"This Car was served as the bridal car for the wedding of Raymond Nelson \"Rayson\" Avila Josue and Jelyn Domingo Paez on June 24, 2026, with preparations at The Harvest Hotel, the church ceremony at the Cabanatuan Cathedral (Saint Nicholas of Tolentine Cathedral Parish) and the reception at La Benue Center for Events.\"",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry 2.5 V HEV Hybrid 2023 (16).jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Toyota_Camry_2.5_V_HEV_Hybrid_2023_%2817%29.jpg/1920px-Toyota_Camry_2.5_V_HEV_Hybrid_2023_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_2.5_V_HEV_Hybrid_2023_(17).jpg",
+          "author": "Captainmorlypogi1959",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota Camry 2.5 V HEV Hybrid was displayed at Venzo Cars. Photo locationː Km. 109 Maharlika Highway, Barangay Sumacab South, Cabanatuan City, Nueva Ecija 🇵🇭 Note: \"This Car was served as the bridal car for the wedding of Raymond Nelson \"Rayson\" Avila Josue and Jelyn Domingo Paez on June 24, 2026, with preparations at The Harvest Hotel, the church ceremony at the Cabanatuan Cathedral (Saint Nicholas of Tolentine Cathedral Parish) and the reception at La Benue Center for Events.\"",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry 2.5 V HEV Hybrid 2023 (17).jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Caterpillar_Toyota_Camry_NASCAR_%282305083862%29.jpg/1920px-Caterpillar_Toyota_Camry_NASCAR_%282305083862%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caterpillar_Toyota_Camry_NASCAR_(2305083862).jpg",
+          "author": "NAParish from Oakland, CA",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "IMG_0188",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Caterpillar Toyota Camry NASCAR (2305083862).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/15-17_Toyota_Camry_SE.jpg/1920px-15-17_Toyota_Camry_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:15-17_Toyota_Camry_SE.jpg",
+          "author": "MercurySable99",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2015-2017 Toyota Camry SE photographed in New Castle, Pennsylvania. This particular one is a 2017 model and is my family's car. This generation of the Toyota Camry (XV50) was sold for the 2012-2017 model years, although it received a facelift for the 2015 model year.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "15-17 Toyota Camry SE.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Red_Bull_Toyota_Camry_Nascar_%2848190789391%29.jpg/1920px-Red_Bull_Toyota_Camry_Nascar_%2848190789391%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Bull_Toyota_Camry_Nascar_(48190789391).jpg",
+          "author": "Peter Wright from United Kingdom",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Red Bull Toyota Camry Nascar",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Red Bull Toyota Camry Nascar (48190789391).jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T19:52:20.137Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-camry-camry-2020-2020",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Toyota_Camry_Richmond_Raceway_Pace_Car_2019.jpg/1920px-Toyota_Camry_Richmond_Raceway_Pace_Car_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_Richmond_Raceway_Pace_Car_2019.jpg",
+          "author": "U.S. Army",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Toyota Camry",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry Richmond Raceway Pace Car 2019.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Toyota_08_%2823846378773%29.jpg/1920px-Toyota_08_%2823846378773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_08_(23846378773).jpg",
+          "author": "GabboT",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Daytona 500 Camry Pace Car",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 08 (23846378773).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/IACA_2018_at_the_Charlotte_Motor_Speedway_%2841098624505%29.jpg/1920px-IACA_2018_at_the_Charlotte_Motor_Speedway_%2841098624505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IACA_2018_at_the_Charlotte_Motor_Speedway_(41098624505).jpg",
+          "author": "Joe Ross from Lansing, Michigan",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Attendees at the 41st annual International Association of Commercial Administrators (IACA) conference participated in an evening event at the Charlotte Motor Speedway in Concord, North Carolina. Rides around the track in Toyota Camry pace cars were available. This photo is of some of the happy riders. A fine evening in May, 2018",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "IACA 2018 at the Charlotte Motor Speedway (41098624505).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IACA_2018_at_the_Charlotte_Motor_Speedway_%2828127112948%29.jpg/1920px-IACA_2018_at_the_Charlotte_Motor_Speedway_%2828127112948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IACA_2018_at_the_Charlotte_Motor_Speedway_(28127112948).jpg",
+          "author": "Joe Ross from Lansing, Michigan",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Attendees at the 41st annual International Association of Commercial Administrators (IACA) conference participated in an evening event at the Charlotte Motor Speedway in Concord, North Carolina. Rides around the track in Toyota Camry pace cars were available. This photo is of some of the happy riders. A fine evening in May, 2018",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "IACA 2018 at the Charlotte Motor Speedway (28127112948).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Toyota_Camry1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry1.jpg",
+          "author": "Seun Akinola",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "A moving Toyota Camry Car captioned along Queens Hostel, University of Ibadan",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry1.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2013_Nascar_Sprint_Cup_Toyota_Camry_%2812763078035%29.jpg/1920px-2013_Nascar_Sprint_Cup_Toyota_Camry_%2812763078035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Nascar_Sprint_Cup_Toyota_Camry_(12763078035).jpg",
+          "author": "qJake from Aurora, IL, United States",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "2013 Nascar Sprint Cup Toyota Camry",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2013 Nascar Sprint Cup Toyota Camry (12763078035).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Toyota_Camry_Daytona_500_Pace_Car_%286313731697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_Daytona_500_Pace_Car_(6313731697).jpg",
+          "author": "Moto \"Club4AG\" Miwa",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Toyota Camry Daytona 500 Pace Car",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry Daytona 500 Pace Car (6313731697).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cars_stopped_on_S_Burnham_Ave.jpg/1920px-Cars_stopped_on_S_Burnham_Ave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cars_stopped_on_S_Burnham_Ave.jpg",
+          "author": "Noah Wulf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "A silver 2013 Toyota Camry XLE and an unknown sedan stopped at the intersection of South Burnham Avenue and East Vegas Valley Drive, Winchester, Nevada.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Cars stopped on S Burnham Ave.jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T19:52:21.193Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-camry-camry-2019-2019",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Toyota_Camry_Richmond_Raceway_Pace_Car_2019.jpg/1920px-Toyota_Camry_Richmond_Raceway_Pace_Car_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_Richmond_Raceway_Pace_Car_2019.jpg",
+          "author": "U.S. Army",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Toyota Camry",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry Richmond Raceway Pace Car 2019.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Toyota_Vios_%28XP150%2C_facelift%29_%26_Toyota_Camry_2.5_V_%28XP70%29_%28Parked%29_in_Taman_Wijaya_IX%2C_Kebayoran_Baru%2C_South_Jakarta%2C_JKT.jpg/1920px-Toyota_Vios_%28XP150%2C_facelift%29_%26_Toyota_Camry_2.5_V_%28XP70%29_%28Parked%29_in_Taman_Wijaya_IX%2C_Kebayoran_Baru%2C_South_Jakarta%2C_JKT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Vios_(XP150,_facelift)_%26_Toyota_Camry_2.5_V_(XP70)_(Parked)_in_Taman_Wijaya_IX,_Kebayoran_Baru,_South_Jakarta,_JKT.jpg",
+          "author": "Firzafp",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota Vios (XP150, facelift) & 2019 Toyota Camry is parked in Taman Wijaya IX",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Vios (XP150, facelift) & Toyota Camry 2.5 V (XP70) (Parked) in Taman Wijaya IX, Kebayoran Baru, South Jakarta, JKT.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1997_Toyota_Camry_%2845999345665%29.jpg/1920px-1997_Toyota_Camry_%2845999345665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Camry_(45999345665).jpg",
+          "author": "Matthew Paul Argall from Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Camera used: Kodak Brownie 127 Film used: ReraChrome 100 Taken in 2019, but looks like an old photo because of the use of slide film in a 60-year-old camera. For those who found this photo via the car groups, yes, they still make slide film! Car spotted in Olinda, Victoria, Australia.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "1997 Toyota Camry (45999345665).jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bangladesh_Army_Toyota_Camry_XV40_staff_car_%2827923240034%29.jpg/1920px-Bangladesh_Army_Toyota_Camry_XV40_staff_car_%2827923240034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_Toyota_Camry_XV40_staff_car_(27923240034).jpg",
+          "author": "Shadman Samee from Dhaka, Bangladesh",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Dhaka Cantt 2016: Still need to get a proper side shot of this one!",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Bangladesh Army Toyota Camry XV40 staff car (27923240034).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bangladesh_Army_Toyota_Camry_%28XV50%29_staff-car._%2845022638361%29.jpg/1920px-Bangladesh_Army_Toyota_Camry_%28XV50%29_staff-car._%2845022638361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_Toyota_Camry_(XV50)_staff-car._(45022638361).jpg",
+          "author": "Shadman Samee from Dhaka, Bangladesh",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Airport Rd 2018: Took me sometime to get a shot of one of these, I wonder when I will be able to take a decent shot of the Army's recently inducted BMW 730Lis.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Bangladesh Army Toyota Camry (XV50) staff-car. (45022638361).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/My_Ex_Cars_-_1986_Toyota_Camry_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Ex_Cars_-_1986_Toyota_Camry_-_Flickr_-_dave_7.jpg",
+          "author": "dave_7 from Canada",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "An old picture of the 1986 Toyota Camry I owned very, very briefly.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "My Ex Cars - 1986 Toyota Camry - Flickr - dave 7.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Toyota_Camry_Hybrid_in_Penang%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_Hybrid_in_Penang,_Malaysia_(1).jpg",
+          "author": "Bindydad123",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "A car.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry Hybrid in Penang, Malaysia (1).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Toyota_Camry_in_Penang%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_in_Penang,_Malaysia_(1).jpg",
+          "author": "Bindydad123",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "A car.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry in Penang, Malaysia (1).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Red_Bull_Toyota_Camry_Nascar_%2848190789391%29.jpg/1920px-Red_Bull_Toyota_Camry_Nascar_%2848190789391%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Bull_Toyota_Camry_Nascar_(48190789391).jpg",
+          "author": "Peter Wright from United Kingdom",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Red Bull Toyota Camry Nascar",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Red Bull Toyota Camry Nascar (48190789391).jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T19:52:23.186Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-camry-camry-2014-2014",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Toyota_Camry_XV30_facelift_China_2014-04-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_XV30_facelift_China_2014-04-25.jpg",
+          "author": "Navigator84",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota Camry XV30 facelift photographed at the Beijing Used Car Trade Market, Beijing , China.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry XV30 facelift China 2014-04-25.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Brian_Vickers_55_Toyota_Camry.jpg/1920px-Brian_Vickers_55_Toyota_Camry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brian_Vickers_55_Toyota_Camry.jpg",
+          "author": "GabboT",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Brian Vickers' Toyota Camry during 2014 North American International Auto Show at Detroit, Michigan.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Brian Vickers 55 Toyota Camry.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Matt_Kenseth_20_Toyota_Camry.jpg/1920px-Matt_Kenseth_20_Toyota_Camry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matt_Kenseth_20_Toyota_Camry.jpg",
+          "author": "GabboT",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Matt Kenseth's Toyota Camry during 2014 North American International Auto Show at Detroit, Michigan.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Matt Kenseth 20 Toyota Camry.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Toyota_Camry_XV40_facelift_China_2014-04-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_XV40_facelift_China_2014-04-30.jpg",
+          "author": "Navigator84",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota Camry XV40 facelift photographed in a second-hand car market in Shanghai , China.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry XV40 facelift China 2014-04-30.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2014_Toyota_Camry_%28ASV50R%29_Altise_sedan%2C_NSW_Police_Force_%2817304778654%29.jpg/1920px-2014_Toyota_Camry_%28ASV50R%29_Altise_sedan%2C_NSW_Police_Force_%2817304778654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Toyota_Camry_(ASV50R)_Altise_sedan,_NSW_Police_Force_(17304778654).jpg",
+          "author": "Jeremy from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2014 Toyota Camry (ASV50R) Altise sedan, NSW Police Force. Photographed in New South Wales, Australia.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2014 Toyota Camry (ASV50R) Altise sedan, NSW Police Force (17304778654).jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Toyota_Camry_XV50_TRV6.jpg/1920px-Toyota_Camry_XV50_TRV6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_XV50_TRV6.jpg",
+          "author": "Diego HC",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Unidad Toyota Camry estrenada en el año 2017 para la categoría argentina de automovilismo de velocidad Top Race V6",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota Camry XV50 TRV6.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/15-17_Toyota_Camry_SE.jpg/1920px-15-17_Toyota_Camry_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:15-17_Toyota_Camry_SE.jpg",
+          "author": "MercurySable99",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2015-2017 Toyota Camry SE photographed in New Castle, Pennsylvania. This particular one is a 2017 model and is my family's car. This generation of the Toyota Camry (XV50) was sold for the 2012-2017 model years, although it received a facelift for the 2015 model year.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "15-17 Toyota Camry SE.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/FOREIGN_Used_2014_Toyota_Camry_SE_with_Apply_CarPlay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FOREIGN_Used_2014_Toyota_Camry_SE_with_Apply_CarPlay.jpg",
+          "author": "Avm motors Abuja",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "FOREIGN🇺🇸 Used 2014 Toyota Camry SE | Apply CarPlay | reverse camera | Oct, 2026 Duty | Price: ₦10,800,000 Last | 📞+2347038970765",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "FOREIGN Used 2014 Toyota Camry SE with Apply CarPlay.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/13_Ernie_Francis_Jr_2017_Johnsonville_180.jpg/1920px-13_Ernie_Francis_Jr_2017_Johnsonville_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:13_Ernie_Francis_Jr_2017_Johnsonville_180.jpg",
+          "author": "Royalbroil",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The Toyota Camry of Ernie Francis Jr at the NASCAR Xfinity Series Johnsonville 180.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "13 Ernie Francis Jr 2017 Johnsonville 180.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/14_JJ_Yeley_2017_Johnsonville_180.jpg/1920px-14_JJ_Yeley_2017_Johnsonville_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:14_JJ_Yeley_2017_Johnsonville_180.jpg",
+          "author": "Royalbroil",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The Toyota Camry of JJ Yeley at the NASCAR Xfinity Series Johnsonville 180.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "14 JJ Yeley 2017 Johnsonville 180.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/20_James_Davison_2017_Johnsonville_180.jpg/1920px-20_James_Davison_2017_Johnsonville_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20_James_Davison_2017_Johnsonville_180.jpg",
+          "author": "Royalbroil",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The Toyota Camry of James Davison at the NASCAR Xfinity Series Johnsonville 180.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "20 James Davison 2017 Johnsonville 180.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/19_Matt_Tifft_2017_Johnsonville_180.jpg/1920px-19_Matt_Tifft_2017_Johnsonville_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:19_Matt_Tifft_2017_Johnsonville_180.jpg",
+          "author": "Royalbroil",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "The Toyota Camry of Matt Tifft at the NASCAR Xfinity Series Johnsonville 180.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "19 Matt Tifft 2017 Johnsonville 180.jpg",
+          "matchConfidence": "generation-marker"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T19:52:25.141Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-camry-camry-2009-2009",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.734Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-camry-camry-2007-2007",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.757Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-camry-camry-2004-2004",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.768Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-camry-camry-1997-1997",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.780Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-camry-camry-1987-1987",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.789Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-camry-camry-1983-1983",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.798Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2022-2022",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.808Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2020-2020",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.819Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2019-2019",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.827Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2016-2016",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.836Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2013-2013",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.845Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2010-2010",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.854Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2007-2007",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.867Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2004-2004",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.875Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2002-2002",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.884Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-2000-2000",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.894Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-1997-1997",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.906Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-sedan-1992-1992",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.915Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-touring-2018-2018",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.924Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-2014-2014",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.933Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-corolla-3-doors-1987-1987",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.947Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avalon-avalon-2019-2019",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.958Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avalon-avalon-2018-2018",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.967Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avalon-avalon-2015-2015",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.977Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avalon-avalon-2012-2012",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.987Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avalon-avalon-2005-2005",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:26.998Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-celica-celica-2002-2002",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.007Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-celica-celica-1999-1999",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.016Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-celica-celica-1994-1994",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.026Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-celica-celica-1990-1990",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.035Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-celica-celica-convertible-1995-1995",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.044Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-celica-celica-convertible-1991-1991",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.054Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-4runner-4runner-2024-2024",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.063Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-4runner-4runner-2013-2013",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.074Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-4runner-4runner-2009-2009",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T19:52:27.085Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
     }
   ]
 }
