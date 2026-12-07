@@ -9,6 +9,7 @@ on:
       - "scripts/test-vehiclesdb-import.mjs"
       - "scripts/sync-open-vehicle-data.mjs"
       - "scripts/test-open-vehicle-data.mjs"
+      - "scripts/enrich-generation-images.mjs"
       - ".github/workflows/nhtsa-catalog-sync.yml"
       - "package.json"
   schedule:
@@ -74,20 +75,27 @@ jobs:
           else
             node scripts/sync-open-vehicle-data.mjs
           fi
+      - name: Find licensed generation photos on Wikimedia Commons
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            npm run test:images
+          else
+            npm run enrich:images
+          fi
       - name: Validate catalog
         if: inputs.dry_run != 'true'
         run: npm run validate:data
       - name: Commit catalog updates
         if: inputs.dry_run != 'true'
         run: |
-          if git diff --quiet -- data/catalog.seed.json; then
+          if git diff --quiet -- data/catalog.seed.json data/catalog.enrichment.json; then
             echo "No catalog changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/catalog.seed.json
-          git commit -m "chore(catalog): sync global vehicle makes and models"
+          git add data/catalog.seed.json data/catalog.enrichment.json
+          git commit -m "chore(catalog): sync vehicle data and licensed generation photos"
 
           # Rebase on the latest main in case another safe catalog update landed
           # while the scheduled sync was running, then retry transient push races.
