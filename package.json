@@ -17,7 +17,9 @@
     "sync:vehiclesdb": "node scripts/sync-vehiclesdb-catalog.mjs",
     "test:vehiclesdb": "node scripts/test-vehiclesdb-import.mjs",
     "update:news": "node scripts/update-news-feed.mjs",
-    "update:videos": "node scripts/update-video-feed.mjs"
+    "update:videos": "node scripts/update-video-feed.mjs",
+    "sync:open-data": "node scripts/sync-open-vehicle-data.mjs",
+    "test:open-data": "node --test scripts/test-open-vehicle-data.mjs"
   },
   "dependencies": {
     "pg": "^8.16.3"
