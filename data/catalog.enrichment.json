@@ -1561,6 +1561,894 @@
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
       "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-4runner-4runner-2003-2003",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Toyota_4Runner_P4250812.jpg/1920px-Toyota_4Runner_P4250812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_P4250812.jpg",
+          "author": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota 4Runner in Bakersfield",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner P4250812.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Toyota_4Runner_SR5_2015_%2826424942039%29.jpg/1920px-Toyota_4Runner_SR5_2015_%2826424942039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_SR5_2015_(26424942039).jpg",
+          "author": "RL GNZLZ from Chile",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Toyota 4Runner SR5 2015",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner SR5 2015 (26424942039).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Toyota_4Runner_07-28-2019.jpg/1920px-Toyota_4Runner_07-28-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_07-28-2019.jpg",
+          "author": "SsmIntrigue",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "1996-1998 Toyota 4Runner photographed in Sault Ste. Marie, Ontario, Canada",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner 07-28-2019.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Toyota_4Runner_07-28-2019_2.jpg/1920px-Toyota_4Runner_07-28-2019_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_07-28-2019_2.jpg",
+          "author": "SsmIntrigue",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "1996-1998 Toyota 4Runner photographed in Sault Ste. Marie, Ontario, Canada",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner 07-28-2019 2.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/JBA_Motors_Toyota_4Runner_SR5_in_Hangzhou.jpg/1920px-JBA_Motors_Toyota_4Runner_SR5_in_Hangzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JBA_Motors_Toyota_4Runner_SR5_in_Hangzhou.jpg",
+          "author": "GZrex",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "JBA Motors Toyota 4Runner SR5 in Hangzhou",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "JBA Motors Toyota 4Runner SR5 in Hangzhou.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2022_Toyota_4Runner_TRD_Pro.jpg/1920px-2022_Toyota_4Runner_TRD_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_4Runner_TRD_Pro.jpg",
+          "author": "UltraTech66",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2022 Toyota 4Runner TRD Pro in Lime Rush. Featured in 2022 Chicago Auto Show",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2022 Toyota 4Runner TRD Pro.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Toyota_4Runner_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_2021.jpg",
+          "author": "Roy Cohutta",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Toyota 4Runner",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner 2021.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Toyota_4Runner_Sport_Edition_4WD.jpg/1920px-Toyota_4Runner_Sport_Edition_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_Sport_Edition_4WD.jpg",
+          "author": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Place: Zeeheldenkwartier, Den Haag BN-kenteken: Foreign personnel of embassies",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner Sport Edition 4WD.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Toyota_4Runner_%28N210%29_1X7A0418.jpg/1920px-Toyota_4Runner_%28N210%29_1X7A0418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_(N210)_1X7A0418.jpg",
+          "author": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota 4Runner (N210) in Stuttgart-Vaihingen",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner (N210) 1X7A0418.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/TOYOTA_4RUNNER_%28N280%29_%26_HONDA_ACCORD_%28CR1-CR3%2C_CR6-CR7%2C_CT1-CT2%29_China.jpg/1920px-TOYOTA_4RUNNER_%28N280%29_%26_HONDA_ACCORD_%28CR1-CR3%2C_CR6-CR7%2C_CT1-CT2%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_4RUNNER_(N280)_%26_HONDA_ACCORD_(CR1-CR3,_CR6-CR7,_CT1-CT2)_China.jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA 4RUNNER (N280) & HONDA ACCORD (CR1-CR3, CR6-CR7, CT1-CT2) China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA 4RUNNER (N280) & HONDA ACCORD (CR1-CR3, CR6-CR7, CT1-CT2) China.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2001_Toyota_4Runner_SR5_4WD%2C_front_left%2C_08-24-2022.jpg/1920px-2001_Toyota_4Runner_SR5_4WD%2C_front_left%2C_08-24-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_4Runner_SR5_4WD,_front_left,_08-24-2022.jpg",
+          "author": "MercurySable99",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2001 Toyota 4Runner SR5 4WD photographed in New Castle, Pennsylvania. Finished in Thunder Cloud Metallic. The background was extremely cluttered so I did my best to blur it.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2001 Toyota 4Runner SR5 4WD, front left, 08-24-2022.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/TOYOTA_4RUNNER_%28N280%29_China.jpg/1920px-TOYOTA_4RUNNER_%28N280%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_4RUNNER_(N280)_China.jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA 4RUNNER (N280) China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA 4RUNNER (N280) China.jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T20:00:36.865Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-4runner-4runner-1990-1990",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/30_Most_Reliable_and_Durable_Cars_and_Trucks_of_1984.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:30_Most_Reliable_and_Durable_Cars_and_Trucks_of_1984.png",
+          "author": "JBleeker",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Bar Graph of the Reliability-Durability Grade Point Averages of the 30 (31 by Tie) Best Cars and Trucks of 1984. The bar graph depicts how much above average are the Reliability-Durability GPAs of 1984's 31 best autos. Computations To compute the reliability-durability grade point average of the Model Year 1984 cars, Consumer Reports' reliability ratings for the age ranges 4-to-5 years and 5-to-6 years are used. The April 1989 and 1990 issues of Consumer Reports are the sources of CR's reliability ratings. CR's ratings are converted to numerical values following the standard academic pattern: a grade point of 4.0 (an A) is accorded a rating of Much Better Than Average, a 3.0 (a B) is accorded a rating of Better Than Average, a 2.0 (a C) is accorded a rating of Average, a 1.0 (a D) is accorded a rating of Below Average, and a 0 (an F) is accorded a rating of Much Below Average. Then, for each age range, the grade point of CR's overall reliability rating is weighted 2/3 and the average of the grade points of the category ratings is weighted 1/3. Finally, the average for the two age ranges is taken. The BMW 528e, 533i, the Toyota 4Runner, the Isuzu Pickup 2wd, the Toyota Land Cruiser, and the Toyota Tercel Wagon 2wd offered only one age range of data. For more discussion regarding these automobiles and this particular auto quality measure, see http://CarsOnInfo.net/10MostReliableAndDurableCarsOfModelYear1984.aspx or http://www.CarQualityInfo.net/reliability-durability-gpas/10-best-cars-of-model-year-1984 . For more auto quality information generally, see author's sites: http://CarsOnInfo.net and http://www.AutoOnInfo.net and http://www.CarQualityInfo.net",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "30 Most Reliable and Durable Cars and Trucks of 1984.png",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Toyota_4Runner_%28N120%29_3.0_V6_1990.jpg/1920px-Toyota_4Runner_%28N120%29_3.0_V6_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_(N120)_3.0_V6_1990.jpg",
+          "author": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "1990 Toyota 4Runner (N120) 3.0 V6 parked along Dr. A. Santos Avenue , Brgy. San Isidro , Parañaque City , Metro Manila , Philippines",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner (N120) 3.0 V6 1990.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Toyota_4Runner_P4250812.jpg/1920px-Toyota_4Runner_P4250812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_P4250812.jpg",
+          "author": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota 4Runner in Bakersfield",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner P4250812.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Toyota_4Runner_SR5_2015_%2826424942039%29.jpg/1920px-Toyota_4Runner_SR5_2015_%2826424942039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_SR5_2015_(26424942039).jpg",
+          "author": "RL GNZLZ from Chile",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Toyota 4Runner SR5 2015",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner SR5 2015 (26424942039).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Toyota_4Runner_07-28-2019.jpg/1920px-Toyota_4Runner_07-28-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_07-28-2019.jpg",
+          "author": "SsmIntrigue",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "1996-1998 Toyota 4Runner photographed in Sault Ste. Marie, Ontario, Canada",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner 07-28-2019.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Toyota_4Runner_07-28-2019_2.jpg/1920px-Toyota_4Runner_07-28-2019_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_07-28-2019_2.jpg",
+          "author": "SsmIntrigue",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "1996-1998 Toyota 4Runner photographed in Sault Ste. Marie, Ontario, Canada",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner 07-28-2019 2.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/JBA_Motors_Toyota_4Runner_SR5_in_Hangzhou.jpg/1920px-JBA_Motors_Toyota_4Runner_SR5_in_Hangzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JBA_Motors_Toyota_4Runner_SR5_in_Hangzhou.jpg",
+          "author": "GZrex",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "JBA Motors Toyota 4Runner SR5 in Hangzhou",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "JBA Motors Toyota 4Runner SR5 in Hangzhou.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2022_Toyota_4Runner_TRD_Pro.jpg/1920px-2022_Toyota_4Runner_TRD_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_4Runner_TRD_Pro.jpg",
+          "author": "UltraTech66",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2022 Toyota 4Runner TRD Pro in Lime Rush. Featured in 2022 Chicago Auto Show",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "2022 Toyota 4Runner TRD Pro.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Toyota_4Runner_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_2021.jpg",
+          "author": "Roy Cohutta",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Toyota 4Runner",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner 2021.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Toyota_4Runner_Sport_Edition_4WD.jpg/1920px-Toyota_4Runner_Sport_Edition_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_Sport_Edition_4WD.jpg",
+          "author": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Place: Zeeheldenkwartier, Den Haag BN-kenteken: Foreign personnel of embassies",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner Sport Edition 4WD.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Toyota_4Runner_%28N210%29_1X7A0418.jpg/1920px-Toyota_4Runner_%28N210%29_1X7A0418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_4Runner_(N210)_1X7A0418.jpg",
+          "author": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota 4Runner (N210) in Stuttgart-Vaihingen",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota 4Runner (N210) 1X7A0418.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/TOYOTA_4RUNNER_%28N280%29_%26_HONDA_ACCORD_%28CR1-CR3%2C_CR6-CR7%2C_CT1-CT2%29_China.jpg/1920px-TOYOTA_4RUNNER_%28N280%29_%26_HONDA_ACCORD_%28CR1-CR3%2C_CR6-CR7%2C_CT1-CT2%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_4RUNNER_(N280)_%26_HONDA_ACCORD_(CR1-CR3,_CR6-CR7,_CT1-CT2)_China.jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA 4RUNNER (N280) & HONDA ACCORD (CR1-CR3, CR6-CR7, CT1-CT2) China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA 4RUNNER (N280) & HONDA ACCORD (CR1-CR3, CR6-CR7, CT1-CT2) China.jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T20:00:38.934Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-fj-cruiser-fj-cruiser-2011-2011",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Toyota_FJ_Cruiser_4.5_V6_2016_on_display.jpg/1920px-Toyota_FJ_Cruiser_4.5_V6_2016_on_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_4.5_V6_2016_on_display.jpg",
+          "author": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "A customized 2016 Toyota FJ Cruiser 4.5 V6 displayed and photographed at the Hot Wheels Legends Tour at the Main Mall Atrium of the SM Mall of Asia in Pasay City , Metro Manila , Philippines",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser 4.5 V6 2016 on display.jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Toyota_FJ40_Cruiser_-_NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ40_Cruiser_-_NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars.jpg",
+          "author": "NRMA Motoring and Services from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Retro FJ loving in the seventies.... NRMA Drivers Seat. You can check out the full review of the FJ Cruiser here; www.mynrma.com.au/motoring/reviews/car-reviews/toyota/toy...",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ40 Cruiser - NRMA Drivers Seat - Flickr - NRMA New Cars.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Toyota_FJ40_Cruiser_-_NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ40_Cruiser_-_NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars_(1).jpg",
+          "author": "NRMA Motoring and Services from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "The car that inspired the new FJ, a restored FJ40. You can check out the full review of the FJ Cruiser here; www.mynrma.com.au/motoring/reviews/car-reviews/toyota/toy... NRMA Drivers Seat",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ40 Cruiser - NRMA Drivers Seat - Flickr - NRMA New Cars (1).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Toyota_FJ40_Cruiser_-_NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ40_Cruiser_-_NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars_(2).jpg",
+          "author": "NRMA Motoring and Services from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Under the bonnet sits a 4-litre petrol engine no diesel on the horizon. You can check out the full review of the FJ Cruiser here; www.mynrma.com.au/motoring/reviews/car-reviews/toyota/toy... NRMA Drivers Seat",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ40 Cruiser - NRMA Drivers Seat - Flickr - NRMA New Cars (2).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Toyota_FJ_Cruiser_%2815292355805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_(15292355805).jpg",
+          "author": "Jeremy from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Toyota FJ Cruiser",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser (15292355805).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Toyota_FJ_CRUISER_%22Color_Package%22_4WD_%28GSJ15W%29_front.JPG/1920px-Toyota_FJ_CRUISER_%22Color_Package%22_4WD_%28GSJ15W%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_CRUISER_%22Color_Package%22_4WD_(GSJ15W)_front.JPG",
+          "author": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "GSJ15W型トヨタ・FJクルーザー\"カラーパッケージ\"4WDをフロントから撮影。",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ CRUISER \"Color Package\" 4WD (GSJ15W) front.JPG",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Toyota_FJ_Cruiser_4x4_V6.jpg/1920px-Toyota_FJ_Cruiser_4x4_V6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_4x4_V6.jpg",
+          "author": "Captainmorlypogi1959",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser 4x4 V6 at Toyota Cabanatuan City, Inc. Photoshoot location at Km. 118 Maharlika Highway, Barangay Daan Sarile, Cabanatuan City, Nueva Ecija 🇵🇭",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser 4x4 V6.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Toyota_FJ_Cruiser_4x4_V6_%28showroom_display%29.jpg/1920px-Toyota_FJ_Cruiser_4x4_V6_%28showroom_display%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_4x4_V6_(showroom_display).jpg",
+          "author": "Captainmorlypogi1959",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser 4x4 V6 was displayed at Toyota Cabanatuan City, Inc. Photoshoot location at Km. 118 Maharlika Highway, Barangay Daan Sarile, Cabanatuan City, Nueva Ecija 🇵🇭",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser 4x4 V6 (showroom display).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Toyota_FJ_Cruiser_Sanming_01_2021-03-26.jpg/1920px-Toyota_FJ_Cruiser_Sanming_01_2021-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_Sanming_01_2021-03-26.jpg",
+          "author": "JamesYoung8167",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser photographed in Sanming , Fujian province, China.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser Sanming 01 2021-03-26.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Urban_Camo_Wrapped_Toyota_FJ_Cruiser_at_Canyon_Ridge.jpg/1920px-Urban_Camo_Wrapped_Toyota_FJ_Cruiser_at_Canyon_Ridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urban_Camo_Wrapped_Toyota_FJ_Cruiser_at_Canyon_Ridge.jpg",
+          "author": "Noah Wulf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "An urban camouflage-wrapped Toyota FJ Cruiser parked at Canyon Ridge Christian Church. It is advertising Wrap City Las Vegas.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Urban Camo Wrapped Toyota FJ Cruiser at Canyon Ridge.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/TOYOTA_FJ_CRUISER_China.jpg/1920px-TOYOTA_FJ_CRUISER_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_FJ_CRUISER_China.jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA FJ CRUISER China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA FJ CRUISER China.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/TOYOTA_FJ_CRUISER_China_%282%29.jpg/1920px-TOYOTA_FJ_CRUISER_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_FJ_CRUISER_China_(2).jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA FJ CRUISER China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA FJ CRUISER China (2).jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T20:00:42.008Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-fj-cruiser-fj-cruiser-2006-2006",
+      "researchStatus": "partially-sourced",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Toyota_FJ_Cruiser_%287997500927%29.jpg/1920px-Toyota_FJ_Cruiser_%287997500927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_(7997500927).jpg",
+          "author": "Tobias Nordhausen from Sondershausen, Deutschland",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "Der Toyota FJ Cruiser ist ein SUV, den Toyota als Konzeptfahrzeug auf der Chicago Auto Show 2003 vorstellte und als serienreifes Fahrzeug auf der folgenden North American International Auto Show. Seit Anfang 2006 wird er als 2007er-Modell hergestellt. Sein Design erinnert an den FJ40 aus den 1960er-Jahren – besonders die Frontansicht und die rückwärtige Panoramascheibe. Der FJ Cruiser basiert auf dem Land Cruiser Prado und war ursprünglich nicht für die Serienproduktion vorgesehen, aber auf Grund des großen Publikumsinteresses auf der North American International Auto Show ließ man die Serie Anfang 2006 anlaufen. Alle 2006 gebauten FJ Cruiser wurden bei Hino Motors in Hamura in Japan gebaut. Seit 2007 läuft der FJ Cruiser auch in der Volksrepublik China vom Band und wird dort unter dem Namen Guangzhou-Toyota FJ Cruiser produziert. The Toyota FJ Cruiser is a retro style SUV with styling and off road performance reminiscent of the original Toyota FJ40 Land Cruisers. Introduced as a concept car at the February 2003 Chicago Auto Show, the FJ Cruiser was approved for production after positive consumer response and debuted at the January 2005 North American International Auto Show in final production form. The FJ cruiser is built by Toyota subsidiary Hino Motors in Hamura, Japan since 2006 and shares many structural underpinnings from the Toyota Land Cruiser Prado.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser (7997500927).jpg",
+          "matchConfidence": "generation-marker"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Toyota_FJ_CRUISER_%22Color_Package%22_4WD_%28GSJ15W%29_front.JPG/1920px-Toyota_FJ_CRUISER_%22Color_Package%22_4WD_%28GSJ15W%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_CRUISER_%22Color_Package%22_4WD_(GSJ15W)_front.JPG",
+          "author": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "GSJ15W型トヨタ・FJクルーザー\"カラーパッケージ\"4WDをフロントから撮影。",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ CRUISER \"Color Package\" 4WD (GSJ15W) front.JPG",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Toyota_FJ_Cruiser_4x4_V6.jpg/1920px-Toyota_FJ_Cruiser_4x4_V6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_4x4_V6.jpg",
+          "author": "Captainmorlypogi1959",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser 4x4 V6 at Toyota Cabanatuan City, Inc. Photoshoot location at Km. 118 Maharlika Highway, Barangay Daan Sarile, Cabanatuan City, Nueva Ecija 🇵🇭",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser 4x4 V6.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Toyota_FJ_Cruiser_4x4_V6_%28showroom_display%29.jpg/1920px-Toyota_FJ_Cruiser_4x4_V6_%28showroom_display%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_4x4_V6_(showroom_display).jpg",
+          "author": "Captainmorlypogi1959",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser 4x4 V6 was displayed at Toyota Cabanatuan City, Inc. Photoshoot location at Km. 118 Maharlika Highway, Barangay Daan Sarile, Cabanatuan City, Nueva Ecija 🇵🇭",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser 4x4 V6 (showroom display).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Toyota_FJ_Cruiser_Sanming_01_2021-03-26.jpg/1920px-Toyota_FJ_Cruiser_Sanming_01_2021-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_Sanming_01_2021-03-26.jpg",
+          "author": "JamesYoung8167",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser photographed in Sanming , Fujian province, China.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser Sanming 01 2021-03-26.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Urban_Camo_Wrapped_Toyota_FJ_Cruiser_at_Canyon_Ridge.jpg/1920px-Urban_Camo_Wrapped_Toyota_FJ_Cruiser_at_Canyon_Ridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urban_Camo_Wrapped_Toyota_FJ_Cruiser_at_Canyon_Ridge.jpg",
+          "author": "Noah Wulf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "An urban camouflage-wrapped Toyota FJ Cruiser parked at Canyon Ridge Christian Church. It is advertising Wrap City Las Vegas.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Urban Camo Wrapped Toyota FJ Cruiser at Canyon Ridge.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/TOYOTA_FJ_CRUISER_China.jpg/1920px-TOYOTA_FJ_CRUISER_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_FJ_CRUISER_China.jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA FJ CRUISER China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA FJ CRUISER China.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/TOYOTA_FJ_CRUISER_China_%282%29.jpg/1920px-TOYOTA_FJ_CRUISER_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_FJ_CRUISER_China_(2).jpg",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "TOYOTA FJ CRUISER China",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "TOYOTA FJ CRUISER China (2).jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toyota_FJ_Cruiser_1X7A0304.jpg/1920px-Toyota_FJ_Cruiser_1X7A0304.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_1X7A0304.jpg",
+          "author": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota_FJ_Cruiser in Stuttgart-Vaihingen",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser 1X7A0304.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Black_and_White_Toyota_FJ_Cruiser_on_W_Ann_Rd.jpg/1920px-Black_and_White_Toyota_FJ_Cruiser_on_W_Ann_Rd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_and_White_Toyota_FJ_Cruiser_on_W_Ann_Rd.jpg",
+          "author": "Noah Wulf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "A black and white Toyota FJ Cruiser driving in the northbound lanes of North Jones Boulevard, Las Vegas, Nevada.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Black and White Toyota FJ Cruiser on W Ann Rd.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Toyota_FJ_Cruiser_Xiamen_01_2022-07-13.jpg/1920px-Toyota_FJ_Cruiser_Xiamen_01_2022-07-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_Xiamen_01_2022-07-13.jpg",
+          "author": "JamesYoung8167",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Toyota FJ Cruiser photographed in Xiamen , Fujian province, China.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser Xiamen 01 2022-07-13.jpg",
+          "matchConfidence": "make-model"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Toyota_FJ_Cruiser_Sanming_02_2021-03-26.jpg/1920px-Toyota_FJ_Cruiser_Sanming_02_2021-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_Sanming_02_2021-03-26.jpg",
+          "author": "James Young",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Toyota FJ Cruiser photographed in Sanming , Fujian province, China.",
+          "sourceLabel": "Wikimedia Commons; автор и лицензия указаны в карточке файла",
+          "title": "Toyota FJ Cruiser Sanming 02 2021-03-26.jpg",
+          "matchConfidence": "make-model"
+        }
+      ],
+      "lastImageSearchAt": "2026-12-07T20:00:43.978Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "images-found"
+    },
+    {
+      "id": "toyota-c-hr-c-hr-2025-2025",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:43.984Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-c-hr-c-hr-2023-2023",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:43.998Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-c-hr-c-hr-2019-2019",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.005Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-c-hr-c-hr-2016-2016",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.010Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-gr86-gr-86-2021-2021",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.017Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-crown-crown-estate-2025-2025",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.023Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-crown-crown-2024-2024",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.032Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-crown-crown-1979-1979",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.038Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-gr-corolla-gr-corolla-2025-2025",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.044Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-gr-corolla-gr-corolla-2022-2022",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.051Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-cross-corolla-cross-2025-2025",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.056Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-cross-corolla-cross-2022-2022",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.064Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-cross-corolla-cross-2020-2020",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.072Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-cross-corolla-cross-us-2023-2023",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.078Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-corolla-cross-corolla-cross-us-2021-2021",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.084Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-grand-highlander-grand-highlander-2025-2025",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.096Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-grand-highlander-grand-highlander-2023-2023",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.103Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-bz-bz-us-2026-2026",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.109Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-alphard-alphard-2002-2002",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.115Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-aqua-aqua-2021-2021",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.121Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-aurion-aurion-2012-2012",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.127Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-aurion-aurion-2006-2006",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.134Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-auris-auris-3-doors-2006-2006",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.139Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-auris-auris-5-doors-2018-2018",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.146Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-auris-auris-5-doors-2015-2015",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.153Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-auris-auris-5-doors-2013-2013",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.162Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-2015-2015",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.168Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-2011-2011",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.199Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-2009-2009",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.218Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-2006-2006",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.224Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-2003-2003",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.230Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-2000-2000",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.247Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-avensis-avensis-1997-1997",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.254Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-aygo-aygo-3-doors-2009-2009",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.260Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-aygo-aygo-3-doors-2005-2005",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.266Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+    },
+    {
+      "id": "toyota-aygo-aygo-5-doors-2018-2018",
+      "researchStatus": "partially-sourced",
+      "images": [],
+      "lastImageSearchAt": "2026-12-07T20:00:44.280Z",
+      "imageSearchAttempts": 1,
+      "imageSearchStatus": "error",
+      "lastImageSearchError": "Wikimedia Commons HTTP 429"
     }
   ]
 }
