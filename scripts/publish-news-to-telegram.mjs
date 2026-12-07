@@ -85,19 +85,13 @@ const stock = [
 ];
 function hashIndex(s, n) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % n; }
 async function imageFor(article, item) {
-  const urls = [];
-  if (article.image && /^https?:\/\//i.test(article.image)) urls.push(article.image);
-  urls.push(stock[hashIndex(item.url, stock.length)]);
-  for (const url of urls) {
-    try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(15000), headers: { "user-agent": "Mozilla/5.0" } });
-      if (!res.ok || !(res.headers.get("content-type") || "").startsWith("image/")) continue;
-      const bytes = Buffer.from(await res.arrayBuffer());
-      if (bytes.length < 10000 || bytes.length > 12000000) continue;
-      return await sharp(bytes).rotate().resize(1200, 800, { fit: "cover" }).jpeg({ quality: 86 }).toBuffer();
-    } catch (e) { console.warn("Image candidate failed:", e.message); }
-  }
-  throw new Error("No usable article or stock image; skipping instead of posting a broken card.");
+  // Use only curated Unsplash stock images: publisher images are not reused without an explicit licence.
+  const url = stock[hashIndex(item.url, stock.length)];
+  const res = await fetch(url, { signal: AbortSignal.timeout(15000), headers: { "user-agent": "Mozilla/5.0" } });
+  if (!res.ok || !(res.headers.get("content-type") || "").startsWith("image/")) throw new Error("Stock image unavailable");
+  const bytes = Buffer.from(await res.arrayBuffer());
+  if (bytes.length < 10000 || bytes.length > 12000000) throw new Error("Stock image size is invalid");
+  return await sharp(bytes).rotate().resize(1200, 800, { fit: "cover" }).jpeg({ quality: 86 }).toBuffer();
 }
 
 if (!candidates.length) {
