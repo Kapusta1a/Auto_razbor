@@ -12,6 +12,7 @@ on:
       - "scripts/enrich-generation-images.mjs"
       - ".github/workflows/nhtsa-catalog-sync.yml"
       - "package.json"
+      - "server.mjs"
   schedule:
     - cron: "17 */2 * * *"
   workflow_dispatch:
