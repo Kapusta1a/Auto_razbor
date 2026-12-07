@@ -65,13 +65,25 @@ async function inspect(item) {
   return { title, description, body: clean(body), image };
 }
 
+function isAutomotiveNews(title, articleText) {
+  const text = (title + " " + articleText).toLowerCase();
+  const titleLooksAutomotive = /автомобил|авто\\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|гибрид|двигател|мотор|трансмисси|коробк передач|шины|шинах|дилерск|автосалон|автопроизводител|автозавод|премьера.*модел|новая модел|новый модел|\\b(?:bmw|mercedes|benz|audi|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|volvo|skoda|ford|geely|chery|omoda|jaecoo|lada|ваз|газ|уaz|уаз|porsche|ferrari|lamborghini|renault|peugeot|citroen|subaru|mitsubishi|suzuki|byd|zeekr|li auto|nio|xpeng|tesla|skyline|r34)\\b/i.test(title);
+  const textLooksAutomotive = /автомобил|авто\\b|машин|кроссовер|седан|внедорожник|электрокар|электромобил|двигател|мотор|лошадин|крутящ|коробк передач|дилерск|автосалон|автопроизводител|\\b(?:bmw|mercedes|toyota|lexus|honda|nissan|mazda|kia|hyundai|volkswagen|skoda|ford|geely|chery|omoda|jaecoo|lada|porsche|tesla|skyline|r34)\\b/i.test(text);
+  return titleLooksAutomotive && textLooksAutomotive;
+}
+
 function editorial(article) {
-  const source = clean(article.description || article.body);
-  if (source.length < 65) return "";
+  const title = clean(article.title).toLowerCase();
+  const candidates = [article.body, article.description]
+    .map(clean)
+    .filter(s => s.length >= 65 && !/cookie|подпис|реклама|политик/i.test(s))
+    .filter(s => !s.toLowerCase().includes(title) && !title.includes(s.toLowerCase().slice(0, 80)));
+  const source = candidates.sort((a, b) => b.length - a.length)[0] || "";
+  if (!source || !isAutomotiveNews(article.title, source)) return "";
   const sentences = (source.match(/[^.!?]+[.!?]?/g) || [source])
-    .map(clean).filter(s => s.length > 25 && !/cookie|подпис|реклама/i.test(s));
-  const result = sentences.slice(0, 3).join(" ").slice(0, 460).trim();
-  return result.length >= 65 ? result : "";
+    .map(clean).filter(s => s.length > 25);
+  const result = sentences.slice(0, 2).join(" ").slice(0, 360).trim();
+  return result.length >= 55 ? result : "";
 }
 
 // Original editorial stock photographs; used if the article has no accessible lead image.
