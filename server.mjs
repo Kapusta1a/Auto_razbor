@@ -11,6 +11,8 @@ const PORT = Number(process.env.PORT || 3000);
 const BOT_TOKEN = process.env.BOT_TOKEN || "";
 const PUBLIC_URL = (process.env.RENDER_EXTERNAL_URL || "").replace(/\/$/, "");
 const WEBAPP_URL = process.env.WEBAPP_URL || PUBLIC_URL;
+// Keep private-channel invite links in Render environment variables, never in public source.
+const TELEGRAM_CHANNEL_URL = process.env.TELEGRAM_CHANNEL_URL || "";
 const WEBHOOK_SECRET = process.env.TELEGRAM_WEBHOOK_SECRET || "";
 const MAX_AGE = Number(process.env.INIT_DATA_MAX_AGE || 86400);
 const DATABASE_URL = process.env.DATABASE_URL || "";
@@ -433,14 +435,24 @@ async function handleWebhook(req, res) {
   const chatId = message?.chat?.id;
   const text = message?.text || "";
   if (chatId && /^\/start(?:\s|$)/.test(text)) {
-    const keyboard = WEBAPP_URL ? { inline_keyboard: [[{ text: "🚘 Открыть AUTO_RAZBOR", web_app: { url: WEBAPP_URL } }]] } : undefined;
+    const rows = [];
+    if (WEBAPP_URL) rows.push([{ text: "🚘 Открыть AUTO_RAZBOR", web_app: { url: WEBAPP_URL } }]);
+    if (TELEGRAM_CHANNEL_URL) rows.push([{ text: "📢 Наш Telegram-канал", url: TELEGRAM_CHANNEL_URL }]);
+    const keyboard = rows.length ? { inline_keyboard: rows } : undefined;
     await telegram("sendMessage", {
       chat_id: chatId,
-      text: "Добро пожаловать в AUTO_RAZBOR! Автомобильная энциклопедия: марки, модели, поколения и характеристики.",
+      text: "Добро пожаловать в AUTO_RAZBOR! 🚘\\n\\nЗдесь ты найдёшь марки, модели, поколения, характеристики и экспертные разборы автомобилей. Подписывайся на наш канал, чтобы не пропускать автомобильные новости!",
       ...(keyboard ? { reply_markup: keyboard } : {})
     });
   } else if (chatId && text === "/help") {
-    await telegram("sendMessage", { chat_id: chatId, text: "Нажмите кнопку «Открыть AUTO_RAZBOR» в меню бота или отправьте /start." });
+    const rows = [];
+    if (WEBAPP_URL) rows.push([{ text: "🚘 Открыть AUTO_RAZBOR", web_app: { url: WEBAPP_URL } }]);
+    if (TELEGRAM_CHANNEL_URL) rows.push([{ text: "📢 Наш Telegram-канал", url: TELEGRAM_CHANNEL_URL }]);
+    await telegram("sendMessage", {
+      chat_id: chatId,
+      text: "Используй кнопки ниже, чтобы открыть автомобильную энциклопедию или перейти в наш канал.",
+      ...(rows.length ? { reply_markup: { inline_keyboard: rows } } : {})
+    });
   } else if (chatId && text === "/terms") {
     await telegram("sendMessage", { chat_id: chatId, text: "AUTO_RAZBOR PRO предоставляет доступ к экспертным материалам на 30 дней за указанное в счёте количество Telegram Stars. Подписка автоматически продлевается каждые 30 дней, пока её не отменить в настройках Telegram. Цифровой доступ предоставляется после подтверждения успешного платежа. По вопросам условий и возврата: /paysupport." });
   } else if (chatId && text.startsWith("/paysupport")) {
