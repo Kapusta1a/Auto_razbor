@@ -48,6 +48,11 @@ function mapEngine(engine, sourceGeneration) {
     curbWeight: engine.curbWeightKg != null ? `${engine.curbWeightKg} кг` : undefined,
     fuelTank: engine.specs?.["ENGINE SPECS / Fuel capacity"] || undefined,
     bootVolume: engine.specs?.["DIMENSIONS / Cargo Volume"] || undefined,
+    groundClearance: engine.specs?.["DIMENSIONS / Ground Clearance"] || undefined,
+    seats: engine.specs?.["MISCELLANEOUS / Seats"] || engine.specs?.["BODY SPECS / Seats"] || undefined,
+    doors: engine.specs?.["MISCELLANEOUS / Doors"] || engine.specs?.["BODY SPECS / Doors"] || undefined,
+    fuelConsumptionCity: engine.specs?.["FUEL ECONOMY (NEDC) / City"] || engine.specs?.["FUEL ECONOMY (EPA) / City"] || undefined,
+    fuelConsumptionHighway: engine.specs?.["FUEL ECONOMY (NEDC) / Highway"] || engine.specs?.["FUEL ECONOMY (EPA) / Highway"] || undefined,
     source: `${SOURCE_REPO}/blob/main/data/json/${sourceGeneration.__file}`,
     sourceLabel: "vehicle-makes-models — ODbL 1.0; исходные данные autoevolution.com",
     dataLicense: "ODbL-1.0",
@@ -72,6 +77,7 @@ function uniqueId(base, used) {
 }
 export function mergeOpenVehicleData(catalog, sourceMakes, fileName, retrievedAt = new Date().toISOString(), maxNew = MAX_NEW_GENERATIONS) {
   let addedModels = 0, addedGenerations = 0, addedEngineVariants = 0;
+  let enrichedEngineVariants = 0, filledSpecificationFields = 0;
   const used = new Set();
   for (const brand of catalog.brands || []) {
     used.add(brand.id);
@@ -130,29 +136,54 @@ export function mergeOpenVehicleData(catalog, sourceMakes, fileName, retrievedAt
         }
         if (!generation) continue;
         const specs = generation.specifications ||= [];
-        const existingVariants = new Set(specs.map(spec => normalize(spec.variant)));
+        const existingVariants = new Map(specs.map(spec => [normalize(spec.variant), spec]).filter(([key]) => key));
         for (const engine of sourceGen.engines || []) {
           const variantKey = normalize(engine.label);
-          if (!variantKey || existingVariants.has(variantKey)) continue;
+          if (!variantKey) continue;
           const mapped = mapEngine(engine, { ...sourceGen, __file: fileName });
-          for (const field of Object.keys(mapped)) if (mapped[field] === undefined) delete mapped[field];
+          for (const field of Object.keys(mapped)) if (mapped[field] === undefined || mapped[field] === "") delete mapped[field];
+          const existingSpec = existingVariants.get(variantKey);
+          if (existingSpec) {
+            // Fill blank fields only; verified/manual values always take precedence.
+            let fieldsAdded = 0;
+            for (const [field, value] of Object.entries(mapped)) {
+              if (["variant", "source", "sourceLabel", "dataLicense", "rawSpecs"].includes(field)) continue;
+              if ((existingSpec[field] == null || existingSpec[field] === "") && value != null && value !== "") {
+                existingSpec[field] = value;
+                fieldsAdded++;
+              }
+            }
+            if (fieldsAdded) {
+              existingSpec.additionalSources ||= [];
+              if (!existingSpec.additionalSources.some(item => item.url === mapped.source)) {
+                existingSpec.additionalSources.push({ url: mapped.source, label: mapped.sourceLabel, license: mapped.dataLicense });
+              }
+              existingSpec.rawSpecs = { ...(existingSpec.rawSpecs || {}), ...(mapped.rawSpecs || {}) };
+              enrichedEngineVariants++;
+              filledSpecificationFields += fieldsAdded;
+              brandEnginesAdded++;
+            }
+            continue;
+          }
           specs.push(mapped);
-          existingVariants.add(variantKey);
+          existingVariants.set(variantKey, mapped);
           addedEngineVariants++; brandEnginesAdded++;
         }
+        if (specs.length && generation.researchStatus === "needs-verification") generation.researchStatus = "partially-sourced";
       }
     }
     if (brandModelsAdded || brandGensAdded || brandEnginesAdded) {
       report.push({ brand: brand.name, models: brandModelsAdded, generations: brandGensAdded, engineVariants: brandEnginesAdded });
     }
   }
-  return { addedModels, addedGenerations, addedEngineVariants, report };
+  return { addedModels, addedGenerations, addedEngineVariants, enrichedEngineVariants, filledSpecificationFields, report };
 }
 
 async function main() {
   const dryRun = process.argv.includes("--dry-run");
   const catalog = JSON.parse(await fs.readFile(CATALOG_PATH, "utf8"));
-  let totalModels = 0, totalGenerations = 0, totalEngines = 0, fetched = 0, missing = 0;
+  let totalModels = 0, totalGenerations = 0, totalEngines = 0;
+  let enrichedVariants = 0, filledFields = 0, fetched = 0, missing = 0;
   const report = [];
   for (const brand of catalog.brands || []) {
     const fileName = slug(brand.name);
@@ -164,13 +195,16 @@ async function main() {
     totalModels += result.addedModels;
     totalGenerations += result.addedGenerations;
     totalEngines += result.addedEngineVariants;
+    enrichedVariants += result.enrichedEngineVariants;
+    filledFields += result.filledSpecificationFields;
     report.push(...result.report);
     await sleep(150);
   }
   console.log(JSON.stringify({ source: "vehicle-makes-models", license: "ODbL-1.0", fetchedMakeFiles: fetched,
     missingMakeFiles: missing, addedModels: totalModels, addedGenerations: totalGenerations,
-    addedEngineVariants: totalEngines, dryRun, report }, null, 2));
-  if (!dryRun && (totalModels || totalGenerations || totalEngines)) {
+    addedEngineVariants: totalEngines, enrichedEngineVariants: enrichedVariants,
+    filledSpecificationFields: filledFields, dryRun, report }, null, 2));
+  if (!dryRun && (totalModels || totalGenerations || totalEngines || enrichedVariants)) {
     await fs.writeFile(CATALOG_PATH, JSON.stringify(catalog, null, 2) + "\n", "utf8");
     console.log("Каталог обновлён; исходные данные и лицензия сохранены в dataSource каждой записи.");
   }
