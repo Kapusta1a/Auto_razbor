@@ -7,6 +7,8 @@ on:
       - "scripts/sync-nhtsa-models.mjs"
       - "scripts/sync-vehiclesdb-catalog.mjs"
       - "scripts/test-vehiclesdb-import.mjs"
+      - "scripts/sync-open-vehicle-data.mjs"
+      - "scripts/test-open-vehicle-data.mjs"
       - ".github/workflows/nhtsa-catalog-sync.yml"
       - "package.json"
   schedule:
@@ -49,6 +51,8 @@ jobs:
         run: npm run test:vehiclesdb
       - name: Test admin API protections
         run: npm run test:admin
+      - name: Test ODbL generation and engine importer
+        run: npm run test:open-data
       - name: Discover new models from NHTSA vPIC
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
@@ -62,6 +66,13 @@ jobs:
             node scripts/sync-vehiclesdb-catalog.mjs --dry-run
           else
             node scripts/sync-vehiclesdb-catalog.mjs
+          fi
+      - name: Import generations and engine variants from ODbL dataset
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/sync-open-vehicle-data.mjs --dry-run
+          else
+            node scripts/sync-open-vehicle-data.mjs
           fi
       - name: Validate catalog
         if: inputs.dry_run != 'true'
