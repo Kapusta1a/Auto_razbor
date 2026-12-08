@@ -1,8 +1,118 @@
 {
-  "updatedAt": "2026-12-08T01:58:05.164Z",
+  "updatedAt": "2026-12-08T18:20:32.644Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "oDIRMsrnAEU",
+      "videoId": "oDIRMsrnAEU",
+      "title": "The Rockford Files (2027) | Official Trailer | NBC",
+      "url": "https://www.youtube.com/watch?v=oDIRMsrnAEU",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-08T17:59:47.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/oDIRMsrnAEU/hqdefault.jpg"
+    },
+    {
+      "id": "triDD8mpaSE",
+      "videoId": "triDD8mpaSE",
+      "title": "WHO is Hosting? - TST Podcast #1172",
+      "url": "https://www.youtube.com/watch?v=triDD8mpaSE",
+      "channel": "The Smoking Tire",
+      "category": "Тест-драйвы",
+      "region": "USA",
+      "publishedAt": "2026-12-08T17:11:51.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/triDD8mpaSE/hqdefault.jpg"
+    },
+    {
+      "id": "fB_6TuH3AcQ",
+      "videoId": "fB_6TuH3AcQ",
+      "title": "Alan Jackson Performs “It’s Five O’Clock Somewhere” | Alan Jackson: The Last Show | NBC",
+      "url": "https://www.youtube.com/watch?v=fB_6TuH3AcQ",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-08T16:29:52.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/fB_6TuH3AcQ/hqdefault.jpg"
+    },
+    {
+      "id": "Suh-ln3GzEU",
+      "videoId": "Suh-ln3GzEU",
+      "title": "They use a Helicopter to support the tree! 😱",
+      "url": "https://www.youtube.com/shorts/Suh-ln3GzEU",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-12-08T15:53:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Suh-ln3GzEU/hqdefault.jpg"
+    },
+    {
+      "id": "yBaeyALsH7Q",
+      "videoId": "yBaeyALsH7Q",
+      "title": "Dacia Jogger Gewicht: Warum sein geringes Gewicht überzeugt #shorts",
+      "url": "https://www.youtube.com/shorts/yBaeyALsH7Q",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-08T14:58:32.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yBaeyALsH7Q/hqdefault.jpg"
+    },
+    {
+      "id": "cyOuwlMtySU",
+      "videoId": "cyOuwlMtySU",
+      "title": "Some of the Craziest Car Detailing Transformations You’ll Ever See!",
+      "url": "https://www.youtube.com/watch?v=cyOuwlMtySU",
+      "channel": "The Detail Geek",
+      "category": "Детейлинг",
+      "region": "Canada",
+      "publishedAt": "2026-12-08T14:00:21.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/cyOuwlMtySU/hqdefault.jpg"
+    },
+    {
+      "id": "EwCE3rgkE7w",
+      "videoId": "EwCE3rgkE7w",
+      "title": "LAGUNA SECA! 2027 BMW M4 Legacy Edition Review",
+      "url": "https://www.youtube.com/watch?v=EwCE3rgkE7w",
+      "channel": "TheStraightPipes",
+      "category": "Тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-08T12:40:07.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/EwCE3rgkE7w/hqdefault.jpg"
+    },
+    {
+      "id": "sADEfJXg9Jo",
+      "videoId": "sADEfJXg9Jo",
+      "title": "Mercedes-Benz S-Class facelift review - The big S plugs in | First Drive | Autocar India",
+      "url": "https://www.youtube.com/watch?v=sADEfJXg9Jo",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-08T11:00:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/sADEfJXg9Jo/hqdefault.jpg"
+    },
+    {
+      "id": "PJA5L2zO9cw",
+      "videoId": "PJA5L2zO9cw",
+      "title": "Aston Martin DB12 Goldfinger Edition #shorts",
+      "url": "https://www.youtube.com/shorts/PJA5L2zO9cw",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-08T07:02:47.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/PJA5L2zO9cw/hqdefault.jpg"
+    },
+    {
+      "id": "KIN1bzwUVYs",
+      "videoId": "KIN1bzwUVYs",
+      "title": "TVS Jupiter 125 ABS SXC walkaround - The smart buy in the lineup? | First Look | Autocar India",
+      "url": "https://www.youtube.com/watch?v=KIN1bzwUVYs",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-08T07:01:02.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/KIN1bzwUVYs/hqdefault.jpg"
+    },
     {
       "id": "frKWUTst2fA",
       "videoId": "frKWUTst2fA",
@@ -138,7 +248,7 @@
     {
       "id": "O7sjh6tgEXY",
       "videoId": "O7sjh6tgEXY",
-      "title": "Lexus LM 350h review - It’s trending in Bollywood!￼ | First Drive | Autocar India",
+      "title": "Lexus LM 350h review - It’s trending in Bollywood! | First Drive | Autocar India",
       "url": "https://www.youtube.com/watch?v=O7sjh6tgEXY",
       "channel": "Autocar",
       "category": "Автомобильные новости и тесты",
@@ -444,17 +554,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qCUhwiWBOW0/hqdefault.jpg"
     },
     {
-      "id": "Q3BqnD055ss",
-      "videoId": "Q3BqnD055ss",
-      "title": "JSW Combat, Honda Alpha & more | Quick News | Autocar India",
-      "url": "https://www.youtube.com/watch?v=Q3BqnD055ss",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-06T12:40:20.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q3BqnD055ss/hqdefault.jpg"
-    },
-    {
       "id": "zJolxAFmqWo",
       "videoId": "zJolxAFmqWo",
       "title": "What millionaires buy to go camping! 🏕️",
@@ -468,24 +567,13 @@
     {
       "id": "nhFXA60ddNQ",
       "videoId": "nhFXA60ddNQ",
-      "title": "ПСЕВДОЮРИСТЫ ЖАЖДУТ ХАЙПА. Что это было?",
+      "title": "ПСЕВДОЮРИСТЫ ЖАЖДУТ ХАЙПА. Что это было? Зачем они пришли?",
       "url": "https://www.youtube.com/watch?v=nhFXA60ddNQ",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
       "region": "Россия",
       "publishedAt": "2026-12-06T09:29:54.000Z",
       "thumbnail": "https://i.ytimg.com/vi/nhFXA60ddNQ/hqdefault.jpg"
-    },
-    {
-      "id": "-Kns2JGy-KA",
-      "videoId": "-Kns2JGy-KA",
-      "title": "Ask Autocar Anything - Honda’s new bikes, best car for a dog, Ladakh bike trip prep | AAA Ep 14",
-      "url": "https://www.youtube.com/watch?v=-Kns2JGy-KA",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-06T06:36:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/-Kns2JGy-KA/hqdefault.jpg"
     },
     {
       "id": "ZqbywkBnf58",
@@ -642,17 +730,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eI7z-xOT8kE/hqdefault.jpg"
     },
     {
-      "id": "SsNwKBPWecQ",
-      "videoId": "SsNwKBPWecQ",
-      "title": "2027 BMW iX3 LWB walkaround – GLC EV’s arch rival inbound | First Look | Autocar India",
-      "url": "https://www.youtube.com/watch?v=SsNwKBPWecQ",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-05T06:30:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/SsNwKBPWecQ/hqdefault.jpg"
-    },
-    {
       "id": "COCCz4-NTsM",
       "videoId": "COCCz4-NTsM",
       "title": "This Massive New Ford Recall Scares the Crap Out of Me (704K Cars & No Fix!)",
@@ -807,17 +884,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Effau2qjjj4/hqdefault.jpg"
     },
     {
-      "id": "TKAgEVBEmI8",
-      "videoId": "TKAgEVBEmI8",
-      "title": "A portrait of generosity 🫣 #HappysPlace #RebaMcEntire #JaneLynch #RexLinn #Christmas",
-      "url": "https://www.youtube.com/shorts/TKAgEVBEmI8",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-03T22:22:59.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/TKAgEVBEmI8/hqdefault.jpg"
-    },
-    {
       "id": "z82IqAjNxi4",
       "videoId": "z82IqAjNxi4",
       "title": "What's Happening with Bring a Trailer - TST Podcast #1171",
@@ -915,17 +981,6 @@
       "region": "USA",
       "publishedAt": "2026-12-03T05:01:20.000Z",
       "thumbnail": "https://i.ytimg.com/vi/XRT5jf1DDxU/hqdefault.jpg"
-    },
-    {
-      "id": "VFjG1wcRIzU",
-      "videoId": "VFjG1wcRIzU",
-      "title": "October London's performs \"What Christmas Means to Me\" 🤩 #ChristmasWithSnoop #OctoberLondon #Snoop",
-      "url": "https://www.youtube.com/shorts/VFjG1wcRIzU",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-03T04:05:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VFjG1wcRIzU/hqdefault.jpg"
     },
     {
       "id": "6ChbHyLDMSc",
@@ -1443,17 +1498,6 @@
       "region": "UK",
       "publishedAt": "2026-11-28T11:43:33.000Z",
       "thumbnail": "https://i.ytimg.com/vi/IjOqSYKDRCE/hqdefault.jpg"
-    },
-    {
-      "id": "VBBxMXkuBL4",
-      "videoId": "VBBxMXkuBL4",
-      "title": "Zwischengas beim Runterschalten: So bleibt das Heck stabil #shorts",
-      "url": "https://www.youtube.com/shorts/VBBxMXkuBL4",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-11-28T10:04:26.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VBBxMXkuBL4/hqdefault.jpg"
     },
     {
       "id": "Rgdc9FQkS4s",
@@ -1984,17 +2028,6 @@
       "thumbnail": "https://i.ytimg.com/vi/290UWezu32w/hqdefault.jpg"
     },
     {
-      "id": "DxIfnTPKIT0",
-      "videoId": "DxIfnTPKIT0",
-      "title": "I can count 5 quirky features in the new Mission S from Porsche 😍",
-      "url": "https://www.youtube.com/shorts/DxIfnTPKIT0",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-20T18:24:38.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/DxIfnTPKIT0/hqdefault.jpg"
-    },
-    {
       "id": "lxCjJYPHxzU",
       "videoId": "lxCjJYPHxzU",
       "title": "Is This Miracle Fuel About to Kill EVs? | 4K",
@@ -2169,39 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-18T17:00:36.000Z",
       "thumbnail": "https://i.ytimg.com/vi/xcOjhfxZDp4/hqdefault.jpg"
-    },
-    {
-      "id": "czKOHFwk5fI",
-      "videoId": "czKOHFwk5fI",
-      "title": "Replacing Ed Bolian's Bugatti Veyron",
-      "url": "https://www.youtube.com/shorts/czKOHFwk5fI",
-      "channel": "Doug DeMuro",
-      "category": "Обзоры автомобилей",
-      "region": "USA",
-      "publishedAt": "2026-11-17T23:00:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/czKOHFwk5fI/hqdefault.jpg"
-    },
-    {
-      "id": "DcbJPKO6lL8",
-      "videoId": "DcbJPKO6lL8",
-      "title": "Car tech gone too far",
-      "url": "https://www.youtube.com/shorts/DcbJPKO6lL8",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-11-17T20:36:08.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/DcbJPKO6lL8/hqdefault.jpg"
-    },
-    {
-      "id": "9CyY6K8AaYs",
-      "videoId": "9CyY6K8AaYs",
-      "title": "TO SELL or NOT TO SELL!? My Car Collection Update",
-      "url": "https://www.youtube.com/watch?v=9CyY6K8AaYs",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-11-17T19:30:13.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/9CyY6K8AaYs/hqdefault.jpg"
     }
   ]
 }
