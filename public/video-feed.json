@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-09T11:16:56.257Z",
+  "updatedAt": "2026-12-09T13:53:45.763Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "l8jAr4jqZso",
+      "videoId": "l8jAr4jqZso",
+      "title": "Ford Mustang Dark Horse SC Review",
+      "url": "https://www.youtube.com/watch?v=l8jAr4jqZso",
+      "channel": "Throttle House",
+      "category": "Сравнения и тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-09T13:00:05.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/l8jAr4jqZso/hqdefault.jpg"
+    },
     {
       "id": "zqDhI6hAtDg",
       "videoId": "zqDhI6hAtDg",
@@ -2191,17 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-19T16:22:18.000Z",
       "thumbnail": "https://i.ytimg.com/vi/d_nQQKaDn7M/hqdefault.jpg"
-    },
-    {
-      "id": "SLsQe_UwY-8",
-      "videoId": "SLsQe_UwY-8",
-      "title": "Dubai Has Some Seriously Strange Abandoned Cars",
-      "url": "https://www.youtube.com/watch?v=SLsQe_UwY-8",
-      "channel": "TheStradman",
-      "category": "Суперкары",
-      "region": "USA",
-      "publishedAt": "2026-11-19T00:00:39.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/SLsQe_UwY-8/hqdefault.jpg"
     }
   ]
 }
