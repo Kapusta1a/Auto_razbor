@@ -3111,7 +3111,27 @@
       "lastImageSearchAt": "2026-12-08T06:53:59.873Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Европа"
+      ],
+      "specifications": [
+        {
+          "market": "Европа",
+          "variant": "1.0 VVT-i 1KR-FE, европейская стартовая спецификация, 2022",
+          "engine": "1KR-FE, рядный 3-цилиндровый бензиновый",
+          "displacement": "1,0 л",
+          "fuel": "Бензин",
+          "transmission": "S-CVT",
+          "bootVolume": "231 л",
+          "length": "3 700 мм",
+          "width": "1 740 мм",
+          "height": "1 510 мм",
+          "source": "https://newsroom.toyota.eu/download/1098707/2021aygox-presskit.pdf",
+          "sourceLabel": "Toyota Motor Europe — New Toyota Aygo X Press Kit, 05.11.2021; двигатель и размеры/багажник, стр. 1–5"
+        }
+      ],
+      "researchUrl": "https://newsroom.toyota.eu/download/1098707/2021aygox-presskit.pdf"
     },
     {
       "id": "toyota-bz4x-bz4x-2025-2025",
