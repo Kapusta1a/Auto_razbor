@@ -1,8 +1,151 @@
 {
-  "updatedAt": "2026-12-10T13:26:42.680Z",
+  "updatedAt": "2026-12-10T22:37:47.743Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "Ru8Ly44QjIk",
+      "videoId": "Ru8Ly44QjIk",
+      "title": "Do You Know a Chris?",
+      "url": "https://www.youtube.com/shorts/Ru8Ly44QjIk",
+      "channel": "The Smoking Tire",
+      "category": "Тест-драйвы",
+      "region": "USA",
+      "publishedAt": "2026-12-10T20:59:36.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ru8Ly44QjIk/hqdefault.jpg"
+    },
+    {
+      "id": "trD86lGWQb0",
+      "videoId": "trD86lGWQb0",
+      "title": "Can $25K Buy You a Crazy Car?",
+      "url": "https://www.youtube.com/shorts/trD86lGWQb0",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-10T20:00:39.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/trD86lGWQb0/hqdefault.jpg"
+    },
+    {
+      "id": "iAJ6HJlbxGg",
+      "videoId": "iAJ6HJlbxGg",
+      "title": "LET'S GET THIS DONE! My Garage Build is Nearly There",
+      "url": "https://www.youtube.com/watch?v=iAJ6HJlbxGg",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
+      "region": "UK",
+      "publishedAt": "2026-12-10T19:30:24.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/iAJ6HJlbxGg/hqdefault.jpg"
+    },
+    {
+      "id": "cSdD1pqLF3g",
+      "videoId": "cSdD1pqLF3g",
+      "title": "AZIMUT ТРИ ТОПОРА. НЕДЕЛЯ С МОИМ ОБРАЗОМ ЖИЗНИ.",
+      "url": "https://www.youtube.com/watch?v=cSdD1pqLF3g",
+      "channel": "AcademeG",
+      "category": "Обзоры и проекты",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T18:13:32.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/cSdD1pqLF3g/hqdefault.jpg"
+    },
+    {
+      "id": "upMS__Q-XWg",
+      "videoId": "upMS__Q-XWg",
+      "title": "Inventing Crazy, Great Racing - TST Podcast #1173",
+      "url": "https://www.youtube.com/watch?v=upMS__Q-XWg",
+      "channel": "The Smoking Tire",
+      "category": "Тест-драйвы",
+      "region": "USA",
+      "publishedAt": "2026-12-10T17:00:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/upMS__Q-XWg/hqdefault.jpg"
+    },
+    {
+      "id": "rSfkqS3dSwk",
+      "videoId": "rSfkqS3dSwk",
+      "title": "В России спрос на электромобили, он подскочил в 2,5 раза",
+      "url": "https://www.youtube.com/shorts/rSfkqS3dSwk",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T16:11:52.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/rSfkqS3dSwk/hqdefault.jpg"
+    },
+    {
+      "id": "A2lE2F_zVp0",
+      "videoId": "A2lE2F_zVp0",
+      "title": "«АвтоВАЗ» закупил в Китае бракованную партию коробок передач и теперь не знает, что с ними делать",
+      "url": "https://www.youtube.com/shorts/A2lE2F_zVp0",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T16:11:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/A2lE2F_zVp0/hqdefault.jpg"
+    },
+    {
+      "id": "kQ8jN0aFD6k",
+      "videoId": "kQ8jN0aFD6k",
+      "title": "Haval H3 2026 1.5T (177 л.с.) 4WD DCT Премиум - видеообзор",
+      "url": "https://www.youtube.com/watch?v=kQ8jN0aFD6k",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T16:09:55.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/kQ8jN0aFD6k/hqdefault.jpg"
+    },
+    {
+      "id": "8L4c-IhYDNI",
+      "videoId": "8L4c-IhYDNI",
+      "title": "Haval H3 2026 1.5T (177 л.с.) 4WD DCT Техно+- видеообзор",
+      "url": "https://www.youtube.com/watch?v=8L4c-IhYDNI",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T16:09:02.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/8L4c-IhYDNI/hqdefault.jpg"
+    },
+    {
+      "id": "F_UXo_drV9w",
+      "videoId": "F_UXo_drV9w",
+      "title": "Haval H3 2026 1.5T (143 л.с.) 2WD DCT Премиум - видеообзор",
+      "url": "https://www.youtube.com/watch?v=F_UXo_drV9w",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T16:08:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/F_UXo_drV9w/hqdefault.jpg"
+    },
+    {
+      "id": "TEH-KmwHEpo",
+      "videoId": "TEH-KmwHEpo",
+      "title": "Lada Azimut 2026 - Часть 2. Финалочка!",
+      "url": "https://www.youtube.com/watch?v=TEH-KmwHEpo",
+      "channel": "Клубный сервис",
+      "category": "Ремонт и надёжность",
+      "region": "Россия",
+      "publishedAt": "2026-12-10T16:05:56.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TEH-KmwHEpo/hqdefault.jpg"
+    },
+    {
+      "id": "0JiiQN-a-rY",
+      "videoId": "0JiiQN-a-rY",
+      "title": "Dacia Jogger Hybrid: Riesiger Kofferraum, unter 5 Liter Verbrauch? #shorts",
+      "url": "https://www.youtube.com/shorts/0JiiQN-a-rY",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-10T15:03:28.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/0JiiQN-a-rY/hqdefault.jpg"
+    },
+    {
+      "id": "_p-RYX4BK5I",
+      "videoId": "_p-RYX4BK5I",
+      "title": "BANNED in USA but not CANADA! 2027 Geely E5",
+      "url": "https://www.youtube.com/watch?v=_p-RYX4BK5I",
+      "channel": "TheStraightPipes",
+      "category": "Тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-10T14:00:28.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/_p-RYX4BK5I/hqdefault.jpg"
+    },
     {
       "id": "Nw-S7avIzFI",
       "videoId": "Nw-S7avIzFI",
@@ -336,7 +479,7 @@
     {
       "id": "-81Eh_orZ20",
       "videoId": "-81Eh_orZ20",
-      "title": "ДОНАЧИСЛЕНИЯ УТИЛЕЙ НА АВТОМОБИЛИ. ЧТО БУДЕТ СЛЕДУЮЩИМ?",
+      "title": "ПРЕЗИДЕНТ ОТМЕНИЛ УТИЛЬ, КОТОРЫЙ ТАМОЖНЯ НЕПРАВОМЕРНО НАЧИСЛЯЛА ДОПОЛНИТЕЛЬНО!",
       "url": "https://www.youtube.com/watch?v=-81Eh_orZ20",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
@@ -818,50 +961,6 @@
       "thumbnail": "https://i.ytimg.com/vi/QnVjM9SZXNs/hqdefault.jpg"
     },
     {
-      "id": "uehDfAhfS7U",
-      "videoId": "uehDfAhfS7U",
-      "title": "BMW 8-Series Gran Coupe - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=uehDfAhfS7U",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-06T14:05:04.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/uehDfAhfS7U/hqdefault.jpg"
-    },
-    {
-      "id": "_q_DqRTwQ2A",
-      "videoId": "_q_DqRTwQ2A",
-      "title": "Chevrolet Epica - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=_q_DqRTwQ2A",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-06T14:03:26.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/_q_DqRTwQ2A/hqdefault.jpg"
-    },
-    {
-      "id": "x96hbGK-6OQ",
-      "videoId": "x96hbGK-6OQ",
-      "title": "Филиппинские власти ненавидят, когда в страну контрабандой ввозят автомобили",
-      "url": "https://www.youtube.com/shorts/x96hbGK-6OQ",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-06T13:54:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/x96hbGK-6OQ/hqdefault.jpg"
-    },
-    {
-      "id": "qCUhwiWBOW0",
-      "videoId": "qCUhwiWBOW0",
-      "title": "Китайцы Lynk & Co сбросили свою новую модель со скалы, чтобы доказать её безопасность",
-      "url": "https://www.youtube.com/shorts/qCUhwiWBOW0",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-06T13:54:10.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/qCUhwiWBOW0/hqdefault.jpg"
-    },
-    {
       "id": "zJolxAFmqWo",
       "videoId": "zJolxAFmqWo",
       "title": "What millionaires buy to go camping! 🏕️",
@@ -937,17 +1036,6 @@
       "region": "UK",
       "publishedAt": "2026-12-05T14:55:35.000Z",
       "thumbnail": "https://i.ytimg.com/vi/aQVle6ubpP0/hqdefault.jpg"
-    },
-    {
-      "id": "qvpMJQXGvVQ",
-      "videoId": "qvpMJQXGvVQ",
-      "title": "KGM Rexton - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=qvpMJQXGvVQ",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-05T12:50:44.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/qvpMJQXGvVQ/hqdefault.jpg"
     },
     {
       "id": "eI7z-xOT8kE",
@@ -1344,17 +1432,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-01T15:18:16.000Z",
       "thumbnail": "https://i.ytimg.com/vi/FpXnqzD1xNQ/hqdefault.jpg"
-    },
-    {
-      "id": "qGVU1imAKYw",
-      "videoId": "qGVU1imAKYw",
-      "title": "Mercedes Sprachassistent empfiehlt BMW – damit hätte keiner gerechnet! #shorts",
-      "url": "https://www.youtube.com/shorts/qGVU1imAKYw",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-01T15:01:32.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/qGVU1imAKYw/hqdefault.jpg"
     },
     {
       "id": "4HhMiu3esPE",
@@ -2125,83 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-21T02:00:39.000Z",
       "thumbnail": "https://i.ytimg.com/vi/lBGiogIBZoc/hqdefault.jpg"
-    },
-    {
-      "id": "7d8IIvukSdM",
-      "videoId": "7d8IIvukSdM",
-      "title": "What Should Replace Ed Bolian's Off-Road Cayenne?",
-      "url": "https://www.youtube.com/shorts/7d8IIvukSdM",
-      "channel": "Doug DeMuro",
-      "category": "Обзоры автомобилей",
-      "region": "USA",
-      "publishedAt": "2026-11-20T23:00:00.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/7d8IIvukSdM/hqdefault.jpg"
-    },
-    {
-      "id": "290UWezu32w",
-      "videoId": "290UWezu32w",
-      "title": "NOBODY KNOWS THIS Collection Exists in Spain!",
-      "url": "https://www.youtube.com/watch?v=290UWezu32w",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-11-20T19:30:07.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/290UWezu32w/hqdefault.jpg"
-    },
-    {
-      "id": "lxCjJYPHxzU",
-      "videoId": "lxCjJYPHxzU",
-      "title": "Is This Miracle Fuel About to Kill EVs? | 4K",
-      "url": "https://www.youtube.com/watch?v=lxCjJYPHxzU",
-      "channel": "Top Gear",
-      "category": "Обзоры и автокультура",
-      "region": "UK",
-      "publishedAt": "2026-11-20T16:01:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/lxCjJYPHxzU/hqdefault.jpg"
-    },
-    {
-      "id": "r8nzCg82Z1I",
-      "videoId": "r8nzCg82Z1I",
-      "title": "How To Fix A Dead Battery (Parasitic Draw)",
-      "url": "https://www.youtube.com/watch?v=r8nzCg82Z1I",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-20T16:00:03.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/r8nzCg82Z1I/hqdefault.jpg"
-    },
-    {
-      "id": "nHFEE6AusmA",
-      "videoId": "nHFEE6AusmA",
-      "title": "На чем возили людей в глубинках СССР? Редкий Уралец-67",
-      "url": "https://www.youtube.com/watch?v=nHFEE6AusmA",
-      "channel": "Ivan Zenkevich PRO Cars",
-      "category": "Обзоры и история",
-      "region": "Россия",
-      "publishedAt": "2026-11-20T12:26:35.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/nHFEE6AusmA/hqdefault.jpg"
-    },
-    {
-      "id": "lu45vmWCUCY",
-      "videoId": "lu45vmWCUCY",
-      "title": "ЗАМОРОЗИЛИ КИТАЙЦЕВ ПРИ -30! ЧТО НАЧАЛО ПРОИСХОДИТЬ??? Что с сенсорами, обогревами итд",
-      "url": "https://www.youtube.com/watch?v=lu45vmWCUCY",
-      "channel": "Лиса Рулит",
-      "category": "Покупка и тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-11-20T06:30:01.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/lu45vmWCUCY/hqdefault.jpg"
-    },
-    {
-      "id": "tb5_tQOvrO0",
-      "videoId": "tb5_tQOvrO0",
-      "title": "Toyota Scion Kei-01 | Are Affordable Cars Back?",
-      "url": "https://www.youtube.com/watch?v=tb5_tQOvrO0",
-      "channel": "savagegeese",
-      "category": "Техника и подробные обзоры",
-      "region": "USA",
-      "publishedAt": "2026-11-20T06:00:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/tb5_tQOvrO0/hqdefault.jpg"
     }
   ]
 }
