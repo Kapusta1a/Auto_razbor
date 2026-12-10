@@ -1,8 +1,63 @@
 {
-  "updatedAt": "2026-12-10T02:58:52.955Z",
+  "updatedAt": "2026-12-10T13:26:42.680Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "Nw-S7avIzFI",
+      "videoId": "Nw-S7avIzFI",
+      "title": "Land Rover Defender - Why two different V8s? | Feature | Autocar India",
+      "url": "https://www.youtube.com/watch?v=Nw-S7avIzFI",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-10T11:30:13.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Nw-S7avIzFI/hqdefault.jpg"
+    },
+    {
+      "id": "EGVrtGn8oKc",
+      "videoId": "EGVrtGn8oKc",
+      "title": "Rekuperation im E-Auto: 5 Stufen und jede Menge Wahlmöglichkeiten #shorts",
+      "url": "https://www.youtube.com/shorts/EGVrtGn8oKc",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-10T09:57:37.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/EGVrtGn8oKc/hqdefault.jpg"
+    },
+    {
+      "id": "Of8qpQqqoSs",
+      "videoId": "Of8qpQqqoSs",
+      "title": "Honda Rebel 300's E-Clutch explained #shorts",
+      "url": "https://www.youtube.com/shorts/Of8qpQqqoSs",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-10T06:12:14.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Of8qpQqqoSs/hqdefault.jpg"
+    },
+    {
+      "id": "TK1z0TnCEo0",
+      "videoId": "TK1z0TnCEo0",
+      "title": "VinFast to enter India's sub-4m segment with VF5 - Tapan Ghosh | Interview | Autocar India",
+      "url": "https://www.youtube.com/watch?v=TK1z0TnCEo0",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-10T06:00:37.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TK1z0TnCEo0/hqdefault.jpg"
+    },
+    {
+      "id": "QJw_1pWsvd0",
+      "videoId": "QJw_1pWsvd0",
+      "title": "we CAUGHT them LYING [Unicorn Circuit EP 211]",
+      "url": "https://www.youtube.com/watch?v=QJw_1pWsvd0",
+      "channel": "Mighty Car Mods",
+      "category": "Тюнинг и проекты",
+      "region": "Australia",
+      "publishedAt": "2026-12-10T03:26:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/QJw_1pWsvd0/hqdefault.jpg"
+    },
     {
       "id": "KMQIHE5N4eo",
       "videoId": "KMQIHE5N4eo",
@@ -281,7 +336,7 @@
     {
       "id": "-81Eh_orZ20",
       "videoId": "-81Eh_orZ20",
-      "title": "ПЕРВЫЕ РЕЗУЛЬТАТЫ ПО УТИЛЮ. НА ЛИСУ НАЧАЛАСЬ ЗАКАЗНАЯ ТРАВЛЯ",
+      "title": "ДОНАЧИСЛЕНИЯ УТИЛЕЙ НА АВТОМОБИЛИ. ЧТО БУДЕТ СЛЕДУЮЩИМ?",
       "url": "https://www.youtube.com/watch?v=-81Eh_orZ20",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
@@ -697,17 +752,6 @@
       "thumbnail": "https://i.ytimg.com/vi/r-6O352aFOg/hqdefault.jpg"
     },
     {
-      "id": "yHQn9tupLb4",
-      "videoId": "yHQn9tupLb4",
-      "title": "Aston Martin DB12 Goldfinger Edition arrived in India #shorts",
-      "url": "https://www.youtube.com/shorts/yHQn9tupLb4",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-07T13:30:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/yHQn9tupLb4/hqdefault.jpg"
-    },
-    {
       "id": "tzYwCP1HeKk",
       "videoId": "tzYwCP1HeKk",
       "title": "У Rockstar море денег, так почему же в GTA нет настоящих машин? #авто #тачки",
@@ -717,28 +761,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-07T13:27:09.000Z",
       "thumbnail": "https://i.ytimg.com/vi/tzYwCP1HeKk/hqdefault.jpg"
-    },
-    {
-      "id": "At0sYnPHUCQ",
-      "videoId": "At0sYnPHUCQ",
-      "title": "Italjet Scooters are launched in India #shorts",
-      "url": "https://www.youtube.com/shorts/At0sYnPHUCQ",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-07T12:45:02.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/At0sYnPHUCQ/hqdefault.jpg"
-    },
-    {
-      "id": "rYE3ND1vAyw",
-      "videoId": "rYE3ND1vAyw",
-      "title": "A quick walk through of Rynox ECE 22.06 certified helmets #shorts",
-      "url": "https://www.youtube.com/shorts/rYE3ND1vAyw",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-07T12:00:27.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/rYE3ND1vAyw/hqdefault.jpg"
     },
     {
       "id": "6gfvX26FBEo",
@@ -1355,17 +1377,6 @@
       "region": "Canada",
       "publishedAt": "2026-12-01T13:00:00.000Z",
       "thumbnail": "https://i.ytimg.com/vi/37WEM_zJL5s/hqdefault.jpg"
-    },
-    {
-      "id": "Dl3XpXbA7u8",
-      "videoId": "Dl3XpXbA7u8",
-      "title": "Mercedes Siebensitzer: Warum die dritte Reihe enttäuscht #shorts",
-      "url": "https://www.youtube.com/shorts/Dl3XpXbA7u8",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-01T10:04:35.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Dl3XpXbA7u8/hqdefault.jpg"
     },
     {
       "id": "_Nq7C_j6qXA",
@@ -2191,17 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-20T06:00:28.000Z",
       "thumbnail": "https://i.ytimg.com/vi/tb5_tQOvrO0/hqdefault.jpg"
-    },
-    {
-      "id": "-nZUvJs_O04",
-      "videoId": "-nZUvJs_O04",
-      "title": "Nobody Saw This Coming...",
-      "url": "https://www.youtube.com/watch?v=-nZUvJs_O04",
-      "channel": "Cleetus McFarland",
-      "category": "Драг и автоспорт",
-      "region": "USA",
-      "publishedAt": "2026-11-19T22:52:46.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/-nZUvJs_O04/hqdefault.jpg"
     }
   ]
 }
