@@ -1,8 +1,107 @@
 {
-  "updatedAt": "2026-12-11T15:01:13.333Z",
+  "updatedAt": "2026-12-12T09:31:53.132Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "X6VPx4k5rT0",
+      "videoId": "X6VPx4k5rT0",
+      "title": "Inside JSW Motors’ ambitious India strategy | Deep Drive Podcast Ep. 142 | Autocar India",
+      "url": "https://www.youtube.com/watch?v=X6VPx4k5rT0",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-12T05:30:05.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/X6VPx4k5rT0/hqdefault.jpg"
+    },
+    {
+      "id": "iiXXudNS4II",
+      "videoId": "iiXXudNS4II",
+      "title": "Boomer Mechanic Ball Knowledge",
+      "url": "https://www.youtube.com/shorts/iiXXudNS4II",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-12T02:00:03.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/iiXXudNS4II/hqdefault.jpg"
+    },
+    {
+      "id": "Qzz3dbxqB3M",
+      "videoId": "Qzz3dbxqB3M",
+      "title": "Honda Just Replaced Their CEO After a $16 Billion EV Disaster (First Loss Since 1957!)",
+      "url": "https://www.youtube.com/watch?v=Qzz3dbxqB3M",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-11T23:31:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qzz3dbxqB3M/hqdefault.jpg"
+    },
+    {
+      "id": "juISthrfHAs",
+      "videoId": "juISthrfHAs",
+      "title": "Claudia Roasts Jeannie’s Crafty Christmas Gift | Newlyweds",
+      "url": "https://www.youtube.com/watch?v=juISthrfHAs",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-11T23:00:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/juISthrfHAs/hqdefault.jpg"
+    },
+    {
+      "id": "2LTYDfwe0Og",
+      "videoId": "2LTYDfwe0Og",
+      "title": "Don't be a victim of your emotions! 😤 #TheFallAndRiseOfReggieDinkins #TracyMorgan #ErikaAlexander",
+      "url": "https://www.youtube.com/shorts/2LTYDfwe0Og",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-11T22:00:01.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/2LTYDfwe0Og/hqdefault.jpg"
+    },
+    {
+      "id": "7b6573zqSkw",
+      "videoId": "7b6573zqSkw",
+      "title": "$100,000 For A Crazy Car",
+      "url": "https://www.youtube.com/shorts/7b6573zqSkw",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-11T20:00:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/7b6573zqSkw/hqdefault.jpg"
+    },
+    {
+      "id": "7eEcG9s5RDM",
+      "videoId": "7eEcG9s5RDM",
+      "title": "Please stop saying BMs! 🫣 #StDenisMedical #NBC #FallTV #ComedyTV #Mockumentary",
+      "url": "https://www.youtube.com/shorts/7eEcG9s5RDM",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-11T20:00:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/7eEcG9s5RDM/hqdefault.jpg"
+    },
+    {
+      "id": "LTS2si7-9Mg",
+      "videoId": "LTS2si7-9Mg",
+      "title": "Boomer Mechanics Ball Knowledge",
+      "url": "https://www.youtube.com/watch?v=LTS2si7-9Mg",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-11T16:00:01.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/LTS2si7-9Mg/hqdefault.jpg"
+    },
+    {
+      "id": "8ImCSksPSmM",
+      "videoId": "8ImCSksPSmM",
+      "title": "3,5 рубля за километр: на что способна ГАЗель NN CNG?",
+      "url": "https://www.youtube.com/watch?v=8ImCSksPSmM",
+      "channel": "Ivan Zenkevich PRO Cars",
+      "category": "Обзоры и история",
+      "region": "Россия",
+      "publishedAt": "2026-12-11T15:18:07.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/8ImCSksPSmM/hqdefault.jpg"
+    },
     {
       "id": "Wr3Y0l7EUyk",
       "videoId": "Wr3Y0l7EUyk",
@@ -105,7 +204,7 @@
     {
       "id": "N-YNxU8J_J0",
       "videoId": "N-YNxU8J_J0",
-      "title": "GOOSEBUMPS: \"Friends\" Theme by Brandi Carlile and The Hanseroth Twins | NBC100: The Live Celebration",
+      "title": "Emotional \"Friends\" Cover by Brandi Carlile & The Hanseroth Twins | NBC100: The Live Celebration",
       "url": "https://www.youtube.com/watch?v=N-YNxU8J_J0",
       "channel": "Jay Leno's Garage",
       "category": "Коллекционные автомобили",
@@ -189,39 +288,6 @@
       "region": "UK",
       "publishedAt": "2026-12-11T06:30:31.000Z",
       "thumbnail": "https://i.ytimg.com/vi/5Ce_pll85Ts/hqdefault.jpg"
-    },
-    {
-      "id": "qhXXR8qEXEY",
-      "videoId": "qhXXR8qEXEY",
-      "title": "Raye Closes Our 100th Anniversary | NBC100: The Live Celebration",
-      "url": "https://www.youtube.com/watch?v=qhXXR8qEXEY",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T06:26:53.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/qhXXR8qEXEY/hqdefault.jpg"
-    },
-    {
-      "id": "NEYuI3qTJmU",
-      "videoId": "NEYuI3qTJmU",
-      "title": "A Lifetime of Miraculous Olympic Performances | NBC100: The Live Celebration",
-      "url": "https://www.youtube.com/watch?v=NEYuI3qTJmU",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T06:21:21.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/NEYuI3qTJmU/hqdefault.jpg"
-    },
-    {
-      "id": "BLeVAsjTsl4",
-      "videoId": "BLeVAsjTsl4",
-      "title": "Our Favorite Mother-Daughter Duo - Goldie Hawn and Kate Hudson  | NBC100: The Live Celebration",
-      "url": "https://www.youtube.com/watch?v=BLeVAsjTsl4",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T06:16:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/BLeVAsjTsl4/hqdefault.jpg"
     },
     {
       "id": "tT82B8HIAY0",
@@ -380,7 +446,7 @@
     {
       "id": "_p-RYX4BK5I",
       "videoId": "_p-RYX4BK5I",
-      "title": "BANNED in USA but not CANADA! 2027 Geely E5",
+      "title": "What is the 2027 Geely E5?",
       "url": "https://www.youtube.com/watch?v=_p-RYX4BK5I",
       "channel": "TheStraightPipes",
       "category": "Тест-драйвы",
@@ -677,7 +743,7 @@
     {
       "id": "-81Eh_orZ20",
       "videoId": "-81Eh_orZ20",
-      "title": "ПРЕЗИДЕНТ ОТМЕНИЛ ДОНАЧИСЛЕНИЯ УТИЛЯ! ТАМОЖНЯ НЕПРАВОМЕРНО НАЧИСЛЯЛА!",
+      "title": "ПРЕЗИДЕНТ ОТМЕНИЛ ДОНАЧИСЛЕНИЯ УТИЛЯ! Что будет дальше?",
       "url": "https://www.youtube.com/watch?v=-81Eh_orZ20",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
@@ -805,17 +871,6 @@
       "region": "Canada",
       "publishedAt": "2026-12-08T12:40:07.000Z",
       "thumbnail": "https://i.ytimg.com/vi/EwCE3rgkE7w/hqdefault.jpg"
-    },
-    {
-      "id": "sADEfJXg9Jo",
-      "videoId": "sADEfJXg9Jo",
-      "title": "Mercedes-Benz S-Class facelift review - The big S plugs in | First Drive | Autocar India",
-      "url": "https://www.youtube.com/watch?v=sADEfJXg9Jo",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-08T11:00:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/sADEfJXg9Jo/hqdefault.jpg"
     },
     {
       "id": "6sZUlfKNslM",
@@ -2105,17 +2160,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ONW_kK7b_ts/hqdefault.jpg"
     },
     {
-      "id": "429yT-_OnrE",
-      "videoId": "429yT-_OnrE",
-      "title": "Big Changes to the Car Industry (Toyota and Honda Team Up and Cheap non-EV Truck Comes to US)",
-      "url": "https://www.youtube.com/watch?v=429yT-_OnrE",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-11-22T17:59:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/429yT-_OnrE/hqdefault.jpg"
-    },
-    {
       "id": "j-s2rY1D3gE",
       "videoId": "j-s2rY1D3gE",
       "title": "Gas Powered Kids Car! 👀",
@@ -2158,50 +2202,6 @@
       "region": "Global",
       "publishedAt": "2026-11-22T10:00:30.000Z",
       "thumbnail": "https://i.ytimg.com/vi/srJXQyim-tQ/hqdefault.jpg"
-    },
-    {
-      "id": "DdButavmnhM",
-      "videoId": "DdButavmnhM",
-      "title": "Would You Try This Homemade Cable Cart?! 😳",
-      "url": "https://www.youtube.com/shorts/DdButavmnhM",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-21T17:00:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/DdButavmnhM/hqdefault.jpg"
-    },
-    {
-      "id": "G2KKlTbcuhM",
-      "videoId": "G2KKlTbcuhM",
-      "title": "How To Fix A Dead Battery (Parasitic Draw)",
-      "url": "https://www.youtube.com/shorts/G2KKlTbcuhM",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-21T17:00:21.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/G2KKlTbcuhM/hqdefault.jpg"
-    },
-    {
-      "id": "fRY7FSlXZM0",
-      "videoId": "fRY7FSlXZM0",
-      "title": "Worlds thinnest car? 🤯",
-      "url": "https://www.youtube.com/shorts/fRY7FSlXZM0",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-21T11:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/fRY7FSlXZM0/hqdefault.jpg"
-    },
-    {
-      "id": "lBGiogIBZoc",
-      "videoId": "lBGiogIBZoc",
-      "title": "How To Fix A Dead Battery (Parasitic Draw)",
-      "url": "https://www.youtube.com/shorts/lBGiogIBZoc",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-21T02:00:39.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/lBGiogIBZoc/hqdefault.jpg"
     }
   ]
 }
