@@ -1,8 +1,162 @@
 {
-  "updatedAt": "2026-12-12T09:31:53.132Z",
+  "updatedAt": "2026-12-13T04:23:36.501Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "v1vreMeVvsA",
+      "videoId": "v1vreMeVvsA",
+      "title": "Toyota’s 745-Mile Battery: Is This Finally the End of Gas Cars?",
+      "url": "https://www.youtube.com/watch?v=v1vreMeVvsA",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-12T21:48:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/v1vreMeVvsA/hqdefault.jpg"
+    },
+    {
+      "id": "YFLyemAoLFs",
+      "videoId": "YFLyemAoLFs",
+      "title": "После Toyota пересаживаешься на Voyah, общий контраст примерно такой же, как на Тойоте после Нивы",
+      "url": "https://www.youtube.com/shorts/YFLyemAoLFs",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-12T20:45:10.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/YFLyemAoLFs/hqdefault.jpg"
+    },
+    {
+      "id": "3DQ8Lq0Xptc",
+      "videoId": "3DQ8Lq0Xptc",
+      "title": "А ты знал, что оппозитные Subaru особо ценятся любителями малой авиации по всему миру",
+      "url": "https://www.youtube.com/shorts/3DQ8Lq0Xptc",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-12T20:45:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/3DQ8Lq0Xptc/hqdefault.jpg"
+    },
+    {
+      "id": "um-e21v0KYQ",
+      "videoId": "um-e21v0KYQ",
+      "title": "What's The Craziest Car You Can Buy With No Budget?",
+      "url": "https://www.youtube.com/shorts/um-e21v0KYQ",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-12T20:00:03.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/um-e21v0KYQ/hqdefault.jpg"
+    },
+    {
+      "id": "vJEhqU7Jw3g",
+      "videoId": "vJEhqU7Jw3g",
+      "title": "My NEW FERRARI Has ARRIVED... BUT...",
+      "url": "https://www.youtube.com/watch?v=vJEhqU7Jw3g",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
+      "region": "UK",
+      "publishedAt": "2026-12-12T19:30:35.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/vJEhqU7Jw3g/hqdefault.jpg"
+    },
+    {
+      "id": "zcMJsJWwLpk",
+      "videoId": "zcMJsJWwLpk",
+      "title": "Joyce Snaps Some Sense Into Bruce After His Breakup | St. Denis Medical",
+      "url": "https://www.youtube.com/watch?v=zcMJsJWwLpk",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-12T19:00:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/zcMJsJWwLpk/hqdefault.jpg"
+    },
+    {
+      "id": "iyXpqyD4VSI",
+      "videoId": "iyXpqyD4VSI",
+      "title": "Как быстро электромобили теряют в цене?",
+      "url": "https://www.youtube.com/shorts/iyXpqyD4VSI",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-12T17:19:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/iyXpqyD4VSI/hqdefault.jpg"
+    },
+    {
+      "id": "GH_oB7sQKsQ",
+      "videoId": "GH_oB7sQKsQ",
+      "title": "Водители на форумах всё чаще жалуются на яркие стоп-сигналы китайских машин",
+      "url": "https://www.youtube.com/shorts/GH_oB7sQKsQ",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-12T17:18:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/GH_oB7sQKsQ/hqdefault.jpg"
+    },
+    {
+      "id": "yQfRXFYeKs0",
+      "videoId": "yQfRXFYeKs0",
+      "title": "Boomer Mechanic Ball Knowledge",
+      "url": "https://www.youtube.com/shorts/yQfRXFYeKs0",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-12T17:00:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yQfRXFYeKs0/hqdefault.jpg"
+    },
+    {
+      "id": "yone8dJp80U",
+      "videoId": "yone8dJp80U",
+      "title": "Anything for recognition 🏅 #StDenisMedical #NBC #FallTV #ComedyTV #Mockumentary",
+      "url": "https://www.youtube.com/shorts/yone8dJp80U",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-12T17:00:10.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yone8dJp80U/hqdefault.jpg"
+    },
+    {
+      "id": "9Q7iKmnssOU",
+      "videoId": "9Q7iKmnssOU",
+      "title": "Dacia: Dieses Preis-Leistungs-Verhältnis ist unschlagbar #shorts",
+      "url": "https://www.youtube.com/shorts/9Q7iKmnssOU",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-12T15:04:46.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/9Q7iKmnssOU/hqdefault.jpg"
+    },
+    {
+      "id": "6u8bQok6lTk",
+      "videoId": "6u8bQok6lTk",
+      "title": "RAM TRX SRT & RHO | Killing Our Brain Cells",
+      "url": "https://www.youtube.com/watch?v=6u8bQok6lTk",
+      "channel": "savagegeese",
+      "category": "Техника и подробные обзоры",
+      "region": "USA",
+      "publishedAt": "2026-12-12T14:00:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/6u8bQok6lTk/hqdefault.jpg"
+    },
+    {
+      "id": "kYCogkJI5L4",
+      "videoId": "kYCogkJI5L4",
+      "title": "Skods Kylaq: Kochi to Kanpur | Branded Content #shorts",
+      "url": "https://www.youtube.com/shorts/kYCogkJI5L4",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-12T12:30:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/kYCogkJI5L4/hqdefault.jpg"
+    },
+    {
+      "id": "YvcPESf8koY",
+      "videoId": "YvcPESf8koY",
+      "title": "Cupra-Sound im Test: Raumschiffgeräusche nerven auf der Autobahn #shorts",
+      "url": "https://www.youtube.com/shorts/YvcPESf8koY",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-12T10:03:36.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/YvcPESf8koY/hqdefault.jpg"
+    },
     {
       "id": "X6VPx4k5rT0",
       "videoId": "X6VPx4k5rT0",
@@ -257,28 +411,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5NR8yKFS_jM/hqdefault.jpg"
     },
     {
-      "id": "XIA60_6Dtgs",
-      "videoId": "XIA60_6Dtgs",
-      "title": "These Are Their Stories | NBC100: The Live Celebration",
-      "url": "https://www.youtube.com/watch?v=XIA60_6Dtgs",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T06:39:16.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/XIA60_6Dtgs/hqdefault.jpg"
-    },
-    {
-      "id": "KtuRiJYttow",
-      "videoId": "KtuRiJYttow",
-      "title": "100 years young! #NBC100 #LiveCelebration #NBC #TheCountdown",
-      "url": "https://www.youtube.com/shorts/KtuRiJYttow",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T06:37:26.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/KtuRiJYttow/hqdefault.jpg"
-    },
-    {
       "id": "5Ce_pll85Ts",
       "videoId": "5Ce_pll85Ts",
       "title": "How many bags can you fit in the Tesla Model Y L? #shorts",
@@ -446,7 +578,7 @@
     {
       "id": "_p-RYX4BK5I",
       "videoId": "_p-RYX4BK5I",
-      "title": "What is the 2027 Geely E5?",
+      "title": "BANNED in USA but not CANADA! 2027 Geely E5",
       "url": "https://www.youtube.com/watch?v=_p-RYX4BK5I",
       "channel": "TheStraightPipes",
       "category": "Тест-драйвы",
@@ -664,17 +796,6 @@
       "thumbnail": "https://i.ytimg.com/vi/NQ5g9IMYRiI/hqdefault.jpg"
     },
     {
-      "id": "gVegAIM4Ffg",
-      "videoId": "gVegAIM4Ffg",
-      "title": "Главные фишки Лады Азимут, которые никто не ожидал от модели «АвтоВАЗа»",
-      "url": "https://www.youtube.com/shorts/gVegAIM4Ffg",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-09T14:13:20.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/gVegAIM4Ffg/hqdefault.jpg"
-    },
-    {
       "id": "rezBa1eqrrM",
       "videoId": "rezBa1eqrrM",
       "title": "Bentley Bentayga Speed | Sticker Shock, Big Power",
@@ -783,17 +904,6 @@
       "region": "UK",
       "publishedAt": "2026-12-09T06:30:38.000Z",
       "thumbnail": "https://i.ytimg.com/vi/qoqkA77tgKE/hqdefault.jpg"
-    },
-    {
-      "id": "YT0eIP0A58Q",
-      "videoId": "YT0eIP0A58Q",
-      "title": "Cybersecurity Dialogues Teaser | Ep. 5 #shorts",
-      "url": "https://www.youtube.com/shorts/YT0eIP0A58Q",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-09T06:29:10.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/YT0eIP0A58Q/hqdefault.jpg"
     },
     {
       "id": "Dne-GiSCJXs",
@@ -972,28 +1082,6 @@
       "thumbnail": "https://i.ytimg.com/vi/w6Y7EISgc3s/hqdefault.jpg"
     },
     {
-      "id": "r-6O352aFOg",
-      "videoId": "r-6O352aFOg",
-      "title": "Не пропусти главные автомобильные новости последних дней",
-      "url": "https://www.youtube.com/shorts/r-6O352aFOg",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-07T13:34:48.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/r-6O352aFOg/hqdefault.jpg"
-    },
-    {
-      "id": "tzYwCP1HeKk",
-      "videoId": "tzYwCP1HeKk",
-      "title": "У Rockstar море денег, так почему же в GTA нет настоящих машин? #авто #тачки",
-      "url": "https://www.youtube.com/shorts/tzYwCP1HeKk",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-07T13:27:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/tzYwCP1HeKk/hqdefault.jpg"
-    },
-    {
       "id": "6gfvX26FBEo",
       "videoId": "6gfvX26FBEo",
       "title": "My First EVER Dirt Late Model Race - THE DOME!",
@@ -1036,17 +1124,6 @@
       "region": "UK",
       "publishedAt": "2026-12-06T15:04:34.000Z",
       "thumbnail": "https://i.ytimg.com/vi/5fWsOqfClLE/hqdefault.jpg"
-    },
-    {
-      "id": "QnVjM9SZXNs",
-      "videoId": "QnVjM9SZXNs",
-      "title": "Mercedes Benz G-class - отзывы владельцев",
-      "url": "https://www.youtube.com/watch?v=QnVjM9SZXNs",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-06T14:06:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/QnVjM9SZXNs/hqdefault.jpg"
     },
     {
       "id": "zJolxAFmqWo",
@@ -1313,17 +1390,6 @@
       "thumbnail": "https://i.ytimg.com/vi/O-vccak2uzQ/hqdefault.jpg"
     },
     {
-      "id": "0lZxPnGeSR0",
-      "videoId": "0lZxPnGeSR0",
-      "title": "Mercedes GLB: So viel Platz und Stauraum steckt drin #shorts",
-      "url": "https://www.youtube.com/shorts/0lZxPnGeSR0",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-03T10:02:48.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/0lZxPnGeSR0/hqdefault.jpg"
-    },
-    {
       "id": "XRT5jf1DDxU",
       "videoId": "XRT5jf1DDxU",
       "title": "SavageGeese Boyz Club Livestream | How to Win at Losing",
@@ -1388,17 +1454,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-02T17:53:27.000Z",
       "thumbnail": "https://i.ytimg.com/vi/0Uepoq9Dtgs/hqdefault.jpg"
-    },
-    {
-      "id": "RZiEHgZv05A",
-      "videoId": "RZiEHgZv05A",
-      "title": "Mercedes-Tür schleift: Dieser Qualitätsmangel fiel uns auf #shorts",
-      "url": "https://www.youtube.com/shorts/RZiEHgZv05A",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-02T15:02:40.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/RZiEHgZv05A/hqdefault.jpg"
     },
     {
       "id": "fH6Kp8uZNBo",
@@ -2050,17 +2105,6 @@
       "thumbnail": "https://i.ytimg.com/vi/cCmfUWhxOrY/hqdefault.jpg"
     },
     {
-      "id": "GJqzRHXsNFI",
-      "videoId": "GJqzRHXsNFI",
-      "title": "This Massive Recall Shows Why I Stopped Recommending Hondas After 57 Years (635K Cars!)",
-      "url": "https://www.youtube.com/watch?v=GJqzRHXsNFI",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-11-23T23:29:16.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/GJqzRHXsNFI/hqdefault.jpg"
-    },
-    {
       "id": "Y611va183Sw",
       "videoId": "Y611va183Sw",
       "title": "FERRARI GOT IT RIGHT! The Reason to Buy a 296 Challenge Stradale",
@@ -2158,50 +2202,6 @@
       "region": "UK",
       "publishedAt": "2026-11-22T18:00:33.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ONW_kK7b_ts/hqdefault.jpg"
-    },
-    {
-      "id": "j-s2rY1D3gE",
-      "videoId": "j-s2rY1D3gE",
-      "title": "Gas Powered Kids Car! 👀",
-      "url": "https://www.youtube.com/shorts/j-s2rY1D3gE",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-22T17:00:40.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/j-s2rY1D3gE/hqdefault.jpg"
-    },
-    {
-      "id": "ZVe-Qc7FP28",
-      "videoId": "ZVe-Qc7FP28",
-      "title": "How To Fix A Dead Battery (Parasitic Draw)",
-      "url": "https://www.youtube.com/shorts/ZVe-Qc7FP28",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-22T17:00:13.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZVe-Qc7FP28/hqdefault.jpg"
-    },
-    {
-      "id": "ebQ8KUzzGlo",
-      "videoId": "ebQ8KUzzGlo",
-      "title": "Купил DODGE — Попал на 12.000.000₽",
-      "url": "https://www.youtube.com/watch?v=ebQ8KUzzGlo",
-      "channel": "Максим Шелков",
-      "category": "Проверка автомобилей",
-      "region": "Россия",
-      "publishedAt": "2026-11-22T15:01:31.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ebQ8KUzzGlo/hqdefault.jpg"
-    },
-    {
-      "id": "srJXQyim-tQ",
-      "videoId": "srJXQyim-tQ",
-      "title": "This or a Jet ski? 😂",
-      "url": "https://www.youtube.com/shorts/srJXQyim-tQ",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-22T10:00:30.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/srJXQyim-tQ/hqdefault.jpg"
     }
   ]
 }
