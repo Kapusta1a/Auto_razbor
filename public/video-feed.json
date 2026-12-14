@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-14T13:20:42.450Z",
+  "updatedAt": "2026-12-14T13:59:57.092Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "pNV0fSIBMk0",
+      "videoId": "pNV0fSIBMk0",
+      "title": "TVS Ronin gets a new Pangong Teal colour #shorts",
+      "url": "https://www.youtube.com/shorts/pNV0fSIBMk0",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-14T13:30:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/pNV0fSIBMk0/hqdefault.jpg"
+    },
     {
       "id": "qoxvI9kYxwA",
       "videoId": "qoxvI9kYxwA",
@@ -530,17 +541,6 @@
       "region": "UK",
       "publishedAt": "2026-12-11T14:59:28.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Wr3Y0l7EUyk/hqdefault.jpg"
-    },
-    {
-      "id": "5bWgJ6-1QJQ",
-      "videoId": "5bWgJ6-1QJQ",
-      "title": "Volkswagen Virtus Facelift walkaround – More than meets the eye | First Look | Autocar India",
-      "url": "https://www.youtube.com/watch?v=5bWgJ6-1QJQ",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-11T11:16:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/5bWgJ6-1QJQ/hqdefault.jpg"
     },
     {
       "id": "YoKMWmaB_2A",
