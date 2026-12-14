@@ -1254,7 +1254,37 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.734Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Япония"
+      ],
+      "specifications": [
+        {
+          "market": "Япония",
+          "variant": "2.4G, седан, 2WD (ACV40), модельный год 2009",
+          "engine": "2AZ-FE, рядный 4-цилиндровый DOHC VVT-i",
+          "displacement": "2 362 см³",
+          "fuel": "Неэтилированный бензин",
+          "power": "167 PS (123 кВт) при 6 000 об/мин",
+          "torque": "224 Н·м при 4 000 об/мин",
+          "transmission": "5-ступенчатый автомат Super ECT",
+          "drivetrain": "Передний привод (FF)",
+          "fuelConsumptionCombined": "11,4 км/л (японский цикл 10·15)",
+          "fuelTank": "70 л",
+          "length": "4 815 мм",
+          "width": "1 820 мм",
+          "height": "1 470 мм",
+          "wheelbase": "2 775 мм",
+          "curbWeight": "1 500 кг",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://global.toyota/jp/detail/1509914",
+          "sourceLabel": "Toyota Motor Corporation — официальный пресс-релиз о модернизации Camry для Японии, 13.01.2009: 2AZ-FE 2.4L, 2WD и 5 Super ECT",
+          "secondarySource": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CAMRY/200901/10053262/",
+          "secondarySourceLabel": "Toyota Motor Corporation — официальный каталог Camry G, ACV40, январь 2009: двигатель, мощность, момент, размеры, масса, бак, число мест и расход 10·15"
+        }
+      ],
+      "researchUrl": "https://global.toyota/jp/detail/1509914"
     },
     {
       "id": "toyota-camry-camry-2007-2007",
