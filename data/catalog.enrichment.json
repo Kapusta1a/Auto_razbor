@@ -1405,7 +1405,21 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.819Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "SE, седан, 2.0L, Dynamic-Shift CVT, модельный год 2020",
+          "engine": "M20A-FKS, рядный 4-цилиндровый Dynamic Force",
+          "displacement": "1 987 см³ (2.0 л)",
+          "fuel": "Бензин",
+          "power": "169 hp при 6 600 об/мин",
+          "torque": "151 lb-ft при 4 800 об/мин",
+          "transmission": "Dynamic-Shift CVT",
+          "source": "https://pressroom.toyota.com/all-new-2020-toyota-corolla-ready-to-rock-the-sedan-world/",
+          "sourceLabel": "Toyota USA Newsroom — All-New 2020 Toyota Corolla Ready to Rock the Sedan World, 15.11.2018; двигатель 2.0L для SE/XSE и Dynamic-Shift CVT"
+        }
+      ]
     },
     {
       "id": "toyota-corolla-corolla-sedan-2019-2019",
