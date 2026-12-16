@@ -1293,7 +1293,70 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.757Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "США"
+      ],
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "2.4 бензин, седан, 5AT, модельный год 2007",
+          "engine": "2AZ-FE, рядный 4-цилиндровый VVT-i",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин",
+          "power": "158 hp при 6 000 об/мин",
+          "torque": "219 Н·м при 4 000 об/мин",
+          "transmission": "5-ступенчатый автомат",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "24 mpg (цикл EPA)",
+          "fuelConsumptionHighway": "33 mpg (цикл EPA)",
+          "length": "4 805 мм",
+          "width": "1 820 мм",
+          "height": "1 460 мм",
+          "wheelbase": "2 775 мм",
+          "source": "https://global.toyota/en/newsroom/corporate/25616832.html",
+          "sourceLabel": "Toyota Motor Corporation — официальные характеристики Camry 2007, США, 2.4L 5AT, 10.01.2006"
+        },
+        {
+          "market": "США",
+          "variant": "2.4 бензин, седан, 5MT, модельный год 2007",
+          "engine": "2AZ-FE, рядный 4-цилиндровый VVT-i",
+          "displacement": "2 362 см³",
+          "fuel": "Бензин",
+          "power": "158 hp при 6 000 об/мин",
+          "torque": "219 Н·м при 4 000 об/мин",
+          "transmission": "5-ступенчатая механическая",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "24 mpg (цикл EPA)",
+          "fuelConsumptionHighway": "34 mpg (цикл EPA)",
+          "length": "4 805 мм",
+          "width": "1 820 мм",
+          "height": "1 460 мм",
+          "wheelbase": "2 775 мм",
+          "source": "https://global.toyota/en/newsroom/corporate/25616832.html",
+          "sourceLabel": "Toyota Motor Corporation — официальные характеристики Camry 2007, США, 2.4L 5MT, 10.01.2006"
+        },
+        {
+          "market": "США",
+          "variant": "3.5 V6 бензин, седан, 6AT, модельный год 2007",
+          "engine": "2GR-FE, V6 DOHC Dual VVT-i",
+          "displacement": "3 456 см³",
+          "fuel": "Бензин",
+          "power": "268 hp при 6 200 об/мин",
+          "torque": "337 Н·м при 4 700 об/мин",
+          "transmission": "6-ступенчатый автомат",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "22 mpg (цикл EPA)",
+          "fuelConsumptionHighway": "31 mpg (цикл EPA)",
+          "length": "4 805 мм",
+          "width": "1 820 мм",
+          "height": "1 460 мм",
+          "wheelbase": "2 775 мм",
+          "source": "https://global.toyota/en/newsroom/corporate/25616832.html",
+          "sourceLabel": "Toyota Motor Corporation — официальные характеристики Camry 2007, США, 3.5L V6 6AT, 10.01.2006"
+        }
+      ],
+      "researchUrl": "https://global.toyota/en/newsroom/corporate/25616832.html"
     },
     {
       "id": "toyota-camry-camry-2004-2004",
