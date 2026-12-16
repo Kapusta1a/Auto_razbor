@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-16T08:31:57.570Z",
+  "updatedAt": "2026-12-16T13:24:31.084Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "KX1DTG6I_r0",
+      "videoId": "KX1DTG6I_r0",
+      "title": "Audi Q3 vs BMW X1 LWB vs Mercedes-Benz GLA vs Mini Countryman | Rs 50 lakh SUVs | Autocar India",
+      "url": "https://www.youtube.com/watch?v=KX1DTG6I_r0",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-16T12:00:13.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/KX1DTG6I_r0/hqdefault.jpg"
+    },
+    {
+      "id": "Fr_amPfYlgs",
+      "videoId": "Fr_amPfYlgs",
+      "title": "Клубный сервис в прямом эфире!",
+      "url": "https://www.youtube.com/watch?v=Fr_amPfYlgs",
+      "channel": "Клубный сервис",
+      "category": "Ремонт и надёжность",
+      "region": "Россия",
+      "publishedAt": "2026-12-16T11:57:49.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Fr_amPfYlgs/hqdefault.jpg"
+    },
+    {
+      "id": "HEtjtu1BNA4",
+      "videoId": "HEtjtu1BNA4",
+      "title": "Электромобиль Атом стал ещё быстрее. Ты вообще в курсе, за сколько он разгоняется до сотни?",
+      "url": "https://www.youtube.com/shorts/HEtjtu1BNA4",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-16T11:44:48.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/HEtjtu1BNA4/hqdefault.jpg"
+    },
+    {
+      "id": "lsROeNf5Fcc",
+      "videoId": "lsROeNf5Fcc",
+      "title": "Объявлен автомобиль года в Японии! И нет, почему-то это не Toyota Mark II 😅",
+      "url": "https://www.youtube.com/shorts/lsROeNf5Fcc",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-16T11:44:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/lsROeNf5Fcc/hqdefault.jpg"
+    },
+    {
+      "id": "OWVl74TSiBM",
+      "videoId": "OWVl74TSiBM",
+      "title": "Угони ТАЧКУ соперника за 90 МИНУТ! Амир Гурбанов, Лунаком, Газан, Карен Макарена",
+      "url": "https://www.youtube.com/watch?v=OWVl74TSiBM",
+      "channel": "Жекич Дубровский",
+      "category": "Автопроекты",
+      "region": "Россия",
+      "publishedAt": "2026-12-16T10:35:29.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/OWVl74TSiBM/hqdefault.jpg"
+    },
+    {
+      "id": "DFRrHTcafnE",
+      "videoId": "DFRrHTcafnE",
+      "title": "How did farmers get water to their cattle sheds 100 years ago, a Grenadier arrives & fencing update",
+      "url": "https://www.youtube.com/watch?v=DFRrHTcafnE",
+      "channel": "Harry's Garage",
+      "category": "Обзоры и классика",
+      "region": "UK",
+      "publishedAt": "2026-12-16T10:00:16.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/DFRrHTcafnE/hqdefault.jpg"
+    },
     {
       "id": "ZOnzbr5Vpq0",
       "videoId": "ZOnzbr5Vpq0",
@@ -94,7 +160,7 @@
     {
       "id": "CmfgWzVegu8",
       "videoId": "CmfgWzVegu8",
-      "title": "This Tiny SUV Could Start a Revolution | 4K",
+      "title": "This Tiny SUV Could Start A Revolution | 4K",
       "url": "https://www.youtube.com/watch?v=CmfgWzVegu8",
       "channel": "Top Gear",
       "category": "Обзоры и автокультура",
@@ -442,17 +508,6 @@
       "region": "UK",
       "publishedAt": "2026-12-14T06:30:14.000Z",
       "thumbnail": "https://i.ytimg.com/vi/NqZyHzXtq5Q/hqdefault.jpg"
-    },
-    {
-      "id": "BhvW9Q0QSHw",
-      "videoId": "BhvW9Q0QSHw",
-      "title": "Mercedes S-Class gets with 15 airbags! #shorts",
-      "url": "https://www.youtube.com/shorts/BhvW9Q0QSHw",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-14T06:16:30.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/BhvW9Q0QSHw/hqdefault.jpg"
     },
     {
       "id": "jJ0vtWQKSwc",
@@ -983,17 +1038,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8L4c-IhYDNI/hqdefault.jpg"
     },
     {
-      "id": "F_UXo_drV9w",
-      "videoId": "F_UXo_drV9w",
-      "title": "Haval H3 2026 1.5T (143 л.с.) 2WD DCT Премиум - видеообзор",
-      "url": "https://www.youtube.com/watch?v=F_UXo_drV9w",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-10T16:08:15.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/F_UXo_drV9w/hqdefault.jpg"
-    },
-    {
       "id": "TEH-KmwHEpo",
       "videoId": "TEH-KmwHEpo",
       "title": "Lada Azimut 2026 - Часть 2. Финалочка!",
@@ -1135,17 +1179,6 @@
       "region": "UK",
       "publishedAt": "2026-12-09T15:00:13.000Z",
       "thumbnail": "https://i.ytimg.com/vi/VE3AszSXDPg/hqdefault.jpg"
-    },
-    {
-      "id": "y0E-kS-CbiY",
-      "videoId": "y0E-kS-CbiY",
-      "title": "Haval Dargo 2026 2.0T (200 л.с.) 4WD DCT Техно+ - видеообзор",
-      "url": "https://www.youtube.com/watch?v=y0E-kS-CbiY",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-09T14:30:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/y0E-kS-CbiY/hqdefault.jpg"
     },
     {
       "id": "rezBa1eqrrM",
@@ -2169,39 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-27T11:40:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Sj4DNUp8Xb8/hqdefault.jpg"
-    },
-    {
-      "id": "TRL3G_63qAM",
-      "videoId": "TRL3G_63qAM",
-      "title": "ОСТАТЬСЯ БЕЗ ШТАНОВ! ￼ НОВЫЙ КИТАЕЦ против СТАРОЙ BMW? Что дороже в содержании ￼",
-      "url": "https://www.youtube.com/watch?v=TRL3G_63qAM",
-      "channel": "Лиса Рулит",
-      "category": "Покупка и тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-11-27T07:31:49.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/TRL3G_63qAM/hqdefault.jpg"
-    },
-    {
-      "id": "JbSBLdGPF4s",
-      "videoId": "JbSBLdGPF4s",
-      "title": "Selling a Bugatti Veyron Too Soon",
-      "url": "https://www.youtube.com/shorts/JbSBLdGPF4s",
-      "channel": "Doug DeMuro",
-      "category": "Обзоры автомобилей",
-      "region": "USA",
-      "publishedAt": "2026-11-26T20:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/JbSBLdGPF4s/hqdefault.jpg"
-    },
-    {
-      "id": "4MBjllYh2ME",
-      "videoId": "4MBjllYh2ME",
-      "title": "AVATR 07 — первый гибрид марки в России! Подробный обзор и тест драйв. Цены, динамика, комплектации",
-      "url": "https://www.youtube.com/watch?v=4MBjllYh2ME",
-      "channel": "Александр Михельсон TV",
-      "category": "Обзоры",
-      "region": "Россия",
-      "publishedAt": "2026-11-26T13:45:22.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4MBjllYh2ME/hqdefault.jpg"
     }
   ]
 }
