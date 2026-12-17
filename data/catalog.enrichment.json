@@ -1491,7 +1491,35 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.827Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "США"
+      ],
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "LE, седан, 1.8 бензин, CVTi-S, модельный год 2019",
+          "engine": "1.8 L, рядный 4-цилиндровый бензиновый (код двигателя в брошюре комплектации не указан)",
+          "displacement": "1 798 см³",
+          "fuel": "Неэтилированный бензин",
+          "power": "132 hp при 6 000 об/мин",
+          "transmission": "Бесступенчатая CVTi-S",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "8,4 л/100 км (28 mpg, оценка EPA)",
+          "fuelConsumptionHighway": "6,5 л/100 км (36 mpg, оценка EPA)",
+          "fuelConsumptionCombined": "7,4 л/100 км (32 mpg, оценка EPA)",
+          "fuelTank": "50 л",
+          "length": "4 650 мм",
+          "width": "1 776 мм",
+          "height": "1 455 мм",
+          "wheelbase": "2 700 мм",
+          "source": "https://www.toyotacertified.com/content/dam/tcuv/sections/brochures/en/corolla/2019_corolla_ebrochure.pdf",
+          "sourceLabel": "Toyota USA — Corolla 2019 eBrochure: комплектация LE, двигатель 1.8L 132 hp, CVTi-S и EPA fuel economy; Toyota Corolla 2019 Owner's Manual, раздел 9-1 Specifications: объём 1 798 см³, бак 50 л и габариты",
+          "secondarySource": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2019-corolla.pdf",
+          "secondarySourceLabel": "Toyota Corolla 2019 Owner's Manual, раздел 9-1 Specifications, стр. 539–540"
+        }
+      ],
+      "researchUrl": "https://www.toyotacertified.com/content/dam/tcuv/sections/brochures/en/corolla/2019_corolla_ebrochure.pdf"
     },
     {
       "id": "toyota-corolla-corolla-sedan-2016-2016",
