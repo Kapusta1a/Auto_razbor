@@ -1528,7 +1528,28 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.836Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "1.8 LE Sedan, CVTi-S, модельный год 2016",
+          "engine": "2ZR-FE, рядный 4-цилиндровый DOHC 16V Dual VVT-i",
+          "displacement": "1 798 см³",
+          "fuel": "Бензин",
+          "power": "132 hp при 6 000 об/мин",
+          "torque": "173,5 Н·м (128 lb-ft) при 4 400 об/мин",
+          "transmission": "CVTi-S (бесступенчатая трансмиссия)",
+          "drivetrain": "Передний привод (FWD)",
+          "source": "https://pressroom.toyota.com/2016-toyota-corolla-debut/",
+          "sourceLabel": "Toyota USA Newsroom — 2016 Corolla: 132 hp standard 1.8L, CVTi-S availability and model-year equipment",
+          "secondarySource": "https://pressroom.toyota.com/toyota-2014-corolla-efficiency-driving-dynamics/",
+          "secondarySourceLabel": "Toyota USA Newsroom — 1.8L 2ZR-FE technical specification: 1,798 cc, 132 hp and 128 lb-ft; same E170 powertrain family"
+        }
+      ],
+      "markets": [
+        "США"
+      ],
+      "researchUrl": "https://pressroom.toyota.com/2016-toyota-corolla-debut/"
     },
     {
       "id": "toyota-corolla-corolla-sedan-2013-2013",
