@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-17T22:02:24.128Z",
+  "updatedAt": "2026-12-18T05:18:26.011Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "-T-4BOh7nM4",
+      "videoId": "-T-4BOh7nM4",
+      "title": "57-Year Mechanic: How to Buy the Best Car (So You \"Don’t End Up Buying Junk\")",
+      "url": "https://www.youtube.com/watch?v=-T-4BOh7nM4",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-18T00:30:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/-T-4BOh7nM4/hqdefault.jpg"
+    },
+    {
+      "id": "lfU0J7YlI7k",
+      "videoId": "lfU0J7YlI7k",
+      "title": "What Could Possibly Replace a Radial-Powered Meyers Manx?",
+      "url": "https://www.youtube.com/shorts/lfU0J7YlI7k",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-17T23:00:11.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/lfU0J7YlI7k/hqdefault.jpg"
+    },
     {
       "id": "Zfb0ghFaVvc",
       "videoId": "Zfb0ghFaVvc",
@@ -1995,17 +2017,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_Nq7C_j6qXA/hqdefault.jpg"
     },
     {
-      "id": "2IyRI_ZfYak",
-      "videoId": "2IyRI_ZfYak",
-      "title": "Stop Buying Fancy Computerized Cars! (New AI Chip Crisis & EV Phantom Braking Recall)",
-      "url": "https://www.youtube.com/watch?v=2IyRI_ZfYak",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-12-01T00:51:44.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/2IyRI_ZfYak/hqdefault.jpg"
-    },
-    {
       "id": "Dm6QBto4ejM",
       "videoId": "Dm6QBto4ejM",
       "title": "УГАДАЙ КОНТЕЙНЕР - ЗАБЕРИ ТАЧКУ! Масленников, Макар, Мага, Дава, Булкин, Ликс, Мозгов, Kickdown",
@@ -2158,17 +2169,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-29T09:41:15.000Z",
       "thumbnail": "https://i.ytimg.com/vi/-EKQZ--VMjU/hqdefault.jpg"
-    },
-    {
-      "id": "SOVs7wPfizs",
-      "videoId": "SOVs7wPfizs",
-      "title": "The One Car Hoovie Would Buy Back",
-      "url": "https://www.youtube.com/shorts/SOVs7wPfizs",
-      "channel": "Doug DeMuro",
-      "category": "Обзоры автомобилей",
-      "region": "USA",
-      "publishedAt": "2026-11-28T20:00:20.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/SOVs7wPfizs/hqdefault.jpg"
     },
     {
       "id": "4arZIKrCedY",
