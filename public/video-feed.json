@@ -1,12 +1,56 @@
 {
-  "updatedAt": "2026-12-18T05:18:26.011Z",
+  "updatedAt": "2026-12-18T12:41:29.954Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
     {
+      "id": "oh09WwTC9gw",
+      "videoId": "oh09WwTC9gw",
+      "title": "Новости ks-auto.ru",
+      "url": "https://www.youtube.com/shorts/oh09WwTC9gw",
+      "channel": "Клубный сервис",
+      "category": "Ремонт и надёжность",
+      "region": "Россия",
+      "publishedAt": "2026-12-18T12:32:47.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/oh09WwTC9gw/hqdefault.jpg"
+    },
+    {
+      "id": "CwvmQBiDW2U",
+      "videoId": "CwvmQBiDW2U",
+      "title": "Mercedes-Benz Classic Car Rally 2026 - The cars that made Merc a legend | Feature | Autocar India",
+      "url": "https://www.youtube.com/watch?v=CwvmQBiDW2U",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-18T11:30:24.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CwvmQBiDW2U/hqdefault.jpg"
+    },
+    {
+      "id": "AkgWA3jnq0o",
+      "videoId": "AkgWA3jnq0o",
+      "title": "Volkswagen Virtus Facelift track drive review - Better than ever | First Drive | Autocar India",
+      "url": "https://www.youtube.com/watch?v=AkgWA3jnq0o",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-18T05:30:37.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/AkgWA3jnq0o/hqdefault.jpg"
+    },
+    {
+      "id": "9GWfXymsl8k",
+      "videoId": "9GWfXymsl8k",
+      "title": "Mercedes-Benz S680 Guard comes with a driver training program #shorts",
+      "url": "https://www.youtube.com/shorts/9GWfXymsl8k",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-18T05:27:16.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/9GWfXymsl8k/hqdefault.jpg"
+    },
+    {
       "id": "-T-4BOh7nM4",
       "videoId": "-T-4BOh7nM4",
-      "title": "57-Year Mechanic: How to Buy the Best Car (So You \"Don’t End Up Buying Junk\")",
+      "title": "How to Buy a \"Pretty Much Indestructible\" New Car for $31,000",
       "url": "https://www.youtube.com/watch?v=-T-4BOh7nM4",
       "channel": "Scotty Kilmer",
       "category": "Советы по обслуживанию",
@@ -695,39 +739,6 @@
       "region": "UK",
       "publishedAt": "2026-12-14T09:30:06.000Z",
       "thumbnail": "https://i.ytimg.com/vi/3wkjXP3XJr4/hqdefault.jpg"
-    },
-    {
-      "id": "t6pME_QRgbk",
-      "videoId": "t6pME_QRgbk",
-      "title": "TVS iQube ST with Android Auto showcased #shorts",
-      "url": "https://www.youtube.com/shorts/t6pME_QRgbk",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-14T08:30:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/t6pME_QRgbk/hqdefault.jpg"
-    },
-    {
-      "id": "vQHDhL0sja4",
-      "videoId": "vQHDhL0sja4",
-      "title": "Which colour is your pick for the VW Virtus facelift? #shorts",
-      "url": "https://www.youtube.com/shorts/vQHDhL0sja4",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-14T07:30:16.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/vQHDhL0sja4/hqdefault.jpg"
-    },
-    {
-      "id": "nuIUVH5QGM4",
-      "videoId": "nuIUVH5QGM4",
-      "title": "VW Virtus facelift is monsoon ready #shorts",
-      "url": "https://www.youtube.com/shorts/nuIUVH5QGM4",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-14T07:00:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/nuIUVH5QGM4/hqdefault.jpg"
     },
     {
       "id": "jJ0vtWQKSwc",
@@ -2191,17 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-28T16:00:39.000Z",
       "thumbnail": "https://i.ytimg.com/vi/9JevrsOJaPM/hqdefault.jpg"
-    },
-    {
-      "id": "-v63fQpzdM0",
-      "videoId": "-v63fQpzdM0",
-      "title": "This Boat Costs 300K/ Week To Rent! 🫣",
-      "url": "https://www.youtube.com/shorts/-v63fQpzdM0",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-28T13:00:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/-v63fQpzdM0/hqdefault.jpg"
     }
   ]
 }
