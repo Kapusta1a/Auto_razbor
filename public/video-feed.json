@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-18T12:41:29.954Z",
+  "updatedAt": "2026-12-18T13:52:13.442Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "kCrGv_-DhcY",
+      "videoId": "kCrGv_-DhcY",
+      "title": "RIP BMW & MERCEDES! 2027 Audi SQ9 Review",
+      "url": "https://www.youtube.com/watch?v=kCrGv_-DhcY",
+      "channel": "TheStraightPipes",
+      "category": "Тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-18T13:00:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/kCrGv_-DhcY/hqdefault.jpg"
+    },
+    {
+      "id": "LdxmYnZmhw8",
+      "videoId": "LdxmYnZmhw8",
+      "title": "2027 Mercedes S-Class vs BMW 7 Series",
+      "url": "https://www.youtube.com/watch?v=LdxmYnZmhw8",
+      "channel": "Throttle House",
+      "category": "Сравнения и тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-18T13:00:01.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/LdxmYnZmhw8/hqdefault.jpg"
+    },
     {
       "id": "oh09WwTC9gw",
       "videoId": "oh09WwTC9gw",
@@ -2180,28 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-11-29T09:41:15.000Z",
       "thumbnail": "https://i.ytimg.com/vi/-EKQZ--VMjU/hqdefault.jpg"
-    },
-    {
-      "id": "4arZIKrCedY",
-      "videoId": "4arZIKrCedY",
-      "title": "Do Not Let This Guy Work On Your Car",
-      "url": "https://www.youtube.com/shorts/4arZIKrCedY",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-11-28T17:00:36.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4arZIKrCedY/hqdefault.jpg"
-    },
-    {
-      "id": "9JevrsOJaPM",
-      "videoId": "9JevrsOJaPM",
-      "title": "SavageGeese USA Made T-Shirt #cars #automobile #technology",
-      "url": "https://www.youtube.com/shorts/9JevrsOJaPM",
-      "channel": "savagegeese",
-      "category": "Техника и подробные обзоры",
-      "region": "USA",
-      "publishedAt": "2026-11-28T16:00:39.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/9JevrsOJaPM/hqdefault.jpg"
     }
   ]
 }
