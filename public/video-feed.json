@@ -1,12 +1,34 @@
 {
-  "updatedAt": "2026-12-19T13:01:07.752Z",
+  "updatedAt": "2026-12-19T17:00:58.762Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
     {
+      "id": "nOVt_MyKodk",
+      "videoId": "nOVt_MyKodk",
+      "title": "Elektroauto mit 226 PS: Wird der Frontantrieb überfordert? #shorts",
+      "url": "https://www.youtube.com/shorts/nOVt_MyKodk",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-19T15:02:28.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/nOVt_MyKodk/hqdefault.jpg"
+    },
+    {
+      "id": "wkdRQHpk7ng",
+      "videoId": "wkdRQHpk7ng",
+      "title": "How helicopters saved farmers!",
+      "url": "https://www.youtube.com/shorts/wkdRQHpk7ng",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-12-19T13:00:05.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/wkdRQHpk7ng/hqdefault.jpg"
+    },
+    {
       "id": "kVzLwSceyhY",
       "videoId": "kVzLwSceyhY",
-      "title": "Реальные цены у дилеров.  Где есть скидки?",
+      "title": "ПЫТАЮСЬ КУПИТЬ ЛАДА АЗИМУТ. Реальные цены. ИЩУ ДЕШЁВОГО КИТАЙЦА СО СКИДКАМИ",
       "url": "https://www.youtube.com/watch?v=kVzLwSceyhY",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
@@ -1478,17 +1500,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1Kdz4tV7cMU/hqdefault.jpg"
     },
     {
-      "id": "VE3AszSXDPg",
-      "videoId": "VE3AszSXDPg",
-      "title": "Als hätte man ein Auto bei Ali Express bestellt!",
-      "url": "https://www.youtube.com/watch?v=VE3AszSXDPg",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-09T15:00:13.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VE3AszSXDPg/hqdefault.jpg"
-    },
-    {
       "id": "rezBa1eqrrM",
       "videoId": "rezBa1eqrrM",
       "title": "Bentley Bentayga Speed | Sticker Shock, Big Power",
@@ -2191,17 +2202,6 @@
       "region": "Global",
       "publishedAt": "2026-11-30T13:32:15.000Z",
       "thumbnail": "https://i.ytimg.com/vi/yHpqdC7AyL0/hqdefault.jpg"
-    },
-    {
-      "id": "Hwc5-6Cc4K0",
-      "videoId": "Hwc5-6Cc4K0",
-      "title": "First Person To Say \"Nice Car\" Gets It!",
-      "url": "https://www.youtube.com/watch?v=Hwc5-6Cc4K0",
-      "channel": "Cleetus McFarland",
-      "category": "Драг и автоспорт",
-      "region": "USA",
-      "publishedAt": "2026-11-30T10:53:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Hwc5-6Cc4K0/hqdefault.jpg"
     }
   ]
 }
