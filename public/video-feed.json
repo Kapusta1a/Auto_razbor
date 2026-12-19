@@ -1,8 +1,85 @@
 {
-  "updatedAt": "2026-12-19T17:00:58.762Z",
+  "updatedAt": "2026-12-19T21:15:20.980Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "AcEDzJ1WY0k",
+      "videoId": "AcEDzJ1WY0k",
+      "title": "Bruce's UNHINGED AI song 😭 #NBC #FallTV #ComedyTV #Mockumentary",
+      "url": "https://www.youtube.com/shorts/AcEDzJ1WY0k",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-19T20:00:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/AcEDzJ1WY0k/hqdefault.jpg"
+    },
+    {
+      "id": "CHjGKkJPPkc",
+      "videoId": "CHjGKkJPPkc",
+      "title": "REVEALING My Driveway Plans! We've Got to Get This RIGHT",
+      "url": "https://www.youtube.com/watch?v=CHjGKkJPPkc",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
+      "region": "UK",
+      "publishedAt": "2026-12-19T19:30:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CHjGKkJPPkc/hqdefault.jpg"
+    },
+    {
+      "id": "8v5Cvkfdjsk",
+      "videoId": "8v5Cvkfdjsk",
+      "title": "Azimut конец Истории!",
+      "url": "https://www.youtube.com/watch?v=8v5Cvkfdjsk",
+      "channel": "Клубный сервис",
+      "category": "Ремонт и надёжность",
+      "region": "Россия",
+      "publishedAt": "2026-12-19T19:18:59.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/8v5Cvkfdjsk/hqdefault.jpg"
+    },
+    {
+      "id": "2N4RUHLzSs4",
+      "videoId": "2N4RUHLzSs4",
+      "title": "Alex & Serena Delete Joyce’s A.I. Best Friend | St. Denis Medical",
+      "url": "https://www.youtube.com/watch?v=2N4RUHLzSs4",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-19T18:00:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/2N4RUHLzSs4/hqdefault.jpg"
+    },
+    {
+      "id": "QJMqa6l4Rmg",
+      "videoId": "QJMqa6l4Rmg",
+      "title": "Взяли четыре популярных электромобиля и проверили их реальный запас хода",
+      "url": "https://www.youtube.com/shorts/QJMqa6l4Rmg",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-19T17:23:35.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/QJMqa6l4Rmg/hqdefault.jpg"
+    },
+    {
+      "id": "H1Xd3Q7wMMQ",
+      "videoId": "H1Xd3Q7wMMQ",
+      "title": "Дубайские номерные знаки часто стоят дороже, чем суперкары, на которых они висят",
+      "url": "https://www.youtube.com/shorts/H1Xd3Q7wMMQ",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-19T17:22:58.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/H1Xd3Q7wMMQ/hqdefault.jpg"
+    },
+    {
+      "id": "TsL1-eo2ZKw",
+      "videoId": "TsL1-eo2ZKw",
+      "title": "Mechanics Bust Manual Transmission Myths",
+      "url": "https://www.youtube.com/shorts/TsL1-eo2ZKw",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-19T17:00:21.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TsL1-eo2ZKw/hqdefault.jpg"
+    },
     {
       "id": "nOVt_MyKodk",
       "videoId": "nOVt_MyKodk",
@@ -1082,17 +1159,6 @@
       "thumbnail": "https://i.ytimg.com/vi/YFLyemAoLFs/hqdefault.jpg"
     },
     {
-      "id": "3DQ8Lq0Xptc",
-      "videoId": "3DQ8Lq0Xptc",
-      "title": "А ты знал, что оппозитные Subaru особо ценятся любителями малой авиации по всему миру",
-      "url": "https://www.youtube.com/shorts/3DQ8Lq0Xptc",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-12T20:45:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/3DQ8Lq0Xptc/hqdefault.jpg"
-    },
-    {
       "id": "um-e21v0KYQ",
       "videoId": "um-e21v0KYQ",
       "title": "What's The Craziest Car You Can Buy With No Budget?",
@@ -1124,17 +1190,6 @@
       "region": "USA",
       "publishedAt": "2026-12-12T19:00:09.000Z",
       "thumbnail": "https://i.ytimg.com/vi/zcMJsJWwLpk/hqdefault.jpg"
-    },
-    {
-      "id": "iyXpqyD4VSI",
-      "videoId": "iyXpqyD4VSI",
-      "title": "Как быстро электромобили теряют в цене?",
-      "url": "https://www.youtube.com/shorts/iyXpqyD4VSI",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-12T17:19:22.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iyXpqyD4VSI/hqdefault.jpg"
     },
     {
       "id": "yQfRXFYeKs0",
@@ -1225,17 +1280,6 @@
       "thumbnail": "https://i.ytimg.com/vi/juISthrfHAs/hqdefault.jpg"
     },
     {
-      "id": "2LTYDfwe0Og",
-      "videoId": "2LTYDfwe0Og",
-      "title": "Don't be a victim of your emotions! 😤 #TheFallAndRiseOfReggieDinkins #TracyMorgan #ErikaAlexander",
-      "url": "https://www.youtube.com/shorts/2LTYDfwe0Og",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T22:00:01.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/2LTYDfwe0Og/hqdefault.jpg"
-    },
-    {
       "id": "7b6573zqSkw",
       "videoId": "7b6573zqSkw",
       "title": "$100,000 For A Crazy Car",
@@ -1245,17 +1289,6 @@
       "region": "USA",
       "publishedAt": "2026-12-11T20:00:25.000Z",
       "thumbnail": "https://i.ytimg.com/vi/7b6573zqSkw/hqdefault.jpg"
-    },
-    {
-      "id": "7eEcG9s5RDM",
-      "videoId": "7eEcG9s5RDM",
-      "title": "Please stop saying BMs! 🫣 #StDenisMedical #NBC #FallTV #ComedyTV #Mockumentary",
-      "url": "https://www.youtube.com/shorts/7eEcG9s5RDM",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T20:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/7eEcG9s5RDM/hqdefault.jpg"
     },
     {
       "id": "LTS2si7-9Mg",
@@ -2149,17 +2182,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Dm6QBto4ejM/hqdefault.jpg"
     },
     {
-      "id": "PwdK4fK7imY",
-      "videoId": "PwdK4fK7imY",
-      "title": "Nissan Frontier Pro 2026- Это конечно, шедевр!!!",
-      "url": "https://www.youtube.com/watch?v=PwdK4fK7imY",
-      "channel": "Клубный сервис",
-      "category": "Ремонт и надёжность",
-      "region": "Россия",
-      "publishedAt": "2026-11-30T16:33:15.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/PwdK4fK7imY/hqdefault.jpg"
-    },
-    {
       "id": "4MUOOp-SlEk",
       "videoId": "4MUOOp-SlEk",
       "title": "News Catchup! Polestar Wagon, Ford GT41, Toyota Kei & More  - Carmudgeon w/ Cammisa & Derek — Ep 253",
@@ -2180,28 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-11-30T14:55:16.000Z",
       "thumbnail": "https://i.ytimg.com/vi/AgndXbLNPXU/hqdefault.jpg"
-    },
-    {
-      "id": "uBndscVoBKM",
-      "videoId": "uBndscVoBKM",
-      "title": "CT5-V BLACKWING | END OF THE MANUAL V8?",
-      "url": "https://www.youtube.com/watch?v=uBndscVoBKM",
-      "channel": "savagegeese",
-      "category": "Техника и подробные обзоры",
-      "region": "USA",
-      "publishedAt": "2026-11-30T14:00:06.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/uBndscVoBKM/hqdefault.jpg"
-    },
-    {
-      "id": "yHpqdC7AyL0",
-      "videoId": "yHpqdC7AyL0",
-      "title": "Homemade RC tank! 🤯",
-      "url": "https://www.youtube.com/shorts/yHpqdC7AyL0",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-11-30T13:32:15.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/yHpqdC7AyL0/hqdefault.jpg"
     }
   ]
 }
