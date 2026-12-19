@@ -1558,7 +1558,37 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.845Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "Corolla LE, седан, 1.8 бензин, 4-ступенчатая автоматическая ECT-i, модельный год 2013",
+          "engine": "1.8-литровый рядный 4-цилиндровый DOHC 16V Dual VVT-i (код двигателя в использованном пресс-релизе не указан)",
+          "displacement": "1,8 л (точный объём в использованном источнике не указан)",
+          "fuel": "Бензин",
+          "power": "132 hp при 6 000 об/мин",
+          "torque": "128 lb-ft (173,5 Н·м) при 4 400 об/мин",
+          "transmission": "4-ступенчатая автоматическая ECT-i",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "26 mpg (EPA)",
+          "fuelConsumptionHighway": "34 mpg (EPA)",
+          "fuelConsumptionCombined": "29 mpg (EPA)",
+          "fuelTank": "13,2 US gal (около 50 л)",
+          "bootVolume": "12,3 cu ft (около 348 л)",
+          "length": "180,0 дюйма (4 572 мм)",
+          "width": "69,4 дюйма (1 763 мм)",
+          "height": "57,7 дюйма (1 466 мм)",
+          "wheelbase": "102,4 дюйма (2 601 мм)",
+          "groundClearance": "5,8 дюйма (147 мм)",
+          "curbWeight": "2 800 lb (около 1 270 кг)",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://pressroom.toyota.com/2013-toyota-corolla-new-premium-packages-nov16/",
+          "sourceLabel": "Toyota USA Newsroom — Corolla 2013, двигатель 1.8, мощность/момент, LE с автоматической трансмиссией и EPA, 16.11.2012",
+          "secondarySource": "https://cdn.dealereprocess.org/cdn/brochures/toyota/2013-corolla.pdf",
+          "secondarySourceLabel": "Toyota Corolla 2013 US brochure — таблица технических характеристик L/LE/S, трансмиссия, размеры, масса и ёмкости"
+        }
+      ]
     },
     {
       "id": "toyota-corolla-corolla-sedan-2010-2010",
