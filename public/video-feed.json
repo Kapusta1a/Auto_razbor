@@ -1,8 +1,41 @@
 {
-  "updatedAt": "2026-12-18T21:57:34.008Z",
-  "sourceChannels": 37,
+  "updatedAt": "2026-12-19T05:07:55.967Z",
+  "sourceChannels": 33,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "mhOat2Z3Z68",
+      "videoId": "mhOat2Z3Z68",
+      "title": "Mechanics Bust Manual Transmission Myths",
+      "url": "https://www.youtube.com/shorts/mhOat2Z3Z68",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-19T02:00:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/mhOat2Z3Z68/hqdefault.jpg"
+    },
+    {
+      "id": "ceR8_hLTs9I",
+      "videoId": "ceR8_hLTs9I",
+      "title": "Guy Skis 12 Miles Past Highway Traffic (Plus Fiat’s 19 MPH EV Doors Open!)",
+      "url": "https://www.youtube.com/watch?v=ceR8_hLTs9I",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-19T00:26:37.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/ceR8_hLTs9I/hqdefault.jpg"
+    },
+    {
+      "id": "yKu-gp42u3U",
+      "videoId": "yKu-gp42u3U",
+      "title": "\"I need you around me\" ❤️  #LineofFire #NBC #TommyOBrien #SavannahLeeSmith #Romance #NewShow",
+      "url": "https://www.youtube.com/shorts/yKu-gp42u3U",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-18T22:00:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yKu-gp42u3U/hqdefault.jpg"
+    },
     {
       "id": "-hnSV-c5YG0",
       "videoId": "-hnSV-c5YG0",
@@ -105,7 +138,7 @@
     {
       "id": "p1gkl19m8wg",
       "videoId": "p1gkl19m8wg",
-      "title": "VW Golf R | Ultimate 500HP Build Series",
+      "title": "VW Golf R | High - Low Build Series",
       "url": "https://www.youtube.com/watch?v=p1gkl19m8wg",
       "channel": "savagegeese",
       "category": "Техника и подробные обзоры",
@@ -255,17 +288,6 @@
       "region": "UK",
       "publishedAt": "2026-12-17T15:03:36.000Z",
       "thumbnail": "https://i.ytimg.com/vi/lvzSsDLpYAA/hqdefault.jpg"
-    },
-    {
-      "id": "7_NZBQcX9cw",
-      "videoId": "7_NZBQcX9cw",
-      "title": "I'd Rather Have the Automatic - TST Podcast #1175",
-      "url": "https://www.youtube.com/watch?v=7_NZBQcX9cw",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-17T15:00:26.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/7_NZBQcX9cw/hqdefault.jpg"
     },
     {
       "id": "czH_WKItVoo",
@@ -587,17 +609,6 @@
       "thumbnail": "https://i.ytimg.com/vi/iz-pFwRTaJM/hqdefault.jpg"
     },
     {
-      "id": "XQLKo4_vB0c",
-      "videoId": "XQLKo4_vB0c",
-      "title": "NEW SKYLINE WHO DIS - TST Podcast #1174",
-      "url": "https://www.youtube.com/watch?v=XQLKo4_vB0c",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-15T17:00:08.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/XQLKo4_vB0c/hqdefault.jpg"
-    },
-    {
       "id": "tiHMInWJvhU",
       "videoId": "tiHMInWJvhU",
       "title": "Mercedes 220 S65 - Автомобиль Виктора Степановича Черномырдина",
@@ -618,17 +629,6 @@
       "region": "UK",
       "publishedAt": "2026-12-15T14:54:33.000Z",
       "thumbnail": "https://i.ytimg.com/vi/4tc6hAKY0UQ/hqdefault.jpg"
-    },
-    {
-      "id": "di0dOY_yuFI",
-      "videoId": "di0dOY_yuFI",
-      "title": "Cleaning One of The NASTIEST Cars I've Ever Seen!",
-      "url": "https://www.youtube.com/watch?v=di0dOY_yuFI",
-      "channel": "The Detail Geek",
-      "category": "Детейлинг",
-      "region": "Canada",
-      "publishedAt": "2026-12-15T14:00:18.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/di0dOY_yuFI/hqdefault.jpg"
     },
     {
       "id": "Fj0dmSrjJ3k",
@@ -928,17 +928,6 @@
       "thumbnail": "https://i.ytimg.com/vi/W5bTXw7oalc/hqdefault.jpg"
     },
     {
-      "id": "1WIDFKKTTEo",
-      "videoId": "1WIDFKKTTEo",
-      "title": "Test ALL Lead Acid & Lithium Batteries Up to 76.8V with JUST ONE Tool!",
-      "url": "https://www.youtube.com/watch?v=1WIDFKKTTEo",
-      "channel": "Project Farm",
-      "category": "Сравнение инструментов и авто-товаров",
-      "region": "USA",
-      "publishedAt": "2026-12-13T15:45:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/1WIDFKKTTEo/hqdefault.jpg"
-    },
-    {
       "id": "wU2Y8SxpuZ4",
       "videoId": "wU2Y8SxpuZ4",
       "title": "The Ultimate Driver Shootout - Attempt #2",
@@ -1236,17 +1225,6 @@
       "thumbnail": "https://i.ytimg.com/vi/YoKMWmaB_2A/hqdefault.jpg"
     },
     {
-      "id": "O5Uj_3H9vxg",
-      "videoId": "O5Uj_3H9vxg",
-      "title": "Lainey Wilson is bringing the Country to the stage! #NBC100 #LiveCelebration #NBC #TheCountdown",
-      "url": "https://www.youtube.com/shorts/O5Uj_3H9vxg",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-11T07:10:51.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/O5Uj_3H9vxg/hqdefault.jpg"
-    },
-    {
       "id": "T3KmjgKg0R4",
       "videoId": "T3KmjgKg0R4",
       "title": "Finally, a $21,500 Gas Truck With No Electronic Crap (Here’s the Catch)",
@@ -1256,17 +1234,6 @@
       "region": "USA",
       "publishedAt": "2026-12-10T23:30:28.000Z",
       "thumbnail": "https://i.ytimg.com/vi/T3KmjgKg0R4/hqdefault.jpg"
-    },
-    {
-      "id": "Ru8Ly44QjIk",
-      "videoId": "Ru8Ly44QjIk",
-      "title": "Do You Know a Chris?",
-      "url": "https://www.youtube.com/shorts/Ru8Ly44QjIk",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-10T20:59:36.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ru8Ly44QjIk/hqdefault.jpg"
     },
     {
       "id": "trD86lGWQb0",
@@ -1300,17 +1267,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-10T18:13:32.000Z",
       "thumbnail": "https://i.ytimg.com/vi/cSdD1pqLF3g/hqdefault.jpg"
-    },
-    {
-      "id": "upMS__Q-XWg",
-      "videoId": "upMS__Q-XWg",
-      "title": "Inventing Crazy, Great Racing - TST Podcast #1173",
-      "url": "https://www.youtube.com/watch?v=upMS__Q-XWg",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-10T17:00:15.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/upMS__Q-XWg/hqdefault.jpg"
     },
     {
       "id": "TEH-KmwHEpo",
@@ -1511,17 +1467,6 @@
       "thumbnail": "https://i.ytimg.com/vi/AF9tAPYXQAM/hqdefault.jpg"
     },
     {
-      "id": "triDD8mpaSE",
-      "videoId": "triDD8mpaSE",
-      "title": "WHO is Hosting? - TST Podcast #1172",
-      "url": "https://www.youtube.com/watch?v=triDD8mpaSE",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-08T17:11:51.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/triDD8mpaSE/hqdefault.jpg"
-    },
-    {
       "id": "Suh-ln3GzEU",
       "videoId": "Suh-ln3GzEU",
       "title": "They use a Helicopter to support the tree! 😱",
@@ -1531,17 +1476,6 @@
       "region": "Global",
       "publishedAt": "2026-12-08T15:53:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Suh-ln3GzEU/hqdefault.jpg"
-    },
-    {
-      "id": "cyOuwlMtySU",
-      "videoId": "cyOuwlMtySU",
-      "title": "Some of the Craziest Car Detailing Transformations You’ll Ever See!",
-      "url": "https://www.youtube.com/watch?v=cyOuwlMtySU",
-      "channel": "The Detail Geek",
-      "category": "Детейлинг",
-      "region": "Canada",
-      "publishedAt": "2026-12-08T14:00:21.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/cyOuwlMtySU/hqdefault.jpg"
     },
     {
       "id": "EwCE3rgkE7w",
@@ -1863,17 +1797,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ml7wmm0-Lq4/hqdefault.jpg"
     },
     {
-      "id": "z82IqAjNxi4",
-      "videoId": "z82IqAjNxi4",
-      "title": "What's Happening with Bring a Trailer - TST Podcast #1171",
-      "url": "https://www.youtube.com/watch?v=z82IqAjNxi4",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-03T17:00:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/z82IqAjNxi4/hqdefault.jpg"
-    },
-    {
       "id": "RvsOdjAGZ3g",
       "videoId": "RvsOdjAGZ3g",
       "title": "Did Ryan Pick The Best Winter Cars For Every Budget?",
@@ -2006,17 +1929,6 @@
       "thumbnail": "https://i.ytimg.com/vi/RC_6ciGoYI8/hqdefault.jpg"
     },
     {
-      "id": "3yfAyF3D5tU",
-      "videoId": "3yfAyF3D5tU",
-      "title": "The Government Just Backed Down on This Dangerous New Car Law (Here’s Why)",
-      "url": "https://www.youtube.com/watch?v=3yfAyF3D5tU",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-12-02T00:59:55.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/3yfAyF3D5tU/hqdefault.jpg"
-    },
-    {
       "id": "f70m83mxZJw",
       "videoId": "f70m83mxZJw",
       "title": "My DREAM GARAGE Build Begins with ONE EXPENSIVE MISTAKE!",
@@ -2050,17 +1962,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hTPI8sk-doc/hqdefault.jpg"
     },
     {
-      "id": "U2sqeGkfEQQ",
-      "videoId": "U2sqeGkfEQQ",
-      "title": "RTR Ecoboost w/ Marco Gerace - TST Podcast #1170",
-      "url": "https://www.youtube.com/watch?v=U2sqeGkfEQQ",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-01T17:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/U2sqeGkfEQQ/hqdefault.jpg"
-    },
-    {
       "id": "FpXnqzD1xNQ",
       "videoId": "FpXnqzD1xNQ",
       "title": "Lada Azimut: купить шедевр не удалось :)) #авто #автомобили #LadaAzimut #ЛадаАзимут #ОбзорЛадаАзимут",
@@ -2070,17 +1971,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-01T15:18:16.000Z",
       "thumbnail": "https://i.ytimg.com/vi/FpXnqzD1xNQ/hqdefault.jpg"
-    },
-    {
-      "id": "4HhMiu3esPE",
-      "videoId": "4HhMiu3esPE",
-      "title": "Cleaning an \"UNCLEANABLE\" Trade-in Rejected by the Dealership!",
-      "url": "https://www.youtube.com/watch?v=4HhMiu3esPE",
-      "channel": "The Detail Geek",
-      "category": "Детейлинг",
-      "region": "Canada",
-      "publishedAt": "2026-12-01T14:00:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4HhMiu3esPE/hqdefault.jpg"
     },
     {
       "id": "37WEM_zJL5s",
@@ -2202,6 +2092,116 @@
       "region": "USA",
       "publishedAt": "2026-11-29T19:00:04.000Z",
       "thumbnail": "https://i.ytimg.com/vi/jzgS2Gkf37M/hqdefault.jpg"
+    },
+    {
+      "id": "1kGQFsFXtn4",
+      "videoId": "1kGQFsFXtn4",
+      "title": "САМЫЙ ЗАКОННЫЙ УАЗИК. ЧАСТЬ 1.",
+      "url": "https://www.youtube.com/watch?v=1kGQFsFXtn4",
+      "channel": "AcademeG",
+      "category": "Обзоры и проекты",
+      "region": "Россия",
+      "publishedAt": "2026-11-29T17:30:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/1kGQFsFXtn4/hqdefault.jpg"
+    },
+    {
+      "id": "Hqr4NN4DNrg",
+      "videoId": "Hqr4NN4DNrg",
+      "title": "Do Not Let This Guy Work On Your Car",
+      "url": "https://www.youtube.com/shorts/Hqr4NN4DNrg",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-11-29T17:00:01.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Hqr4NN4DNrg/hqdefault.jpg"
+    },
+    {
+      "id": "WsrUnyztZsU",
+      "videoId": "WsrUnyztZsU",
+      "title": "I Made the WORST Rookie Mistake Ever... Somehow Overcame!",
+      "url": "https://www.youtube.com/watch?v=WsrUnyztZsU",
+      "channel": "Cleetus McFarland",
+      "category": "Драг и автоспорт",
+      "region": "USA",
+      "publishedAt": "2026-11-29T15:14:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/WsrUnyztZsU/hqdefault.jpg"
+    },
+    {
+      "id": "kJ9-HfQUor8",
+      "videoId": "kJ9-HfQUor8",
+      "title": "This $19k E-foil has a gold propeller 😍",
+      "url": "https://www.youtube.com/shorts/kJ9-HfQUor8",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-11-29T13:00:08.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/kJ9-HfQUor8/hqdefault.jpg"
+    },
+    {
+      "id": "-EKQZ--VMjU",
+      "videoId": "-EKQZ--VMjU",
+      "title": "Отобрали новую машину из автосалона!",
+      "url": "https://www.youtube.com/watch?v=-EKQZ--VMjU",
+      "channel": "Максим Шелков",
+      "category": "Проверка автомобилей",
+      "region": "Россия",
+      "publishedAt": "2026-11-29T09:41:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/-EKQZ--VMjU/hqdefault.jpg"
+    },
+    {
+      "id": "4arZIKrCedY",
+      "videoId": "4arZIKrCedY",
+      "title": "Do Not Let This Guy Work On Your Car",
+      "url": "https://www.youtube.com/shorts/4arZIKrCedY",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-11-28T17:00:36.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4arZIKrCedY/hqdefault.jpg"
+    },
+    {
+      "id": "9JevrsOJaPM",
+      "videoId": "9JevrsOJaPM",
+      "title": "SavageGeese USA Made T-Shirt #cars #automobile #technology",
+      "url": "https://www.youtube.com/shorts/9JevrsOJaPM",
+      "channel": "savagegeese",
+      "category": "Техника и подробные обзоры",
+      "region": "USA",
+      "publishedAt": "2026-11-28T16:00:39.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/9JevrsOJaPM/hqdefault.jpg"
+    },
+    {
+      "id": "-v63fQpzdM0",
+      "videoId": "-v63fQpzdM0",
+      "title": "This Boat Costs 300K/ Week To Rent! 🫣",
+      "url": "https://www.youtube.com/shorts/-v63fQpzdM0",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-11-28T13:00:11.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/-v63fQpzdM0/hqdefault.jpg"
+    },
+    {
+      "id": "IjOqSYKDRCE",
+      "videoId": "IjOqSYKDRCE",
+      "title": "What subsidies would I receive if I moved my 300ac farm to Scotland or Italy? Plus fencing woes..",
+      "url": "https://www.youtube.com/watch?v=IjOqSYKDRCE",
+      "channel": "Harry's Garage",
+      "category": "Обзоры и классика",
+      "region": "UK",
+      "publishedAt": "2026-11-28T11:43:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/IjOqSYKDRCE/hqdefault.jpg"
+    },
+    {
+      "id": "Rgdc9FQkS4s",
+      "videoId": "Rgdc9FQkS4s",
+      "title": "Do Not Let This Guy Work On Your Car",
+      "url": "https://www.youtube.com/shorts/Rgdc9FQkS4s",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-11-28T02:00:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rgdc9FQkS4s/hqdefault.jpg"
     }
   ]
 }
