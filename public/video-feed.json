@@ -1,8 +1,52 @@
 {
-  "updatedAt": "2026-12-20T12:11:06.244Z",
+  "updatedAt": "2026-12-20T17:19:30.638Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "hVLYxnN30fo",
+      "videoId": "hVLYxnN30fo",
+      "title": "Однажды Lamborghini чуть было не выпустили седан, но финансовый кризис похоронил проект",
+      "url": "https://www.youtube.com/shorts/hVLYxnN30fo",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-20T15:14:53.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/hVLYxnN30fo/hqdefault.jpg"
+    },
+    {
+      "id": "2mjY8zszgJQ",
+      "videoId": "2mjY8zszgJQ",
+      "title": "Знаешь, сколько стоил самый дорогой автомобиль из когда-либо проданных на аукционе?",
+      "url": "https://www.youtube.com/shorts/2mjY8zszgJQ",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-20T15:14:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/2mjY8zszgJQ/hqdefault.jpg"
+    },
+    {
+      "id": "umnX5U4URas",
+      "videoId": "umnX5U4URas",
+      "title": "E-Auto im Check: Kann es gegen VW ID. Polo bestehen? #shorts",
+      "url": "https://www.youtube.com/shorts/umnX5U4URas",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-20T14:58:32.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/umnX5U4URas/hqdefault.jpg"
+    },
+    {
+      "id": "iKj0yqeSdW8",
+      "videoId": "iKj0yqeSdW8",
+      "title": "Nissan Patrol bookings open soon, Mercedes S680 Guard launched and more | Quick News | Autocar India",
+      "url": "https://www.youtube.com/watch?v=iKj0yqeSdW8",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-20T13:02:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/iKj0yqeSdW8/hqdefault.jpg"
+    },
     {
       "id": "8v_6KZr7WTM",
       "videoId": "8v_6KZr7WTM",
@@ -1027,17 +1071,6 @@
       "thumbnail": "https://i.ytimg.com/vi/346YJytjszw/hqdefault.jpg"
     },
     {
-      "id": "PbrW6Ls0xpk",
-      "videoId": "PbrW6Ls0xpk",
-      "title": "Kawasaki KLE500 - Looks can be deceptive | Walkaround | Autocar India",
-      "url": "https://www.youtube.com/watch?v=PbrW6Ls0xpk",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-14T11:07:59.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/PbrW6Ls0xpk/hqdefault.jpg"
-    },
-    {
       "id": "jJ0vtWQKSwc",
       "videoId": "jJ0vtWQKSwc",
       "title": "3 Amazon Products Actually Worth Buying ($15 Saved My Marriage)",
@@ -1126,17 +1159,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3K7dPASwAuY/hqdefault.jpg"
     },
     {
-      "id": "VMs6oEdhtc8",
-      "videoId": "VMs6oEdhtc8",
-      "title": "Автомобили из фильмов «Форсаж» стоят целое состояние, но всегда есть вариант сэкономить",
-      "url": "https://www.youtube.com/shorts/VMs6oEdhtc8",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-13T15:37:47.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VMs6oEdhtc8/hqdefault.jpg"
-    },
-    {
       "id": "SUsTb5Or0H4",
       "videoId": "SUsTb5Or0H4",
       "title": "Dacia Hybrid im Test: Schluss mit trägem Anfahren? #shorts",
@@ -1168,17 +1190,6 @@
       "region": "USA",
       "publishedAt": "2026-12-12T21:48:19.000Z",
       "thumbnail": "https://i.ytimg.com/vi/v1vreMeVvsA/hqdefault.jpg"
-    },
-    {
-      "id": "YFLyemAoLFs",
-      "videoId": "YFLyemAoLFs",
-      "title": "После Toyota пересаживаешься на Voyah, общий контраст примерно такой же, как на Тойоте после Нивы",
-      "url": "https://www.youtube.com/shorts/YFLyemAoLFs",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-12T20:45:10.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/YFLyemAoLFs/hqdefault.jpg"
     },
     {
       "id": "um-e21v0KYQ",
@@ -1542,17 +1553,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-09T16:34:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/4jXA27X-PGE/hqdefault.jpg"
-    },
-    {
-      "id": "1Kdz4tV7cMU",
-      "videoId": "1Kdz4tV7cMU",
-      "title": "Dacia Jogger: Warum es ab 130 km/h richtig laut wird #shorts",
-      "url": "https://www.youtube.com/shorts/1Kdz4tV7cMU",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-09T15:01:31.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/1Kdz4tV7cMU/hqdefault.jpg"
     },
     {
       "id": "rezBa1eqrrM",
