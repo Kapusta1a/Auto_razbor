@@ -1597,7 +1597,31 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.854Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "specifications": [
+        {
+          "market": "Канада",
+          "variant": "LE, седан, 1.8L 4-cylinder, 4-speed automatic, модельный год 2010",
+          "engine": "1.8 L, 4-цилиндровый DOHC 16-клапанный Dual VVT-i",
+          "displacement": "1 798 см³",
+          "fuel": "Бензин",
+          "power": "132 hp (98 кВт) при 6 000 об/мин",
+          "torque": "174 Н·м при 4 400 об/мин",
+          "transmission": "4-ступенчатая автоматическая ECT с overdrive",
+          "drivetrain": "Передний привод (FF)",
+          "length": "4 540 мм",
+          "width": "1 760 мм",
+          "height": "1 465 мм",
+          "wheelbase": "2 600 мм",
+          "groundClearance": "147 мм",
+          "curbWeight": "1 275 кг",
+          "bootVolume": "0,35 м³ (12,3 cu ft)",
+          "seats": "5",
+          "source": "https://media.toyota.ca/content/dam/media-toyota/general/specifications/Corolla_2010_Specs_e.pdf",
+          "sourceLabel": "Toyota Canada — 2010 Corolla Specifications, LE: двигатель, мощность, момент, трансмиссия, габариты, масса и грузовой объём"
+        }
+      ],
+      "researchUrl": "https://media.toyota.ca/content/dam/media-toyota/general/specifications/Corolla_2010_Specs_e.pdf"
     },
     {
       "id": "toyota-corolla-corolla-sedan-2007-2007",
