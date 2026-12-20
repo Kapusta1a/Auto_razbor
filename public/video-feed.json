@@ -1,8 +1,52 @@
 {
-  "updatedAt": "2026-12-20T17:19:30.638Z",
+  "updatedAt": "2026-12-20T21:34:54.516Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "tQE_jTlBx5o",
+      "videoId": "tQE_jTlBx5o",
+      "title": "GROUNDWORKS COMPLETE! Not Long to Go Now for My New Garage",
+      "url": "https://www.youtube.com/watch?v=tQE_jTlBx5o",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
+      "region": "UK",
+      "publishedAt": "2026-12-20T19:30:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tQE_jTlBx5o/hqdefault.jpg"
+    },
+    {
+      "id": "4y630FohlRs",
+      "videoId": "4y630FohlRs",
+      "title": "Japan's V12 Lamborghini Obsession Is Out of Control",
+      "url": "https://www.youtube.com/watch?v=4y630FohlRs",
+      "channel": "TheStradman",
+      "category": "Суперкары",
+      "region": "USA",
+      "publishedAt": "2026-12-20T19:00:27.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4y630FohlRs/hqdefault.jpg"
+    },
+    {
+      "id": "cUQvkUT5JJs",
+      "videoId": "cUQvkUT5JJs",
+      "title": "I BOUGHT A RARE NON RUNNING LAMBORGHINI & FIXED IT",
+      "url": "https://www.youtube.com/watch?v=cUQvkUT5JJs",
+      "channel": "Mat Armstrong",
+      "category": "Восстановление автомобилей",
+      "region": "UK",
+      "publishedAt": "2026-12-20T18:00:21.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/cUQvkUT5JJs/hqdefault.jpg"
+    },
+    {
+      "id": "0wIuXkOyhTk",
+      "videoId": "0wIuXkOyhTk",
+      "title": "Mechanics Bust Manual Transmission Myths",
+      "url": "https://www.youtube.com/shorts/0wIuXkOyhTk",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2026-12-20T17:00:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/0wIuXkOyhTk/hqdefault.jpg"
+    },
     {
       "id": "hVLYxnN30fo",
       "videoId": "hVLYxnN30fo",
@@ -1458,7 +1502,7 @@
     {
       "id": "_p-RYX4BK5I",
       "videoId": "_p-RYX4BK5I",
-      "title": "BANNED in USA but not CANADA! 2027 Geely E5",
+      "title": "BANNED in USA but not CANADA! 2027 Geely E5/EX5",
       "url": "https://www.youtube.com/watch?v=_p-RYX4BK5I",
       "channel": "TheStraightPipes",
       "category": "Тест-драйвы",
@@ -2158,50 +2202,6 @@
       "region": "Canada",
       "publishedAt": "2026-12-01T14:00:28.000Z",
       "thumbnail": "https://i.ytimg.com/vi/4HhMiu3esPE/hqdefault.jpg"
-    },
-    {
-      "id": "37WEM_zJL5s",
-      "videoId": "37WEM_zJL5s",
-      "title": "PEAK 90's! 93 Geo Tracker Review",
-      "url": "https://www.youtube.com/watch?v=37WEM_zJL5s",
-      "channel": "TheStraightPipes",
-      "category": "Тест-драйвы",
-      "region": "Canada",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/37WEM_zJL5s/hqdefault.jpg"
-    },
-    {
-      "id": "_Nq7C_j6qXA",
-      "videoId": "_Nq7C_j6qXA",
-      "title": "Лада Азимут. Стоит ли брать новый кроссовер Лада. Цена, агрегаты",
-      "url": "https://www.youtube.com/watch?v=_Nq7C_j6qXA",
-      "channel": "Лиса Рулит",
-      "category": "Покупка и тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-01T05:14:08.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/_Nq7C_j6qXA/hqdefault.jpg"
-    },
-    {
-      "id": "Dm6QBto4ejM",
-      "videoId": "Dm6QBto4ejM",
-      "title": "УГАДАЙ КОНТЕЙНЕР - ЗАБЕРИ ТАЧКУ! Масленников, Макар, Мага, Дава, Булкин, Ликс, Мозгов, Kickdown",
-      "url": "https://www.youtube.com/watch?v=Dm6QBto4ejM",
-      "channel": "Жекич Дубровский",
-      "category": "Автопроекты",
-      "region": "Россия",
-      "publishedAt": "2026-11-30T19:55:02.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Dm6QBto4ejM/hqdefault.jpg"
-    },
-    {
-      "id": "4MUOOp-SlEk",
-      "videoId": "4MUOOp-SlEk",
-      "title": "News Catchup! Polestar Wagon, Ford GT41, Toyota Kei & More  - Carmudgeon w/ Cammisa & Derek — Ep 253",
-      "url": "https://www.youtube.com/watch?v=4MUOOp-SlEk",
-      "channel": "Hagerty",
-      "category": "Классика и автоспорт",
-      "region": "USA",
-      "publishedAt": "2026-11-30T16:26:59.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4MUOOp-SlEk/hqdefault.jpg"
     }
   ]
 }
