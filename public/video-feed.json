@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-20T21:34:54.516Z",
+  "updatedAt": "2026-12-21T05:36:11.834Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "vqnNFlo-ds0",
+      "videoId": "vqnNFlo-ds0",
+      "title": "Audi’s “Made in USA” Car Is a Total Joke (Plus China Sues the Pentagon)",
+      "url": "https://www.youtube.com/watch?v=vqnNFlo-ds0",
+      "channel": "Scotty Kilmer",
+      "category": "Советы по обслуживанию",
+      "region": "USA",
+      "publishedAt": "2026-12-21T01:45:35.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/vqnNFlo-ds0/hqdefault.jpg"
+    },
     {
       "id": "tQE_jTlBx5o",
       "videoId": "tQE_jTlBx5o",
@@ -1894,17 +1905,6 @@
       "region": "Global",
       "publishedAt": "2026-12-05T11:00:10.000Z",
       "thumbnail": "https://i.ytimg.com/vi/eI7z-xOT8kE/hqdefault.jpg"
-    },
-    {
-      "id": "COCCz4-NTsM",
-      "videoId": "COCCz4-NTsM",
-      "title": "This Massive New Ford Recall Scares the Crap Out of Me (704K Cars & No Fix!)",
-      "url": "https://www.youtube.com/watch?v=COCCz4-NTsM",
-      "channel": "Scotty Kilmer",
-      "category": "Советы по обслуживанию",
-      "region": "USA",
-      "publishedAt": "2026-12-04T23:21:05.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/COCCz4-NTsM/hqdefault.jpg"
     },
     {
       "id": "jV5a5h0fRQ4",
