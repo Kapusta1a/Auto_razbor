@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-22T00:32:13.670Z",
+  "updatedAt": "2026-12-22T13:20:28.200Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "SKYBJ6NVrDs",
+      "videoId": "SKYBJ6NVrDs",
+      "title": "KGM: Wenn jede Fahrt zum Piepkonzert wird #shorts",
+      "url": "https://www.youtube.com/shorts/SKYBJ6NVrDs",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-22T10:02:43.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/SKYBJ6NVrDs/hqdefault.jpg"
+    },
+    {
+      "id": "72vet1qAHFE",
+      "videoId": "72vet1qAHFE",
+      "title": "Exploring the best of Mercedes from MBCCR 2026  #shorts",
+      "url": "https://www.youtube.com/shorts/72vet1qAHFE",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-22T07:30:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/72vet1qAHFE/hqdefault.jpg"
+    },
+    {
+      "id": "TlJQYXUerzg",
+      "videoId": "TlJQYXUerzg",
+      "title": "Can you guess what's coming up? #shorts",
+      "url": "https://www.youtube.com/shorts/TlJQYXUerzg",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-22T06:30:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TlJQYXUerzg/hqdefault.jpg"
+    },
+    {
+      "id": "hI57exDhkRQ",
+      "videoId": "hI57exDhkRQ",
+      "title": "Hits and misses of the Honda Alpha #shorts",
+      "url": "https://www.youtube.com/shorts/hI57exDhkRQ",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-22T05:18:59.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/hI57exDhkRQ/hqdefault.jpg"
+    },
+    {
+      "id": "Kg8lVRkGAl0",
+      "videoId": "Kg8lVRkGAl0",
+      "title": "Honda Alpha review - A different kind of electric SUV | First Drive | Autocar India",
+      "url": "https://www.youtube.com/watch?v=Kg8lVRkGAl0",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-22T04:53:58.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Kg8lVRkGAl0/hqdefault.jpg"
+    },
+    {
+      "id": "xNXJom1vjn4",
+      "videoId": "xNXJom1vjn4",
+      "title": "My WORST Wreck Ever at the Freedom Factory!",
+      "url": "https://www.youtube.com/watch?v=xNXJom1vjn4",
+      "channel": "Cleetus McFarland",
+      "category": "Драг и автоспорт",
+      "region": "USA",
+      "publishedAt": "2026-12-22T02:04:03.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/xNXJom1vjn4/hqdefault.jpg"
+    },
     {
       "id": "j4I0HxHRLxY",
       "videoId": "j4I0HxHRLxY",
@@ -391,7 +457,7 @@
     {
       "id": "kVzLwSceyhY",
       "videoId": "kVzLwSceyhY",
-      "title": "ПЫТАЮСЬ КУПИТЬ ЛАДА АЗИМУТ БЕЗ ДОПОВ. Реальные цены. ИЩУ ДЕШЁВОГО КИТАЙЦА СО СКИДКАМИ",
+      "title": "ПЫТАЮСЬ КУПИТЬ ЛАДА АЗИМУТ БЕЗ ДОПОВ. ИЩУ ДЕШЁВОГО КИТАЙЦА СО СКИДКАМИ",
       "url": "https://www.youtube.com/watch?v=kVzLwSceyhY",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
@@ -917,39 +983,6 @@
       "thumbnail": "https://i.ytimg.com/vi/DFRrHTcafnE/hqdefault.jpg"
     },
     {
-      "id": "ZOnzbr5Vpq0",
-      "videoId": "ZOnzbr5Vpq0",
-      "title": "Mercedes-Benz S 680 Guard can be yours for Rs 12.90 crore #shorts",
-      "url": "https://www.youtube.com/shorts/ZOnzbr5Vpq0",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-16T07:30:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZOnzbr5Vpq0/hqdefault.jpg"
-    },
-    {
-      "id": "AcZbsRYNKx8",
-      "videoId": "AcZbsRYNKx8",
-      "title": "Luxury Compact SUV comparo: Audi Q3 vs BMW X1 LWB vs Mercedes GLA vs Mini Countryman C #shorts",
-      "url": "https://www.youtube.com/shorts/AcZbsRYNKx8",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-16T06:30:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/AcZbsRYNKx8/hqdefault.jpg"
-    },
-    {
-      "id": "Q64qcqA3y7g",
-      "videoId": "Q64qcqA3y7g",
-      "title": "We're driving the Honda Alpha #shorts",
-      "url": "https://www.youtube.com/shorts/Q64qcqA3y7g",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-16T05:42:18.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q64qcqA3y7g/hqdefault.jpg"
-    },
-    {
       "id": "UGkUkN36BAA",
       "videoId": "UGkUkN36BAA",
       "title": "Stellantis Just Shut Down 9 Factories (Is It Over for Jeep and Ram?)",
@@ -1102,17 +1135,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-15T07:10:47.000Z",
       "thumbnail": "https://i.ytimg.com/vi/kNSMRFNF7jM/hqdefault.jpg"
-    },
-    {
-      "id": "YVfBvaaNbFE",
-      "videoId": "YVfBvaaNbFE",
-      "title": "Toyota Innova Hycross E20 vs E85 fuel efficeincy tested #shorts",
-      "url": "https://www.youtube.com/shorts/YVfBvaaNbFE",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-15T05:38:04.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/YVfBvaaNbFE/hqdefault.jpg"
     },
     {
       "id": "Pvu5TiAe340",
@@ -1575,17 +1597,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-10T16:05:56.000Z",
       "thumbnail": "https://i.ytimg.com/vi/TEH-KmwHEpo/hqdefault.jpg"
-    },
-    {
-      "id": "0JiiQN-a-rY",
-      "videoId": "0JiiQN-a-rY",
-      "title": "Dacia Jogger Hybrid: Riesiger Kofferraum, unter 5 Liter Verbrauch? #shorts",
-      "url": "https://www.youtube.com/shorts/0JiiQN-a-rY",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-10T15:03:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/0JiiQN-a-rY/hqdefault.jpg"
     },
     {
       "id": "_p-RYX4BK5I",
@@ -2191,17 +2202,6 @@
       "region": "UK",
       "publishedAt": "2026-12-01T19:30:34.000Z",
       "thumbnail": "https://i.ytimg.com/vi/f70m83mxZJw/hqdefault.jpg"
-    },
-    {
-      "id": "MAcNFRcgIQw",
-      "videoId": "MAcNFRcgIQw",
-      "title": "Big Boys-Expensive toys",
-      "url": "https://www.youtube.com/watch?v=MAcNFRcgIQw",
-      "channel": "Клубный сервис",
-      "category": "Ремонт и надёжность",
-      "region": "Россия",
-      "publishedAt": "2026-12-01T17:28:25.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/MAcNFRcgIQw/hqdefault.jpg"
     }
   ]
 }
