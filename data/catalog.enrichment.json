@@ -1693,7 +1693,36 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.875Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "США"
+      ],
+      "specifications": [
+        {
+          "market": "США",
+          "variant": "1.8 бензин, седан, 5MT, модельный год 2004 (CE/S/LE)",
+          "engine": "1ZZ-FE, рядный 4-цилиндровый бензиновый",
+          "displacement": "1 794 см³",
+          "fuel": "Неэтилированный бензин",
+          "power": "130 hp при 6 000 об/мин",
+          "torque": "169 Н·м при 4 200 об/мин",
+          "transmission": "5-ступенчатая механическая",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "7,4 л/100 км (32 mpg, предварительная оценка Toyota)",
+          "fuelConsumptionHighway": "5,9 л/100 км (40 mpg, предварительная оценка Toyota)",
+          "fuelTank": "50 л",
+          "length": "4 530 мм",
+          "width": "1 700 мм",
+          "height": "1 480 мм",
+          "wheelbase": "2 600 мм",
+          "groundClearance": "145,4 мм",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2004-corolla.pdf",
+          "sourceLabel": "Toyota Corolla 2004 Owner's Manual, раздел Specifications: двигатель 1ZZ-FE, объём, топливо, бак и габариты; Toyota US 2004 Corolla brochure — мощность, момент и предварительная оценка EPA"
+        }
+      ],
+      "researchUrl": "https://cdn.dealereprocess.org/cdn/servicemanuals/toyota/2004-corolla.pdf"
     },
     {
       "id": "toyota-corolla-corolla-sedan-2002-2002",
