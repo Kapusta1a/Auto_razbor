@@ -1365,7 +1365,37 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.768Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Канада"
+      ],
+      "specifications": [
+        {
+          "market": "Канада",
+          "variant": "LE, 4-door sedan, 2.4L 4-cylinder, 4-speed automatic, model year 2004",
+          "engine": "2AZ-FE, рядный 4-цилиндровый DOHC, 16 клапанов, VVT-i",
+          "displacement": "2 362 см³ (2,4 л)",
+          "fuel": "Бензин",
+          "power": "157 hp (117 кВт) при 5 600 об/мин",
+          "torque": "221 Н·м (163 lb-ft) при 4 000 об/мин",
+          "transmission": "4-ступенчатая электронно-управляемая автоматическая с overdrive",
+          "drivetrain": "Передний привод (FWD)",
+          "fuelConsumptionCity": "10,1 л/100 км",
+          "fuelConsumptionHighway": "6,7 л/100 км",
+          "fuelTank": "70 л",
+          "bootVolume": "473 л",
+          "length": "4 805 мм",
+          "width": "1 795 мм",
+          "height": "1 490 мм (без нагрузки)",
+          "wheelbase": "2 720 мм",
+          "curbWeight": "1 455 кг",
+          "seats": "5",
+          "doors": "4",
+          "source": "https://s3.amazonaws.com/cms.ipressroom.com/152/files/20145/Camry_2004_Specs_e.pdf",
+          "sourceLabel": "Toyota Canada — 2004 Camry Features and Specifications, разделы Mechanical, Dimensions, Curb Weight, Cargo Capacity и Fuel Consumption"
+        }
+      ],
+      "researchUrl": "https://s3.amazonaws.com/cms.ipressroom.com/152/files/20145/Camry_2004_Specs_e.pdf"
     },
     {
       "id": "toyota-camry-camry-1997-1997",
