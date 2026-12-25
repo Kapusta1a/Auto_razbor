@@ -1,8 +1,41 @@
 {
-  "updatedAt": "2026-12-24T22:51:45.834Z",
+  "updatedAt": "2026-12-25T13:38:42.980Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "dlmFZForJh0",
+      "videoId": "dlmFZForJh0",
+      "title": "Pick-up im Check: Zuladung und Zugkraft #shorts",
+      "url": "https://www.youtube.com/shorts/dlmFZForJh0",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-25T10:01:28.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/dlmFZForJh0/hqdefault.jpg"
+    },
+    {
+      "id": "AokmdsZUJws",
+      "videoId": "AokmdsZUJws",
+      "title": "340 сил, а налог за 122: как устроен GAC S9? Стоит ли брать за 6,7 млн?",
+      "url": "https://www.youtube.com/watch?v=AokmdsZUJws",
+      "channel": "Ivan Zenkevich PRO Cars",
+      "category": "Обзоры и история",
+      "region": "Россия",
+      "publishedAt": "2026-12-25T06:58:43.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/AokmdsZUJws/hqdefault.jpg"
+    },
+    {
+      "id": "09Orx4ILhUw",
+      "videoId": "09Orx4ILhUw",
+      "title": "Off-Road Day ft. Thar OG, Sierra EV Hilux, Land Cruiser, Defender, Majestor | Merry Christmas!",
+      "url": "https://www.youtube.com/watch?v=09Orx4ILhUw",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-25T06:25:10.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/09Orx4ILhUw/hqdefault.jpg"
+    },
     {
       "id": "Y3-9REDzRms",
       "videoId": "Y3-9REDzRms",
@@ -930,7 +963,7 @@
     {
       "id": "kVzLwSceyhY",
       "videoId": "kVzLwSceyhY",
-      "title": "ГДЕ СКИДКИ? МОЖНО ЛИ КУПИТЬ ЛАДА АЗИМУТ И РЕАЛЬНО ЗА СКОЛЬКО",
+      "title": "ГДЕ СКИДКИ? СКОЛЬКО РЕАЛЬНО СТОИТ ЛАДА АЗИМУТ И САМЫЕ ДЕШЁВЫЕ КИТАЙЦЫ",
       "url": "https://www.youtube.com/watch?v=kVzLwSceyhY",
       "channel": "Лиса Рулит",
       "category": "Покупка и тест-драйвы",
@@ -1124,17 +1157,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-18T12:32:47.000Z",
       "thumbnail": "https://i.ytimg.com/vi/oh09WwTC9gw/hqdefault.jpg"
-    },
-    {
-      "id": "CwvmQBiDW2U",
-      "videoId": "CwvmQBiDW2U",
-      "title": "Mercedes-Benz Classic Car Rally 2026 - The cars that made Merc a legend | Feature | Autocar India",
-      "url": "https://www.youtube.com/watch?v=CwvmQBiDW2U",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-18T11:30:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/CwvmQBiDW2U/hqdefault.jpg"
     },
     {
       "id": "-T-4BOh7nM4",
@@ -1476,17 +1498,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-15T16:36:18.000Z",
       "thumbnail": "https://i.ytimg.com/vi/tiHMInWJvhU/hqdefault.jpg"
-    },
-    {
-      "id": "4tc6hAKY0UQ",
-      "videoId": "4tc6hAKY0UQ",
-      "title": "Cupra Raval VZ im Test: Warum der Innenraum blinkt #shorts",
-      "url": "https://www.youtube.com/shorts/4tc6hAKY0UQ",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-15T14:54:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4tc6hAKY0UQ/hqdefault.jpg"
     },
     {
       "id": "di0dOY_yuFI",
@@ -2191,17 +2202,6 @@
       "region": "Global",
       "publishedAt": "2026-12-05T11:00:10.000Z",
       "thumbnail": "https://i.ytimg.com/vi/eI7z-xOT8kE/hqdefault.jpg"
-    },
-    {
-      "id": "jV5a5h0fRQ4",
-      "videoId": "jV5a5h0fRQ4",
-      "title": "MY GARAGE BUILD is MOVING FAST! The Foundations are Already Prepared",
-      "url": "https://www.youtube.com/watch?v=jV5a5h0fRQ4",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-12-04T19:30:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/jV5a5h0fRQ4/hqdefault.jpg"
     }
   ]
 }
