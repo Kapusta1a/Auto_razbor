@@ -1539,7 +1539,27 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.798Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Япония"
+      ],
+      "specifications": [
+        {
+          "market": "Япония",
+          "variant": "1.8 Turbo Diesel SE, седан, 5MT, 1983 (N-CV10-JEMEX)",
+          "engine": "1C-TL, рядный 4-цилиндровый турбодизель",
+          "displacement": "1 839 см³",
+          "fuel": "Дизель",
+          "power": "80 hp при 4 500 об/мин",
+          "torque": "15,5 кгс·м при 2 400 об/мин",
+          "transmission": "5-ступенчатая механическая",
+          "drivetrain": "Передний привод (FF)",
+          "fuelConsumptionCombined": "31,0 км/л при испытании на постоянной скорости 60 км/ч (значение по уведомлению Ministry of Transport; не современный комбинированный цикл)",
+          "source": "https://global.toyota/en/detail/7791487",
+          "sourceLabel": "Toyota Motor Corporation — Turbodiesel to Power Toyota Vista and Camry, 18.08.1983; вариант Camry 1800 Turbo Diesel SE (N-CV10-JEMEX)"
+        }
+      ],
+      "researchUrl": "https://global.toyota/en/detail/7791487"
     },
     {
       "id": "toyota-corolla-corolla-sedan-2022-2022",
