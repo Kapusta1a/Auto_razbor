@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-26T12:59:00.687Z",
+  "updatedAt": "2026-12-26T13:25:20.941Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "4l9VvaQC_90",
+      "videoId": "4l9VvaQC_90",
+      "title": "This bike has a BRAIN?! 🧠🤯",
+      "url": "https://www.youtube.com/shorts/4l9VvaQC_90",
+      "channel": "Supercar Blondie",
+      "category": "Суперкары и новинки",
+      "region": "Global",
+      "publishedAt": "2026-12-26T13:00:24.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4l9VvaQC_90/hqdefault.jpg"
+    },
     {
       "id": "LNZJ2PvG2q4",
       "videoId": "LNZJ2PvG2q4",
@@ -2191,17 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-12-06T02:00:30.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ZqbywkBnf58/hqdefault.jpg"
-    },
-    {
-      "id": "CPxiWPM113Q",
-      "videoId": "CPxiWPM113Q",
-      "title": "Mechanic Memes That Hit Too Close To Home",
-      "url": "https://www.youtube.com/shorts/CPxiWPM113Q",
-      "channel": "Donut",
-      "category": "Автокультура и проекты",
-      "region": "USA",
-      "publishedAt": "2026-12-05T19:45:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/CPxiWPM113Q/hqdefault.jpg"
     }
   ]
 }
