@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:12:20.546Z",
+  "updatedAt": "2026-12-27T13:18:03.374Z",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0tfbHgzUlhmTEtleEgteS1XUUk2Nnh3d0UtNlMtMWU2d2hNVW1kV2VoT0ltczJpbnZpMHJCdTB5aTctTjI0MzhFUTFoSVVSUlFNekdndWt2cko3NlhTWndCN0YxNWV3WVBCb0tsQnRDREFPYl9fSUJXUG5SQUNzUkg0SWNIcHhIQU5CNlJhR2tHdkJLNHowN3QtUkYwM1U?oc=5",
@@ -42,6 +42,14 @@
       "publishedAt": "2026-12-27T11:31:38.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmdISlpFZWVwMmlIa1lpWHBGMnU5aXpLQ2ZiQ2szbmhxNExRNTl0VXhGNVNfMnRaYzZHaXJVNnRITFZ4YmRFUVllNVkxU0w3eFpmdEpoYVU3ak5ZaVA0R0V5QWk2TkRTdDN0YzdicmdVVTB2aTVjUkxyZHd4TFAxMnpvNW1qbTA?oc=5",
+      "title": "Radxa представила X5, плату в стиле Raspberry Pi с поддержкой Windows - Pasquale Pillitteri",
+      "summary": "Radxa представила X5, плату в стиле Raspberry Pi с поддержкой Windows Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmdISlpFZWVwMmlIa1lpWHBGMnU5aXpLQ2ZiQ2szbmhxNExRNTl0VXhGNVNfMnRaYzZHaXJVNnRITFZ4YmRFUVllNVkxU0w3eFpmdEpoYVU3ak5ZaVA0R0V5QWk2TkRTdDN0YzdicmdVVTB2aTVjUkxyZHd4TFAxMnpvNW1qbTA?oc=5",
+      "sourceLabel": "Электромобили и технологии",
+      "publishedAt": "2026-12-27T11:22:41.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaXZpd0UzU21PWE1iTWhubTRseF9NNkUtbV9zRW1DLVhnM1JnZ1FJRDNDOW5vbFZMbHdtZ0wwaW1CMEQ5Q2JMbTdpa1FPQlRFUU9IVjQ1SjRRV0NqWHlPMHNaRXBVSnp0RE1TczVUQnBqWm5vM2hEY2k1UFgxMzVvYVhaUXAwdEE?oc=5",
       "title": "Вышла WinRust 0.9.0 с панелью задач и Проводником Windows на Rust - Pasquale Pillitteri",
       "summary": "Вышла WinRust 0.9.0 с панелью задач и Проводником Windows на Rust Pasquale Pillitteri",
@@ -72,6 +80,14 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHdfQXZDbHhBUzhEY2RMUXJQc1p5clVTQnlTTTc0M2pUMG1mVkJWbGJranIzdmVDQ0dlbDkyR2lkbTZTYlZ1SGpMM3AzaW9kMlpxeXZGWDBMOFloeVZ6dGVkanNKeWlPaXczc2lEWkU3U09pbEljTkJmc2tOM1RmdzNoSVdrSWlXS25pUjZaQnNsczVORkgtdXlLYlo?oc=5",
       "sourceLabel": "Автопроизводители и бренды",
       "publishedAt": "2026-12-27T10:36:34.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSER6SFRHNHhkREN2OEI4M04wcnk3OEVYNXBQX1JsaFh5UUxKWXoxSHl3M2REZTNSNEdSV3FsT1dtRXJYQ2N4UlRqSlpfZG1Tc3h4Ynk1cmFjZkxyQkNiSlZfR0V6T0VFbmh1R0VoblZsNjZtMGpfYmVxV09IbVVGM3dVVXlmSlA2Z2JQQ25nQXQ5QmI3YkFsQV9OYnpqMkFQYXdMWDln?oc=5",
+      "title": "Замечен странный автомобиль VinFast: примерно размером с VF 9, по форме напоминающий минивэн, вероятно, электромобиль, заряжающийся от бензинового двигателя. - Vietnam.vn",
+      "summary": "Замечен странный автомобиль VinFast: примерно размером с VF 9, по форме напоминающий минивэн, вероятно, электромобиль, заряжающийся от бензинового двигателя. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSER6SFRHNHhkREN2OEI4M04wcnk3OEVYNXBQX1JsaFh5UUxKWXoxSHl3M2REZTNSNEdSV3FsT1dtRXJYQ2N4UlRqSlpfZG1Tc3h4Ynk1cmFjZkxyQkNiSlZfR0V6T0VFbmh1R0VoblZsNjZtMGpfYmVxV09IbVVGM3dVVXlmSlA2Z2JQQ25nQXQ5QmI3YkFsQV9OYnpqMkFQYXdMWDln?oc=5",
+      "sourceLabel": "Российский автопром",
+      "publishedAt": "2026-12-27T10:33:44.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjZrQmowX0pGLW14VTRibDBfQTJWRWRaUksydDdQSmpIcmhTckpRU3VWeUkyb21ZY1ppNFhVMnFSMzUwdG1IaVNsNmNBa0ozQ1pmejVIejRhYVhDQVhjQmlDS0d5Q05JQWNUWmY3bW4xZnliQm1vU25FX1NRTXQ0T2Ruc1dVOE5Fd2E3a0JjdE9qUExzeWNhckZxM1dYQQ?oc=5",
@@ -250,12 +266,20 @@
       "publishedAt": "2026-12-27T08:57:06.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DamlkUGE5SFJpUUpGLUUzbUlidWg1U1QzRl9CdV9LRnN1UVVydjFnSl9DMFFKNmktcFNoSWxSZ0k0NjQ1VVBnUlJkalk?oc=5",
-      "title": "240 км без зарядки: первые 10 российских электробусов новой модели прибыли в курортный город - Сделано у нас",
-      "summary": "240 км без зарядки: первые 10 российских электробусов новой модели прибыли в курортный город Сделано у нас",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DamlkUGE5SFJpUUpGLUUzbUlidWg1U1QzRl9CdV9LRnN1UVVydjFnSl9DMFFKNmktcFNoSWxSZ0k0NjQ1VVBnUlJkalk?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-27T08:52:06.000Z"
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aNjhnZHBZZVAyNFdoV1A5YUFuME04RTVKeWJoVU9GZE5aSzc0ZnowbERXZFBXdFNtYmpJZnNKQW9MaFlHdGsydWdLdEUzdHNzNHUzelAyX2MyMXhhSktoNFhHa2dhQmFHM3RCMWJ6VnFHSGdleDA5RUc5WQ?oc=5",
+      "title": "BMW i3: The Best Electrified Car Of 2026 - Motor1.com",
+      "summary": "BMW i3: The Best Electrified Car Of 2026 Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aNjhnZHBZZVAyNFdoV1A5YUFuME04RTVKeWJoVU9GZE5aSzc0ZnowbERXZFBXdFNtYmpJZnNKQW9MaFlHdGsydWdLdEUzdHNzNHUzelAyX2MyMXhhSktoNFhHa2dhQmFHM3RCMWJ6VnFHSGdleDA5RUc5WQ?oc=5",
+      "sourceLabel": "Электрокары мира",
+      "publishedAt": "2026-12-27T08:54:27.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExCOWFLVEpIT2dNOE1Ba1JXOHc5THFpdVJzZWh4T1BDa2xRaXl0R3d2OERSRzR5elZKSG9mU0dVa0gyZGJtNTlyblVuQWQ0aHFYaDUxLXdxTkJHbk9lODBFelM5cHFoeHV5WGpzUFRYUDFWT1JPRC14Nk1TYWswSE95NTB3eVU?oc=5",
+      "title": "Honda And Sony Are Killing Their Two Afeela Electric Cars - Motor1.com",
+      "summary": "Honda And Sony Are Killing Their Two Afeela Electric Cars Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExCOWFLVEpIT2dNOE1Ba1JXOHc5THFpdVJzZWh4T1BDa2xRaXl0R3d2OERSRzR5elZKSG9mU0dVa0gyZGJtNTlyblVuQWQ0aHFYaDUxLXdxTkJHbk9lODBFelM5cHFoeHV5WGpzUFRYUDFWT1JPRC14Nk1TYWswSE95NTB3eVU?oc=5",
+      "sourceLabel": "Электрокары мира",
+      "publishedAt": "2026-12-27T08:42:33.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0xyeWF0MWlmX0p5MDRHRk8tVFJsbGVOU0hWeUVnb1FQUm1tZFlwN0kxM2ZIbGpGT19ORy1reEJWbVV4eHM3Z056V1BSV3ZYWUk0QVFCMUo0TlZUTXFxS3RzZlp3WGtaOTNnX2M5SlJrRXVRMVY1aWtQbF9RN3dDQUFrekdpRUcyd0RWbzdZb2NMeEN2TW56TndBUDNIQUpYQmg00gGjAUFVX3lxTFBXTHJ5YXQxaWZfSnkwNEdGTy1UUmxsZU5TSFZ5RWdvUVBSbW1kWXA3STEzZkhsakZPX05HLWt4QlZtVXh4czdnTnpXUFJXdlhZSTRBUUIxSjROVlRNcXFLdHNmWndYa1o5M2dfYzlKUmtFdVExVjVpa1BsX1E3d0NBQWt6R2lFRzJ3RFZvN1lvY0x4Q3ZNbnpOd0FQM0hBSlhCaDQ?oc=5",
@@ -274,20 +298,20 @@
       "publishedAt": "2026-12-27T08:34:04.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HdHZ3aEZ2Y2tMd2tlQm5VeURJN0xNRko4VHlsb25ZOWg1Zm5XRGxLcENZalhHcEFDYjFzSGRPVk1PWDcxbFNHcXoxaldxNmpDOEJSeElzOTRpaXp3Z21pQWpxSzFHZ2YxVUtDWmtCNHBkUTdVcFE2MjJpajk?oc=5",
+      "title": "Stellantis Has A Plan: Seven New Cars Under $40,000 - Motor1.com",
+      "summary": "Stellantis Has A Plan: Seven New Cars Under $40,000 Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HdHZ3aEZ2Y2tMd2tlQm5VeURJN0xNRko4VHlsb25ZOWg1Zm5XRGxLcENZalhHcEFDYjFzSGRPVk1PWDcxbFNHcXoxaldxNmpDOEJSeElzOTRpaXp3Z21pQWpxSzFHZ2YxVUtDWmtCNHBkUTdVcFE2MjJpajk?oc=5",
+      "sourceLabel": "Мировые автомобильные новости",
+      "publishedAt": "2026-12-27T08:12:28.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3VfZVJuRmd1SXpBbjUxTU0tNmROT1F6N3lpX2x1Vi0xTEVUb0RXWjhzM2d1VDFBRTlEaG9DbVE2OElrWUFtUHJOZ2xsVU1OVzNxUzU0Y3hDN3Q0U1owUW45ZVFLdEdsemdyNmNWaEZaV0NEa3haX19WUXpRMi04R3hicTJrM2RCQ3hNaWFKM2xmbnVwTUxVbkNUMVZ6bzQ?oc=5",
       "title": "European EVs now beat Tesla on range, but U.S. tariffs may limit supply - news.lavx.hu",
       "summary": "European EVs now beat Tesla on range, but U.S. tariffs may limit supply news.lavx.hu",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3VfZVJuRmd1SXpBbjUxTU0tNmROT1F6N3lpX2x1Vi0xTEVUb0RXWjhzM2d1VDFBRTlEaG9DbVE2OElrWUFtUHJOZ2xsVU1OVzNxUzU0Y3hDN3Q0U1owUW45ZVFLdEdsemdyNmNWaEZaV0NEa3haX19WUXpRMi04R3hicTJrM2RCQ3hNaWFKM2xmbnVwTUxVbkNUMVZ6bzQ?oc=5",
       "sourceLabel": "Электрокары мира",
       "publishedAt": "2026-12-27T07:47:04.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56d24wRW9jb1hwUnRSUTBlSU52Z1UzS2EzdTg1VDVCYVljZVhja3RENG14dHlRVFRMRlR4ZFRDOXVZSTZXaE9CdUdrTWk4SUdZQXU1ajc2U2xoTjhReDZuVzdZeXl6SUJN?oc=5",
-      "title": "Volvo Could Bring Back Sedans And Wagons After All: Report - Motor1.com",
-      "summary": "Volvo Could Bring Back Sedans And Wagons After All: Report Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56d24wRW9jb1hwUnRSUTBlSU52Z1UzS2EzdTg1VDVCYVljZVhja3RENG14dHlRVFRMRlR4ZFRDOXVZSTZXaE9CdUdrTWk4SUdZQXU1ajc2U2xoTjhReDZuVzdZeXl6SUJN?oc=5",
-      "sourceLabel": "Мировые автомобильные новости",
-      "publishedAt": "2026-12-27T07:44:41.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0t4UUdLQ3VzUk5IbXZSSjRuaFNkeHJidWlXYUNGV2pxZjRNWnZnZmFDUXVNZEp4YzE2d090R29XMjlxVlZHTmtVbFhadFE3d3RJdi00NS10QWd4RHp1SHRUcDZOSnFQYk82MjRnS3IxVDJjOGNUUzVtWjU5WTZ1YXI4Qjh3c2tkbUpEMEx3?oc=5",
@@ -450,6 +474,14 @@
       "publishedAt": "2026-12-27T05:59:22.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1JpN1dVemE1SmRhM2N2RXJ1SFNIUGhhWEZmRXItV0ZDbDRndlk3SjQ3NmdjdWhnT1pxLUhyTFNpdklTcFJJR3UzdWVYeXNhRFdWaFRKMlVXcmxlam9SZWRLNnJYd19TdUxNUk1sUjd5Wk5CaUEzbklGZlF2WUJpN196UXdBWC1aMkxz?oc=5",
+      "title": "Аргентина может запретить китайские электромобили и гибриды на 10 лет - airpress.kz",
+      "summary": "Аргентина может запретить китайские электромобили и гибриды на 10 лет airpress.kz",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1JpN1dVemE1SmRhM2N2RXJ1SFNIUGhhWEZmRXItV0ZDbDRndlk3SjQ3NmdjdWhnT1pxLUhyTFNpdklTcFJJR3UzdWVYeXNhRFdWaFRKMlVXcmxlam9SZWRLNnJYd19TdUxNUk1sUjd5Wk5CaUEzbklGZlF2WUJpN196UXdBWC1aMkxz?oc=5",
+      "sourceLabel": "Электромобили и технологии",
+      "publishedAt": "2026-12-27T05:51:49.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS0xxS0VaWjI3T3pQTmlsdDFkQnJsYlZNSHdTV29ad19tSDU3YzJhaTFCNGw3bDltN29DZVVZMmFRLXJULWR6TGJoSC1VSldBeGt5RlZEbnJZMU5GSEhfWVFHbHROeGJLallqYzRVWEtib200OVFrYVkyeDFrdFpvOHJIYTllYVBpSEhaSHp5ZlNtUmplZERjbnVxYVBpZUk5dFhTUGJB?oc=5",
       "title": "Компания Volkswagen Vietnam подтвердила запуск моделей Tayron и Tiguan незадолго до наступления нового 2027 года. - Vietnam.vn",
       "summary": "Компания Volkswagen Vietnam подтвердила запуск моделей Tayron и Tiguan незадолго до наступления нового 2027 года. Vietnam.vn",
@@ -546,14 +578,6 @@
       "publishedAt": "2026-12-27T04:44:00.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPS3hwR3d6M0VLYTJlQXBNNUY0Ty11TFBtV0JfemZWVWVLUDhDS19WSVhOb1doczVFc3N5ZlFQcGpRSllmQlppOWktVk5QQm5mNDFWMEY0bGh1UWZQelNkMVowbmEtSFIzc1VrSmQ1QU9mSzd0VVNwNkl5VWdzczdWNktfMVBycTZWbUt3R3dUX0R6S0x5cWJUUl94OGlWTmEtQXhsRUVhREVMUnNjaUpMeHJKd2MxNmZkZnZkbzJnWXdkakdOOXB1OElCbUdaclVIc04ybEI0MzE0MXV4NGl3ci1JdUxXR3BrX29CSXF6ZjZsbkNoWHJqTTNVQkJIaFhLUXVZdkFLRzdnLTZESmM0aVVUOVVCRmJ6ckVaY0VPY1ZGM29TdGtXTlRSSzBtVFhMd2c3b09seWF6OHEyOHR6OUtrSmhlRzQ30gHIAkFVX3lxTE9LeHBHd3ozRUthMmVBcE01RjRPLXVMUG1XQl96ZlZVZUtQOENLX1ZJWE5vV2hzNUVzc3lmUVBwalFKWWZCWmk5aS1WTlBCbmY0MVYwRjRsaHVRZlB6U2QxWjBuYS1IUjNzVWtKZDVBT2ZLN3RVU3A2SXlVZ3NzN1Y2S18xUHJxNlZtS3dHd1RfRHpLTHlxYlRSX3g4aVZOYS1BeGxFRWFERUxSc2NpSkx4ckp3YzE2ZmRmdmRvMmdZd2RqR045cHU4SUJtR1pyVUhzTjJsQjQzMTQxdXg0aXdyLUl1TFdHcGtfb0JJcXpmNmxuQ2hYcmpNM1VCQkhoWEtRdVl2QUtHN2ctNkRKYzRpVVQ5VUJGYnpyRVpjRU9jVkYzb1N0a1dOVFJLMG1UWEx3ZzdvT2x5YXo4cTI4dHo5S2tKaGVHNDc?oc=5",
-      "title": "Renault recalls over 2,000 Alpine electric cars worldwide over fire risk - Social News XYZ",
-      "summary": "Renault recalls over 2,000 Alpine electric cars worldwide over fire risk Social News XYZ",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPS3hwR3d6M0VLYTJlQXBNNUY0Ty11TFBtV0JfemZWVWVLUDhDS19WSVhOb1doczVFc3N5ZlFQcGpRSllmQlppOWktVk5QQm5mNDFWMEY0bGh1UWZQelNkMVowbmEtSFIzc1VrSmQ1QU9mSzd0VVNwNkl5VWdzczdWNktfMVBycTZWbUt3R3dUX0R6S0x5cWJUUl94OGlWTmEtQXhsRUVhREVMUnNjaUpMeHJKd2MxNmZkZnZkbzJnWXdkakdOOXB1OElCbUdaclVIc04ybEI0MzE0MXV4NGl3ci1JdUxXR3BrX29CSXF6ZjZsbkNoWHJqTTNVQkJIaFhLUXVZdkFLRzdnLTZESmM0aVVUOVVCRmJ6ckVaY0VPY1ZGM29TdGtXTlRSSzBtVFhMd2c3b09seWF6OHEyOHR6OUtrSmhlRzQ30gHIAkFVX3lxTE9LeHBHd3ozRUthMmVBcE01RjRPLXVMUG1XQl96ZlZVZUtQOENLX1ZJWE5vV2hzNUVzc3lmUVBwalFKWWZCWmk5aS1WTlBCbmY0MVYwRjRsaHVRZlB6U2QxWjBuYS1IUjNzVWtKZDVBT2ZLN3RVU3A2SXlVZ3NzN1Y2S18xUHJxNlZtS3dHd1RfRHpLTHlxYlRSX3g4aVZOYS1BeGxFRWFERUxSc2NpSkx4ckp3YzE2ZmRmdmRvMmdZd2RqR045cHU4SUJtR1pyVUhzTjJsQjQzMTQxdXg0aXdyLUl1TFdHcGtfb0JJcXpmNmxuQ2hYcmpNM1VCQkhoWEtRdVl2QUtHN2ctNkRKYzRpVVQ5VUJGYnpyRVpjRU9jVkYzb1N0a1dOVFJLMG1UWEx3ZzdvT2x5YXo4cTI4dHo5S2tKaGVHNDc?oc=5",
-      "sourceLabel": "Электрокары мира",
-      "publishedAt": "2026-12-27T04:40:20.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYy1qR096WFZac1lvU0lpenpVYWs3SEFTSkhrcWpTUjdEVzVta0VwYzJzMERUSlVlMm1CYV9PdFlFQURZempPc1VITGRmOW9xZkVDelUyZmZWVzF6NHlXSXhkbkRGNUxuWXlWNFJYOUY5WkFYSUEwOVpGMFBlQzBWbXVYTDJURERkU1BuN2d3cmFRSzF2RDZJRFBHOEpEZlNSbDltbEluNzhuWkdZYU9XdDFB?oc=5",
       "title": "Пилотная программа внедрения социалистической модели школ, стартующая в 2027 году: каким школам будет отдан приоритет? - Vietnam.vn",
       "summary": "Пилотная программа внедрения социалистической модели школ, стартующая в 2027 году: каким школам будет отдан приоритет? Vietnam.vn",
@@ -616,30 +640,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODdWNVNBVS1ET25ZLVktbFU0bWQ2dUNYajczOVIxNm1YR3FrVk1LNzR5VHNRRzdfZ19jRTYyVUpwZnN3MENYYjgzMkJpR3hWelJvRjRyUHctRmVGTzJhXzV0cVpsajJlSTRGQnl4ZnBpaU5HMjB0S3dmSlZNSVdMa1RwM2J4ekFHekQ5VXJNTnNCRUotUThoSDFrQWE?oc=5",
       "sourceLabel": "Российский автопром",
       "publishedAt": "2026-12-27T02:25:49.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xWC1Na0NrLVZpWjQtbVQ3RC1faHNJN1V1WTN3c3hnYTdqVmlScGdQMkVRMDB2T090bmZ0bUh4bnByeV9IRG44aG1rc0ZjT3d0MVhreUU0N3ppSUhNU0NpUVpxSFE?oc=5",
-      "title": "From Fully Redesigned Kona and Sportage to Rexton PHEV, New Models Set to Shake Up the Market Next Year - 아시아경제",
-      "summary": "From Fully Redesigned Kona and Sportage to Rexton PHEV, New Models Set to Shake Up the Market Next Year 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xWC1Na0NrLVZpWjQtbVQ3RC1faHNJN1V1WTN3c3hnYTdqVmlScGdQMkVRMDB2T090bmZ0bUh4bnByeV9IRG44aG1rc0ZjT3d0MVhreUU0N3ppSUhNU0NpUVpxSFE?oc=5",
-      "sourceLabel": "Мировые автомобильные новости",
-      "publishedAt": "2026-12-27T02:10:19.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGdKTmNaTVRWcFBNS1B5T0dFWXVoRklCMmwzbXY2cTNxVmxpQ2dLcERwUVkwM2o0c0tWM2RvdmNkalJ1eVdKS2dkcFJUMFJaMjIyMVVvYkpmczRIemQ2V2k3enAyZDdzdTFwT2dNNkptT29Fbk9XOXEyTV9tcG90YnNINnFTRjd3RlVoOHpuZWItYkRhaEg0QkFrd2ttc0NyWnh0THRTUWNhU1A4S21qOHJheUQzUVh1UmtPMXNn?oc=5",
-      "title": "BMW iX3 and Mercedes GLC challenge Tesla in America - KarloBag.eu",
-      "summary": "BMW iX3 and Mercedes GLC challenge Tesla in America KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGdKTmNaTVRWcFBNS1B5T0dFWXVoRklCMmwzbXY2cTNxVmxpQ2dLcERwUVkwM2o0c0tWM2RvdmNkalJ1eVdKS2dkcFJUMFJaMjIyMVVvYkpmczRIemQ2V2k3enAyZDdzdTFwT2dNNkptT29Fbk9XOXEyTV9tcG90YnNINnFTRjd3RlVoOHpuZWItYkRhaEg0QkFrd2ttc0NyWnh0THRTUWNhU1A4S21qOHJheUQzUVh1UmtPMXNn?oc=5",
-      "sourceLabel": "Электрокары мира",
-      "publishedAt": "2026-12-27T02:09:27.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1JMMGtqdUdaVEZJMXJya2FRaXlMLWgxX2dOWkd5UGUyZWpERTRlY0UtTDBFVF9IX1hVeGc4b3piN19uY0w4OU9tSlF5WUFuMU9KQW9HS1B0SEUxcjFqV0tSRXlkaTd4eUVWWWZNaW1ScWVoekNuU0pBbDIta1dVUERZbWRnU3VBSHF1MA?oc=5",
-      "title": "Следует ли компании Samsung прекратить ежегодное обновление стандартной серии Galaxy S? - Vietnam.vn",
-      "summary": "Следует ли компании Samsung прекратить ежегодное обновление стандартной серии Galaxy S? Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1JMMGtqdUdaVEZJMXJya2FRaXlMLWgxX2dOWkd5UGUyZWpERTRlY0UtTDBFVF9IX1hVeGc4b3piN19uY0w4OU9tSlF5WUFuMU9KQW9HS1B0SEUxcjFqV0tSRXlkaTd4eUVWWWZNaW1ScWVoekNuU0pBbDIta1dVUERZbWRnU3VBSHF1MA?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2026-12-27T02:03:06.000Z"
     }
   ]
 }
