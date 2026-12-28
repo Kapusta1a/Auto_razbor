@@ -1966,7 +1966,42 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.894Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "specifications": [
+        {
+          "market": "Япония",
+          "variant": "2WD 1.8 VVT-i LUXEL, седан, TA-ZZE122-AEPGK, запуск 2000",
+          "engine": "1ZZ-FE, рядный 4-цилиндровый DOHC 16 клапанов, VVT-i",
+          "displacement": "1 794 см³",
+          "fuel": "Бензин",
+          "power": "136 PS (100 кВт) при 6 000 об/мин",
+          "drivetrain": "Передний привод (2WD)",
+          "curbWeight": "1 080 кг",
+          "length": "4 365 мм",
+          "width": "1 695 мм",
+          "height": "1 470 мм",
+          "wheelbase": "2 600 мм",
+          "source": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60004185A/index.html",
+          "sourceLabel": "Toyota Motor Corporation — Toyota 75-year vehicle history archive, Corolla 9th generation sedan, Japan, launched 28 Aug 2000"
+        },
+        {
+          "market": "Япония",
+          "variant": "2WD 1.5 VVT-i G, седан, TA-NZE121-AEMEK, запуск 2000",
+          "engine": "1NZ-FE, рядный 4-цилиндровый DOHC 16 клапанов, VVT-i",
+          "displacement": "1 496 см³",
+          "fuel": "Бензин",
+          "power": "110 PS (81 кВт) при 6 000 об/мин",
+          "drivetrain": "Передний привод (2WD)",
+          "curbWeight": "1 020 кг",
+          "length": "4 365 мм",
+          "width": "1 695 мм",
+          "height": "1 470 мм",
+          "wheelbase": "2 600 мм",
+          "source": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60004185A/index.html",
+          "sourceLabel": "Toyota Motor Corporation — Toyota 75-year vehicle history archive, Corolla 9th generation sedan, Japan, launched 28 Aug 2000"
+        }
+      ],
+      "researchUrl": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60004185A/index.html"
     },
     {
       "id": "toyota-corolla-corolla-sedan-1997-1997",
