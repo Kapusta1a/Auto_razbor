@@ -1,8 +1,85 @@
 {
-  "updatedAt": "2026-12-29T13:25:46.708Z",
+  "updatedAt": "2026-12-29T19:56:17.895Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "NHYXHOhn4v4",
+      "videoId": "NHYXHOhn4v4",
+      "title": "#TheEternalSunshineTour airs January 4 on NBC. #ArianaGrande #EternalSunshine #Arianators #Tour",
+      "url": "https://www.youtube.com/shorts/NHYXHOhn4v4",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-29T19:00:11.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/NHYXHOhn4v4/hqdefault.jpg"
+    },
+    {
+      "id": "GbnN10h7dA0",
+      "videoId": "GbnN10h7dA0",
+      "title": "The Best Cars of 2026 - TST Podcast #1177",
+      "url": "https://www.youtube.com/watch?v=GbnN10h7dA0",
+      "channel": "The Smoking Tire",
+      "category": "Тест-драйвы",
+      "region": "USA",
+      "publishedAt": "2026-12-29T18:13:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/GbnN10h7dA0/hqdefault.jpg"
+    },
+    {
+      "id": "_AUnXZGI8nw",
+      "videoId": "_AUnXZGI8nw",
+      "title": "America's going on a seafood diet! #TheFallAndRiseOfReggieDinkins #TracyMorgan #ErikaAlexander",
+      "url": "https://www.youtube.com/shorts/_AUnXZGI8nw",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-29T18:00:10.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/_AUnXZGI8nw/hqdefault.jpg"
+    },
+    {
+      "id": "ZRxFPtAhu9Q",
+      "videoId": "ZRxFPtAhu9Q",
+      "title": "GAC YUE 7 - Автомобиль крокодила Гены",
+      "url": "https://www.youtube.com/watch?v=ZRxFPtAhu9Q",
+      "channel": "Клубный сервис",
+      "category": "Ремонт и надёжность",
+      "region": "Россия",
+      "publishedAt": "2026-12-29T16:34:11.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZRxFPtAhu9Q/hqdefault.jpg"
+    },
+    {
+      "id": "Mwer8I10NCE",
+      "videoId": "Mwer8I10NCE",
+      "title": "Mercedes streicht wichtige Knöpfe im Innenraum #shorts",
+      "url": "https://www.youtube.com/shorts/Mwer8I10NCE",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-29T14:55:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Mwer8I10NCE/hqdefault.jpg"
+    },
+    {
+      "id": "H9Zd59kV0kE",
+      "videoId": "H9Zd59kV0kE",
+      "title": "ESTEO MX - удачная замена EXEED TXL еще и дешевле! Подробный обзор и тест-драйв",
+      "url": "https://www.youtube.com/watch?v=H9Zd59kV0kE",
+      "channel": "Александр Михельсон TV",
+      "category": "Обзоры",
+      "region": "Россия",
+      "publishedAt": "2026-12-29T14:15:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/H9Zd59kV0kE/hqdefault.jpg"
+    },
+    {
+      "id": "TZm-qE5AXiw",
+      "videoId": "TZm-qE5AXiw",
+      "title": "Car Detailing Transformations That Will Blow Your Mind!",
+      "url": "https://www.youtube.com/watch?v=TZm-qE5AXiw",
+      "channel": "The Detail Geek",
+      "category": "Детейлинг",
+      "region": "Canada",
+      "publishedAt": "2026-12-29T14:00:29.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TZm-qE5AXiw/hqdefault.jpg"
+    },
     {
       "id": "bJ-A0J2oH-s",
       "videoId": "bJ-A0J2oH-s",
@@ -961,17 +1038,6 @@
       "thumbnail": "https://i.ytimg.com/vi/7ciZ43s6XxM/hqdefault.jpg"
     },
     {
-      "id": "AOZfP75-iCA",
-      "videoId": "AOZfP75-iCA",
-      "title": "Der GLC fährt durch Kurven wie auf Schienen #shorts",
-      "url": "https://www.youtube.com/shorts/AOZfP75-iCA",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-22T14:56:42.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/AOZfP75-iCA/hqdefault.jpg"
-    },
-    {
       "id": "D2XNUj8PzvM",
       "videoId": "D2XNUj8PzvM",
       "title": "Что будет с ценами на авто после 01.01.2027!?",
@@ -1555,17 +1621,6 @@
       "thumbnail": "https://i.ytimg.com/vi/AWW-J6-oe8I/hqdefault.jpg"
     },
     {
-      "id": "_85EiN1xYFk",
-      "videoId": "_85EiN1xYFk",
-      "title": "That voice sounds familiar 🤔 #TracyMorgan #EliManning #TheFallAndRiseOfReggieDinkins",
-      "url": "https://www.youtube.com/shorts/_85EiN1xYFk",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-16T20:00:36.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/_85EiN1xYFk/hqdefault.jpg"
-    },
-    {
       "id": "o7AsxL60pkg",
       "videoId": "o7AsxL60pkg",
       "title": "The NEW G WAGON is Here and READY!",
@@ -1575,17 +1630,6 @@
       "region": "UK",
       "publishedAt": "2026-12-16T19:30:06.000Z",
       "thumbnail": "https://i.ytimg.com/vi/o7AsxL60pkg/hqdefault.jpg"
-    },
-    {
-      "id": "nPfQRbDIFus",
-      "videoId": "nPfQRbDIFus",
-      "title": "Men SHOULD have hobbies! 🤝 #StDenisMedical #NBC #MekkiLeeper #JoshLawson #ComedyTV #Mockumentary",
-      "url": "https://www.youtube.com/shorts/nPfQRbDIFus",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-16T18:00:31.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/nPfQRbDIFus/hqdefault.jpg"
     },
     {
       "id": "BU2b5awWd8g",
@@ -2158,50 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-09T07:02:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/-81Eh_orZ20/hqdefault.jpg"
-    },
-    {
-      "id": "AF9tAPYXQAM",
-      "videoId": "AF9tAPYXQAM",
-      "title": "NEW DAILY RUNAROUND Arrives at My Building Site!",
-      "url": "https://www.youtube.com/watch?v=AF9tAPYXQAM",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-12-08T19:30:01.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/AF9tAPYXQAM/hqdefault.jpg"
-    },
-    {
-      "id": "triDD8mpaSE",
-      "videoId": "triDD8mpaSE",
-      "title": "WHO is Hosting? - TST Podcast #1172",
-      "url": "https://www.youtube.com/watch?v=triDD8mpaSE",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-08T17:11:51.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/triDD8mpaSE/hqdefault.jpg"
-    },
-    {
-      "id": "Suh-ln3GzEU",
-      "videoId": "Suh-ln3GzEU",
-      "title": "They use a Helicopter to support the tree! 😱",
-      "url": "https://www.youtube.com/shorts/Suh-ln3GzEU",
-      "channel": "Supercar Blondie",
-      "category": "Суперкары и новинки",
-      "region": "Global",
-      "publishedAt": "2026-12-08T15:53:26.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Suh-ln3GzEU/hqdefault.jpg"
-    },
-    {
-      "id": "cyOuwlMtySU",
-      "videoId": "cyOuwlMtySU",
-      "title": "Some of the Craziest Car Detailing Transformations You’ll Ever See!",
-      "url": "https://www.youtube.com/watch?v=cyOuwlMtySU",
-      "channel": "The Detail Geek",
-      "category": "Детейлинг",
-      "region": "Canada",
-      "publishedAt": "2026-12-08T14:00:21.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/cyOuwlMtySU/hqdefault.jpg"
     }
   ]
 }
