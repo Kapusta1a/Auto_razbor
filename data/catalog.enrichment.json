@@ -2126,7 +2126,41 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.915Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Великобритания"
+      ],
+      "specifications": [
+        {
+          "market": "Великобритания",
+          "variant": "1.3 бензин, 4-дверный седан, модельный год 1992",
+          "engine": "4E-FE, рядный 4-цилиндровый DOHC, 16 клапанов",
+          "displacement": "1 331 см³",
+          "fuel": "Бензин",
+          "power": "87 bhp (64,9 кВт) при 6 000 об/мин",
+          "torque": "111 Н·м (82 lb-ft) при 4 800 об/мин",
+          "transmission": "5-ступенчатая механика (автомат предлагался как опция на некоторых комплектациях; точная применимость к этой версии не подтверждена)",
+          "acceleration": "0–60 mph за 11,3 с",
+          "topSpeed": "109 mph (175 км/ч)",
+          "fuelConsumptionHighway": "53,5 mpg (UK) при постоянных 56 mph; не стандартизированный смешанный цикл",
+          "source": "https://mag.toyota.co.uk/toyota-corolla-generations-1992-1997/",
+          "sourceLabel": "Toyota UK — Corolla generations 1992–1997, двигатель 4E-FE и показатели 1.3"
+        },
+        {
+          "market": "Великобритания",
+          "variant": "1.6 бензин, 4-дверный седан, модельный год 1992",
+          "engine": "4A-FE, рядный 4-цилиндровый DOHC, 16 клапанов",
+          "displacement": "1 587 см³",
+          "fuel": "Бензин",
+          "power": "113 bhp (84,3 кВт) при 6 000 об/мин",
+          "torque": "145 Н·м (107 lb-ft) при 4 800 об/мин",
+          "acceleration": "0–60 mph за 9,8 с",
+          "topSpeed": "121 mph (195 км/ч)",
+          "source": "https://mag.toyota.co.uk/toyota-corolla-generations-1992-1997/",
+          "sourceLabel": "Toyota UK — Corolla generations 1992–1997, двигатель 4A-FE и показатели 1.6"
+        }
+      ],
+      "researchUrl": "https://media.toyota.co.uk/vehicles/corolla-archive-1992/"
     },
     {
       "id": "toyota-corolla-corolla-touring-2018-2018",
