@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-31T14:38:48.922Z",
+  "updatedAt": "2026-12-31T23:34:38.193Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "aW5K-WJB4nk",
+      "videoId": "aW5K-WJB4nk",
+      "title": "Our Most Viewed Auction in 2026!",
+      "url": "https://www.youtube.com/shorts/aW5K-WJB4nk",
+      "channel": "Doug DeMuro",
+      "category": "Обзоры автомобилей",
+      "region": "USA",
+      "publishedAt": "2026-12-31T23:00:37.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/aW5K-WJB4nk/hqdefault.jpg"
+    },
+    {
+      "id": "6YrB1xsvjcg",
+      "videoId": "6YrB1xsvjcg",
+      "title": "Durability Testing the Worlds Cutest Car",
+      "url": "https://www.youtube.com/watch?v=6YrB1xsvjcg",
+      "channel": "WhistlinDiesel",
+      "category": "Автоэксперименты",
+      "region": "USA",
+      "publishedAt": "2026-12-31T22:08:40.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/6YrB1xsvjcg/hqdefault.jpg"
+    },
+    {
+      "id": "wNq2rp8NMLQ",
+      "videoId": "wNq2rp8NMLQ",
+      "title": "Это самые интересные автомобильные объявления на Дроме за год. Ты бы какую из этих тачек выбрал?",
+      "url": "https://www.youtube.com/shorts/wNq2rp8NMLQ",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-31T20:00:24.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/wNq2rp8NMLQ/hqdefault.jpg"
+    },
+    {
+      "id": "hEK_aJLu-q8",
+      "videoId": "hEK_aJLu-q8",
+      "title": "When the clock strikes 12 🎊 #LineofFire #HopeDavis #PeterKrause #NBC #NewShow",
+      "url": "https://www.youtube.com/shorts/hEK_aJLu-q8",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2026-12-31T20:00:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/hEK_aJLu-q8/hqdefault.jpg"
+    },
+    {
+      "id": "tofyeUlrSHo",
+      "videoId": "tofyeUlrSHo",
+      "title": "Смотри, какие автомобили из Японии станут проходными в новом году",
+      "url": "https://www.youtube.com/shorts/tofyeUlrSHo",
+      "channel": "Дром",
+      "category": "Тест-драйвы",
+      "region": "Россия",
+      "publishedAt": "2026-12-31T20:00:02.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tofyeUlrSHo/hqdefault.jpg"
+    },
+    {
+      "id": "WMTa_TM8PJI",
+      "videoId": "WMTa_TM8PJI",
+      "title": "Leuchtender Kühlergrill: Das steckt im 3.570-Euro-Paket #shorts",
+      "url": "https://www.youtube.com/shorts/WMTa_TM8PJI",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2026-12-31T14:59:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/WMTa_TM8PJI/hqdefault.jpg"
+    },
     {
       "id": "J9BSCFKuSMs",
       "videoId": "J9BSCFKuSMs",
@@ -1005,17 +1071,6 @@
       "thumbnail": "https://i.ytimg.com/vi/f27xfrJKDcc/hqdefault.jpg"
     },
     {
-      "id": "dWznsqcTKKI",
-      "videoId": "dWznsqcTKKI",
-      "title": "Mercedes GLC: 350 kW Ladeleistung #shorts",
-      "url": "https://www.youtube.com/shorts/dWznsqcTKKI",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-24T15:02:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/dWznsqcTKKI/hqdefault.jpg"
-    },
-    {
       "id": "S_YLrwzpwqc",
       "videoId": "S_YLrwzpwqc",
       "title": "Журналисты проанализировали базу из миллионов машин и выбрали надёжные модели Toyota — записывай",
@@ -1025,17 +1080,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-24T14:24:23.000Z",
       "thumbnail": "https://i.ytimg.com/vi/S_YLrwzpwqc/hqdefault.jpg"
-    },
-    {
-      "id": "nyXR2Tm1gms",
-      "videoId": "nyXR2Tm1gms",
-      "title": "«Не такого ждёшь от народного суперкара» — вот самые популярные жалобы на Nissan GT-R из отзывов",
-      "url": "https://www.youtube.com/shorts/nyXR2Tm1gms",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-24T14:22:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/nyXR2Tm1gms/hqdefault.jpg"
     },
     {
       "id": "9478hFBHl_c",
@@ -1135,17 +1179,6 @@
       "region": "UK",
       "publishedAt": "2026-12-23T19:30:03.000Z",
       "thumbnail": "https://i.ytimg.com/vi/sagwD9fkei4/hqdefault.jpg"
-    },
-    {
-      "id": "KldTuYDcrSo",
-      "videoId": "KldTuYDcrSo",
-      "title": "BMW меняет главного дизайнера — неужели услышали критику от фанатов?",
-      "url": "https://www.youtube.com/shorts/KldTuYDcrSo",
-      "channel": "Дром",
-      "category": "Тест-драйвы",
-      "region": "Россия",
-      "publishedAt": "2026-12-23T17:43:51.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/KldTuYDcrSo/hqdefault.jpg"
     },
     {
       "id": "w30CnEpeg3w",
@@ -1368,17 +1401,6 @@
       "thumbnail": "https://i.ytimg.com/vi/-RYc8qECDYU/hqdefault.jpg"
     },
     {
-      "id": "aupk5igwdwE",
-      "videoId": "aupk5igwdwE",
-      "title": "Обман на 113.000.000р! Двойная схема с лизингом!",
-      "url": "https://www.youtube.com/watch?v=aupk5igwdwE",
-      "channel": "Максим Шелков",
-      "category": "Проверка автомобилей",
-      "region": "Россия",
-      "publishedAt": "2026-12-21T10:00:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/aupk5igwdwE/hqdefault.jpg"
-    },
-    {
       "id": "vqnNFlo-ds0",
       "videoId": "vqnNFlo-ds0",
       "title": "Audi’s “Made in USA” Car Is a Total Joke (Plus China Sues the Pentagon)",
@@ -1487,17 +1509,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-19T19:18:59.000Z",
       "thumbnail": "https://i.ytimg.com/vi/8v5Cvkfdjsk/hqdefault.jpg"
-    },
-    {
-      "id": "2N4RUHLzSs4",
-      "videoId": "2N4RUHLzSs4",
-      "title": "Alex & Serena Delete Joyce’s A.I. Best Friend | St. Denis Medical",
-      "url": "https://www.youtube.com/watch?v=2N4RUHLzSs4",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-19T18:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/2N4RUHLzSs4/hqdefault.jpg"
     },
     {
       "id": "TsL1-eo2ZKw",
@@ -2169,17 +2180,6 @@
       "region": "USA",
       "publishedAt": "2026-12-10T20:59:36.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Ru8Ly44QjIk/hqdefault.jpg"
-    },
-    {
-      "id": "trD86lGWQb0",
-      "videoId": "trD86lGWQb0",
-      "title": "Can $25K Buy You a Crazy Car?",
-      "url": "https://www.youtube.com/shorts/trD86lGWQb0",
-      "channel": "Doug DeMuro",
-      "category": "Обзоры автомобилей",
-      "region": "USA",
-      "publishedAt": "2026-12-10T20:00:39.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/trD86lGWQb0/hqdefault.jpg"
     },
     {
       "id": "iAJ6HJlbxGg",
