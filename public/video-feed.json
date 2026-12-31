@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-31T13:11:34.550Z",
+  "updatedAt": "2026-12-31T14:38:48.922Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
+    {
+      "id": "J9BSCFKuSMs",
+      "videoId": "J9BSCFKuSMs",
+      "title": "New SUVs 2027 - Crossovers, 4x4s and pick-ups coming soon! | Happy New Year! | Autocar India",
+      "url": "https://www.youtube.com/watch?v=J9BSCFKuSMs",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-31T14:05:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/J9BSCFKuSMs/hqdefault.jpg"
+    },
+    {
+      "id": "CL2K301ERrE",
+      "videoId": "CL2K301ERrE",
+      "title": "BEST LAUNCH CONTROL! 2027 Audi S5 Review",
+      "url": "https://www.youtube.com/watch?v=CL2K301ERrE",
+      "channel": "TheStraightPipes",
+      "category": "Тест-драйвы",
+      "region": "Canada",
+      "publishedAt": "2026-12-31T13:10:59.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CL2K301ERrE/hqdefault.jpg"
+    },
     {
       "id": "9nEDGGskAl8",
       "videoId": "9nEDGGskAl8",
@@ -1058,17 +1080,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-24T07:24:42.000Z",
       "thumbnail": "https://i.ytimg.com/vi/FMPjnhonm3A/hqdefault.jpg"
-    },
-    {
-      "id": "Qi98lUSrKVI",
-      "videoId": "Qi98lUSrKVI",
-      "title": "Mercedes-Benz E 220d - 15,200km review | Long Termer | Autocar India",
-      "url": "https://www.youtube.com/watch?v=Qi98lUSrKVI",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
-      "region": "UK",
-      "publishedAt": "2026-12-24T06:30:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Qi98lUSrKVI/hqdefault.jpg"
     },
     {
       "id": "nsw86cRHpC4",
@@ -2191,17 +2202,6 @@
       "region": "Россия",
       "publishedAt": "2026-12-10T18:13:32.000Z",
       "thumbnail": "https://i.ytimg.com/vi/cSdD1pqLF3g/hqdefault.jpg"
-    },
-    {
-      "id": "upMS__Q-XWg",
-      "videoId": "upMS__Q-XWg",
-      "title": "Inventing Crazy, Great Racing - TST Podcast #1173",
-      "url": "https://www.youtube.com/watch?v=upMS__Q-XWg",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-10T17:00:15.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/upMS__Q-XWg/hqdefault.jpg"
     }
   ]
 }
