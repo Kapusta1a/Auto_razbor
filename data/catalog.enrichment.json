@@ -2164,11 +2164,72 @@
     {
       "id": "toyota-corolla-corolla-touring-2018-2018",
       "researchStatus": "partially-sourced",
-      "images": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Toyota_Corolla_Touring_Sports_Hybrid%2C_Paris_Motor_Show_2018%2C_IMG_0393.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Touring_Sports_Hybrid,_Paris_Motor_Show_2018,_IMG_0393.jpg",
+          "author": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": "Toyota Corolla Touring Sports Hybrid (E210), Парижский автосалон, 2018"
+        }
+      ],
       "lastImageSearchAt": "2026-12-07T19:52:26.924Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Великобритания / Европа"
+      ],
+      "specifications": [
+        {
+          "market": "Великобритания",
+          "variant": "1.8 Hybrid Touring Sports, 2018 launch specification, FWD",
+          "engine": "1.8-litre full hybrid petrol, four-cylinder",
+          "displacement": "1 798 см³",
+          "fuel": "Бензин + электротяга",
+          "power": "120 bhp (90 kW), суммарная мощность гибридной системы",
+          "torque": "142 Н·м (ДВС)",
+          "transmission": "Гибридная трансмиссия e-CVT",
+          "drivetrain": "Передний привод (FWD)",
+          "acceleration": "11,1 с (0–62 mph)",
+          "topSpeed": "180 км/ч (112 mph)",
+          "fuelConsumptionCombined": "3,4 л/100 км (83,1 mpg UK, NEDC correlated)",
+          "bootVolume": "598 л (VDA)",
+          "length": "4 653 мм",
+          "width": "1 790 мм",
+          "height": "1 435 мм",
+          "wheelbase": "2 700 мм",
+          "groundClearance": "135 мм",
+          "curbWeight": "1 370–1 430 кг",
+          "source": "https://media.toyota.co.uk/the-new-toyota-corolla/",
+          "sourceLabel": "Toyota UK — The New Toyota Corolla, 02.10.2018: характеристики Touring Sports 1.8 Hybrid, динамика, расход, масса и габариты"
+        },
+        {
+          "market": "Великобритания",
+          "variant": "2.0 Hybrid Touring Sports, 2018 launch specification, FWD",
+          "engine": "2.0-litre full hybrid petrol, four-cylinder",
+          "displacement": "1 987 см³",
+          "fuel": "Бензин + электротяга",
+          "power": "178 bhp (132 kW), суммарная мощность гибридной системы",
+          "torque": "190 Н·м (ДВС)",
+          "transmission": "Гибридная трансмиссия e-CVT",
+          "drivetrain": "Передний привод (FWD)",
+          "acceleration": "8,1 с (0–62 mph)",
+          "topSpeed": "180 км/ч (112 mph)",
+          "fuelConsumptionCombined": "3,8 л/100 км (74,3 mpg UK, NEDC correlated)",
+          "bootVolume": "581 л (VDA)",
+          "length": "4 653 мм",
+          "width": "1 790 мм",
+          "height": "1 435 мм",
+          "wheelbase": "2 700 мм",
+          "groundClearance": "135 мм",
+          "curbWeight": "1 465–1 560 кг",
+          "source": "https://media.toyota.co.uk/the-new-toyota-corolla/",
+          "sourceLabel": "Toyota UK — The New Toyota Corolla, 02.10.2018: характеристики Touring Sports 2.0 Hybrid, динамика, расход, масса и габариты"
+        }
+      ],
+      "researchUrl": "https://media.toyota.co.uk/the-new-toyota-corolla/"
     },
     {
       "id": "toyota-corolla-corolla-2014-2014",
