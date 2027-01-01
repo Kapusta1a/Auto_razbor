@@ -1,18 +1,62 @@
 {
-  "updatedAt": "2027-01-01T13:17:53.266Z",
+  "updatedAt": "2027-01-01T19:50:25.560Z",
   "sourceChannels": 37,
   "configuredChannels": 38,
   "items": [
     {
-      "id": "ZZ2rzb5E3tA",
-      "videoId": "ZZ2rzb5E3tA",
-      "title": "How Future Mercs are developed in India | Feature | Autocar India",
-      "url": "https://www.youtube.com/watch?v=ZZ2rzb5E3tA",
-      "channel": "Autocar",
-      "category": "Автомобильные новости и тесты",
+      "id": "IvQtXgUeRb0",
+      "videoId": "IvQtXgUeRb0",
+      "title": "WHAT NEXT!? It's the END of The Shmuseum",
+      "url": "https://www.youtube.com/watch?v=IvQtXgUeRb0",
+      "channel": "Shmee150",
+      "category": "Суперкары и автошоу",
       "region": "UK",
-      "publishedAt": "2027-01-01T11:30:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZZ2rzb5E3tA/hqdefault.jpg"
+      "publishedAt": "2027-01-01T19:30:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/IvQtXgUeRb0/hqdefault.jpg"
+    },
+    {
+      "id": "6v4td7sWuRQ",
+      "videoId": "6v4td7sWuRQ",
+      "title": "Our humanity is... ACCEPT! 🤖 #StdDenisMedical #NBC #FallTV #ComedyTV #Mockumentary",
+      "url": "https://www.youtube.com/shorts/6v4td7sWuRQ",
+      "channel": "Jay Leno's Garage",
+      "category": "Коллекционные автомобили",
+      "region": "USA",
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/6v4td7sWuRQ/hqdefault.jpg"
+    },
+    {
+      "id": "XndvCeKnO5Q",
+      "videoId": "XndvCeKnO5Q",
+      "title": "Mechanics React To TikTok Performance Mods",
+      "url": "https://www.youtube.com/watch?v=XndvCeKnO5Q",
+      "channel": "Donut",
+      "category": "Автокультура и проекты",
+      "region": "USA",
+      "publishedAt": "2027-01-01T16:00:38.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/XndvCeKnO5Q/hqdefault.jpg"
+    },
+    {
+      "id": "MsMwl6iKgFQ",
+      "videoId": "MsMwl6iKgFQ",
+      "title": "2027 BMW iX5 Review | Rage Bait Perfected",
+      "url": "https://www.youtube.com/watch?v=MsMwl6iKgFQ",
+      "channel": "savagegeese",
+      "category": "Техника и подробные обзоры",
+      "region": "USA",
+      "publishedAt": "2027-01-01T15:00:32.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/MsMwl6iKgFQ/hqdefault.jpg"
+    },
+    {
+      "id": "xc7A2qRqHR4",
+      "videoId": "xc7A2qRqHR4",
+      "title": "Akustikverglasung macht Langstrecken komfortabler #shorts",
+      "url": "https://www.youtube.com/shorts/xc7A2qRqHR4",
+      "channel": "carwow",
+      "category": "Сравнения и тест-драйвы",
+      "region": "UK",
+      "publishedAt": "2027-01-01T14:56:29.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/xc7A2qRqHR4/hqdefault.jpg"
     },
     {
       "id": "pkCldEZsaEk",
@@ -105,7 +149,7 @@
     {
       "id": "J9BSCFKuSMs",
       "videoId": "J9BSCFKuSMs",
-      "title": "New SUVs 2027 - Crossovers, 4x4s and pick-ups coming soon! | Happy New Year! | Autocar India",
+      "title": "New SUVs for 2027 - ft. new Fortuner, 2027 Creta, next-gen Nexon and 30 more!  | Autocar India",
       "url": "https://www.youtube.com/watch?v=J9BSCFKuSMs",
       "channel": "Autocar",
       "category": "Автомобильные новости и тесты",
@@ -917,6 +961,17 @@
       "thumbnail": "https://i.ytimg.com/vi/LNZJ2PvG2q4/hqdefault.jpg"
     },
     {
+      "id": "tPls7pBQ-IE",
+      "videoId": "tPls7pBQ-IE",
+      "title": "How carmakers fared in 2026 | Deep Drive Podcast Ep. 144 | Autocar India",
+      "url": "https://www.youtube.com/watch?v=tPls7pBQ-IE",
+      "channel": "Autocar",
+      "category": "Автомобильные новости и тесты",
+      "region": "UK",
+      "publishedAt": "2026-12-26T05:30:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tPls7pBQ-IE/hqdefault.jpg"
+    },
+    {
       "id": "T8JwLzx9uDk",
       "videoId": "T8JwLzx9uDk",
       "title": "Best Of Mechanics React (2026)",
@@ -981,17 +1036,6 @@
       "region": "USA",
       "publishedAt": "2026-12-25T15:00:23.000Z",
       "thumbnail": "https://i.ytimg.com/vi/kClsGmP9sCw/hqdefault.jpg"
-    },
-    {
-      "id": "dlmFZForJh0",
-      "videoId": "dlmFZForJh0",
-      "title": "Pick-up im Check: Zuladung und Zugkraft #shorts",
-      "url": "https://www.youtube.com/shorts/dlmFZForJh0",
-      "channel": "carwow",
-      "category": "Сравнения и тест-драйвы",
-      "region": "UK",
-      "publishedAt": "2026-12-25T10:01:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/dlmFZForJh0/hqdefault.jpg"
     },
     {
       "id": "AokmdsZUJws",
@@ -1487,17 +1531,6 @@
       "region": "USA",
       "publishedAt": "2026-12-19T21:00:28.000Z",
       "thumbnail": "https://i.ytimg.com/vi/bcjXk_JgwDA/hqdefault.jpg"
-    },
-    {
-      "id": "AcEDzJ1WY0k",
-      "videoId": "AcEDzJ1WY0k",
-      "title": "Bruce's UNHINGED AI song 😭 #NBC #FallTV #ComedyTV #Mockumentary",
-      "url": "https://www.youtube.com/shorts/AcEDzJ1WY0k",
-      "channel": "Jay Leno's Garage",
-      "category": "Коллекционные автомобили",
-      "region": "USA",
-      "publishedAt": "2026-12-19T20:00:04.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/AcEDzJ1WY0k/hqdefault.jpg"
     },
     {
       "id": "CHjGKkJPPkc",
@@ -2169,39 +2202,6 @@
       "region": "USA",
       "publishedAt": "2026-12-11T16:00:01.000Z",
       "thumbnail": "https://i.ytimg.com/vi/LTS2si7-9Mg/hqdefault.jpg"
-    },
-    {
-      "id": "8ImCSksPSmM",
-      "videoId": "8ImCSksPSmM",
-      "title": "3,5 рубля за километр: на что способна ГАЗель NN CNG?",
-      "url": "https://www.youtube.com/watch?v=8ImCSksPSmM",
-      "channel": "Ivan Zenkevich PRO Cars",
-      "category": "Обзоры и история",
-      "region": "Россия",
-      "publishedAt": "2026-12-11T15:18:07.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/8ImCSksPSmM/hqdefault.jpg"
-    },
-    {
-      "id": "Ru8Ly44QjIk",
-      "videoId": "Ru8Ly44QjIk",
-      "title": "Do You Know a Chris?",
-      "url": "https://www.youtube.com/shorts/Ru8Ly44QjIk",
-      "channel": "The Smoking Tire",
-      "category": "Тест-драйвы",
-      "region": "USA",
-      "publishedAt": "2026-12-10T20:59:36.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ru8Ly44QjIk/hqdefault.jpg"
-    },
-    {
-      "id": "iAJ6HJlbxGg",
-      "videoId": "iAJ6HJlbxGg",
-      "title": "LET'S GET THIS DONE! My Garage Build is Nearly There",
-      "url": "https://www.youtube.com/watch?v=iAJ6HJlbxGg",
-      "channel": "Shmee150",
-      "category": "Суперкары и автошоу",
-      "region": "UK",
-      "publishedAt": "2026-12-10T19:30:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iAJ6HJlbxGg/hqdefault.jpg"
     }
   ]
 }
