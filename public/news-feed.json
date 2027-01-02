@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:39:36.327Z",
+  "updatedAt": "2027-01-02T13:47:57.824Z",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiggJBVV95cUxON2FVV0ZMcjdkNUFnYWxadUZ6cDhQaDl2cm4xZUVfNGFGS3ZHY0VMX3NGcUFRRFFNRm9FYzlTWWVGOGtHbVc4MnBNQWljM213ZHp4WU5ZZld1MnAyalpJSDBzMFVhZkkwVU9uYmpCNGJ0Z1h0YkEtTUg0NE1KTlZ5OUxHSUZMXzlrQjNudmRXVHkwbExVOWxmTWkwNHM1b192YlRhMUt3ME5IZ09TVkcwU0hnZ2RkMDNKWUNOcEMxOHlRTUpVdDZ0bHMyNHVlWjZjNENKdlBxS3UyTGs2YUI0Z3hrQ2QyU3RnTkpSWnllU1ZsY0VrRmNfLWZkdFJMRzZWOWc?oc=5",
@@ -122,12 +122,44 @@
       "publishedAt": "2027-01-02T11:51:36.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX203alYydndJSUZSYlZhUzlLSkZxejczbHplSExlVTlTQWNVTkZ2aXZoZHpJb0FCRWFlTmJLQUVsTzZHUUQzUVVlZzlnZWFKc2lsZGhsTGNEWllnVmVoZGZ2dUYzRkljQjJBeVpPWVZkR0tWekh4eUpSSU9wNFBWM3JLWEU?oc=5",
+      "title": "Ford's New $30,000 Truck Was Caught Testing—And It's Tiny - Motor1.com",
+      "summary": "Ford's New $30,000 Truck Was Caught Testing—And It's Tiny Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX203alYydndJSUZSYlZhUzlLSkZxejczbHplSExlVTlTQWNVTkZ2aXZoZHpJb0FCRWFlTmJLQUVsTzZHUUQzUVVlZzlnZWFKc2lsZGhsTGNEWllnVmVoZGZ2dUYzRkljQjJBeVpPWVZkR0tWekh4eUpSSU9wNFBWM3JLWEU?oc=5",
+      "sourceLabel": "Электрокары мира",
+      "publishedAt": "2027-01-02T11:40:50.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Tb04yeDhSdUZZMjNtRjczeWFRTy1RNUFyT29KMV9HbHRGcFI1WEZUa3lZTHZmYVJ6aVUtWUpBb2IwV3ZwZC1xR2V6alNTdXMzQnM4UkhFazgtejhuTzlQR0R4bmVWdw?oc=5",
+      "title": "Четыре автомобильных бренда с рейтингами выше, чем у Toyota - Ukr.net",
+      "summary": "Четыре автомобильных бренда с рейтингами выше, чем у Toyota Ukr.net",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Tb04yeDhSdUZZMjNtRjczeWFRTy1RNUFyT29KMV9HbHRGcFI1WEZUa3lZTHZmYVJ6aVUtWUpBb2IwV3ZwZC1xR2V6alNTdXMzQnM4UkhFazgtejhuTzlQR0R4bmVWdw?oc=5",
+      "sourceLabel": "Автопроизводители и бренды",
+      "publishedAt": "2027-01-02T11:21:19.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVJDOEpfbmRKN0NfSVJ3d21fV1laVi1TTzM2S1RwZ19FeFBLQzZvUXZndVoxOWFiVzhMNmdGY1pTWnNtS3BBSnBZRU1mRUg2bktqbldEWlY4QV9Tekl3WDFaaXBaR1RsWWFER3FPemFNV0ZxYWVYY3ROYmYzbGxKYllKdFZjbjNyLUwxN3pCdlloV21IcGRKNXk5VHlfb1kyMzk5NmpTYw?oc=5",
       "title": "ЛАДА Ларгус: снижение цены на 6%, новые возможности и 30 тысяч проданных машин - Новости Тольятти",
       "summary": "ЛАДА Ларгус: снижение цены на 6%, новые возможности и 30 тысяч проданных машин Новости Тольятти",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVJDOEpfbmRKN0NfSVJ3d21fV1laVi1TTzM2S1RwZ19FeFBLQzZvUXZndVoxOWFiVzhMNmdGY1pTWnNtS3BBSnBZRU1mRUg2bktqbldEWlY4QV9Tekl3WDFaaXBaR1RsWWFER3FPemFNV0ZxYWVYY3ROYmYzbGxKYllKdFZjbjNyLUwxN3pCdlloV21IcGRKNXk5VHlfb1kyMzk5NmpTYw?oc=5",
       "sourceLabel": "Российский автопром",
       "publishedAt": "2027-01-02T11:02:30.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2cybU9SQXNjanh0d3prVTQtTnB0YTBuSW5XNXI3UkxsQ2NNUk1INnVncEZwUHNYQnNTYWduUVFldk02em1JeTVqT1g3WHJpTUszMVZiaEI2dlFEYlRiTU04RHlqQllIME1Rd201SVF1ZXNlSF9tYmVoMmY5a1BwX3YxVXdBVXFpOUdr?oc=5",
+      "title": "Руль GM с джойстиками и сенсорными блоками: новая концепция - proit.com.ua",
+      "summary": "Руль GM с джойстиками и сенсорными блоками: новая концепция proit.com.ua",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2cybU9SQXNjanh0d3prVTQtTnB0YTBuSW5XNXI3UkxsQ2NNUk1INnVncEZwUHNYQnNTYWduUVFldk02em1JeTVqT1g3WHJpTUszMVZiaEI2dlFEYlRiTU04RHlqQllIME1Rd201SVF1ZXNlSF9tYmVoMmY5a1BwX3YxVXdBVXFpOUdr?oc=5",
+      "sourceLabel": "Электромобили и технологии",
+      "publishedAt": "2027-01-02T10:49:35.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pcEpYWjdRUU5pUGs5VF9pWnl0RDFMb2FyakVFZXZaa0s4dE9HR2M4eTdsMzdGb05HYU9xa0NSZGQ3LXhqYnFmN0pja2FsUEJZMkhkWlBxM25EdmJ6d1d4NXprdFQtcnE3QTlVc1pBbw?oc=5",
+      "title": "A Mercedes Executive Reportedly Said The Electric GT 'Shouldn’t Exist' - Motor1.com",
+      "summary": "A Mercedes Executive Reportedly Said The Electric GT 'Shouldn’t Exist' Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pcEpYWjdRUU5pUGs5VF9pWnl0RDFMb2FyakVFZXZaa0s4dE9HR2M4eTdsMzdGb05HYU9xa0NSZGQ3LXhqYnFmN0pja2FsUEJZMkhkWlBxM25EdmJ6d1d4NXprdFQtcnE3QTlVc1pBbw?oc=5",
+      "sourceLabel": "Электрокары мира",
+      "publishedAt": "2027-01-02T10:45:24.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3X1puOWVob2Fza0NKbUhUS2N1UkZfWUl1dUhCMzJlXzQ2QlVhbjN2MjBvczN1eDBWUmJZNmZ3VE1mcjY0R1JDbWNJaDl3NGJqSlBTS1RieVl2TnYzczZZVzdBOVZpdU04ZnZmcld3?oc=5",
@@ -274,14 +306,6 @@
       "publishedAt": "2027-01-02T09:21:02.000Z"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2ZFZxX2xVRHFWaHZsU1JEeERVbV85Vnh6dU02aUd1czZPQ0tTd1BrODNsS1k3X2NEci05RUJOY2lleTBkTlZSZm5xR0pTQW5haHZCTnhVVy0zdG95VUZoRGlmQmJSLWRBY29oeElR?oc=5",
-      "title": "Used EV Prices Are Rising Faster Than Gas Cars - Motor1.com",
-      "summary": "Used EV Prices Are Rising Faster Than Gas Cars Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2ZFZxX2xVRHFWaHZsU1JEeERVbV85Vnh6dU02aUd1czZPQ0tTd1BrODNsS1k3X2NEci05RUJOY2lleTBkTlZSZm5xR0pTQW5haHZCTnhVVy0zdG95VUZoRGlmQmJSLWRBY29oeElR?oc=5",
-      "sourceLabel": "Мировые автомобильные новости",
-      "publishedAt": "2027-01-02T09:18:38.000Z"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVlgzaGdvWGw4WnptVTAtSmJVZkVBNEZpUDhZSldJRmJCVlZSMlRjWmtsQUgxWU9EdFZ2ZTAxSVBvYXFwc1hSQVJxeVYwb1paNjI4UlFqTE1qSmcwSEFzaEtnQXNZRTlsQnJCLUlUNjRBdXBuUGY4a2ViNXhUT3JYS1diSnN1aVkwYU5Iak10THNCSDJOUHJxTlg2dGtkOUFmaFM5U3NLbThDMG5hQzNWQmZPaURUbFdDb1HSAb8BQVVfeXFMT0Zzc1ZHazdLaVJNdmtGR1BxaGwwekFKekExUmFQZENoRVo4UmR6NDZaT1kxc1JuMlVzN010VkNHeEtzdWtmd19uYktsd04tZWZVZXgzUGlhczB0ZWhia1RPNDFJMGRiNERiVjJlOFJQTE1nV0pxSXRhUUFacjlTQXVOS1ZRY2dDMGFpWEFZNXpSZm5zNEZlSWg4ajBjS0lvcUk0cDFHRWlTWXVFSDdVZ2lhLVlMeENLRHZMc3ZhTE0?oc=5",
       "title": "Какие новинки выпустит Toyota в 2027 году: ставка на внедорожные версии и гибриды - 5 Колесо",
       "summary": "Какие новинки выпустит Toyota в 2027 году: ставка на внедорожные версии и гибриды 5 Колесо",
@@ -304,6 +328,14 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMmg4dEFscFdlNzdpU2JiSnowMlRmYWZaMzk1NmxvN2JOdmUxMXBSeHNhejdZWk5QQzJ1YnVWeC10YjEwMnNZWGtCeUlseXp1NjltV0UyVzZCa3dyR1lETnlKbGx0Y0RweHJnTVN3?oc=5",
       "sourceLabel": "Мировые автомобильные новости",
       "publishedAt": "2027-01-02T08:59:13.000Z"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFmSngySGVWX2QzOU9WYVRJYVBsbnNLTEhfeW43d3hxQ1Y0UXBRSVVrTkthUkVVRUxycUNKUm1SN3FnM1d5YWY3a2ZJcGZDc1RGTVBEd1N0UExFVS1ZbEJ1Y0lDZXpHOWpxTnNFbHZhUzBiQ3JSUW9IMDNOZnZfWHE5ZGFPSGpwM3FRRXV1SXlMRUFKODlZcUZ5QkZMZUU?oc=5",
+      "title": "Инсайдер раскрыл параметры Huawei nova 17 и nova 17 View - prospect.com.ru",
+      "summary": "Инсайдер раскрыл параметры Huawei nova 17 и nova 17 View prospect.com.ru",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFmSngySGVWX2QzOU9WYVRJYVBsbnNLTEhfeW43d3hxQ1Y0UXBRSVVrTkthUkVVRUxycUNKUm1SN3FnM1d5YWY3a2ZJcGZDc1RGTVBEd1N0UExFVS1ZbEJ1Y0lDZXpHOWpxTnNFbHZhUzBiQ3JSUW9IMDNOZnZfWHE5ZGFPSGpwM3FRRXV1SXlMRUFKODlZcUZ5QkZMZUU?oc=5",
+      "sourceLabel": "Мировые премьеры и модели",
+      "publishedAt": "2027-01-02T08:54:43.000Z"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLczZYSlhWMWIxUFlZZnN1elV6OVk4Zl83WWh0QlNUVVVnblhGektSb2x1YWFFdTFSMVY5dFM0RFBzVjVjOVNSaUQwYmVfWTFCSGs0cVc0WEFFdGhHLVl6b3MzYXRwSHZxQ21Da0gtTG16WFRzNlpDZ19nWQ?oc=5",
@@ -546,6 +578,14 @@
       "publishedAt": "2027-01-02T06:53:20.000Z"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0a1VYSUhuVnIzalByWFBkN1FQSmdvdENjWDJXLWtLeGQ5dFVRM2F5dXl1MzVjUjJwdEpjcjhZTm5jU3pja3hudG8yQm5IS0J0UnEzbkRYOEZfclhmR2JPWFB1TmtTYWN6T3RxblNxak5LNkU?oc=5",
+      "title": "Компания Ford планирует выпустить 8 новых моделей в 2027 году. - Vietnam.vn",
+      "summary": "Компания Ford планирует выпустить 8 новых моделей в 2027 году. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0a1VYSUhuVnIzalByWFBkN1FQSmdvdENjWDJXLWtLeGQ5dFVRM2F5dXl1MzVjUjJwdEpjcjhZTm5jU3pja3hudG8yQm5IS0J0UnEzbkRYOEZfclhmR2JPWFB1TmtTYWN6T3RxblNxak5LNkU?oc=5",
+      "sourceLabel": "Российский автопром",
+      "publishedAt": "2027-01-02T06:39:05.000Z"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTUt0MUktbVRWRjFPNElMaU1sdnJpSTdYZmpURVdPSC1WaW1tRE1QZUs5QW51bkIxZWt0cDk3TlZDVjNKcWs5UmlhQmwzVHJoSUhKQks1dFVfMC1kQzI2eDNYaFA2VnZzemfSAW9BVV95cUxOVF8tb2RGLXdqMjNQWkRKS1VPTXAyUTlfb0Voajl4eWRDVW1XM1Zsb1N1Y3p1V3U2XzJndmh3UGdIcFRXV3dsdnlGRFNfUWpNQUpXb2JaelZleVZLQWM2TnlaYlpLaEMwcm5ZWVhnOTQ?oc=5",
       "title": "АвтоВАЗ переписал прайс-листы: какие «Лады» подорожали и подешевели с 1 января 2027 года - Автоновости дня",
       "summary": "АвтоВАЗ переписал прайс-листы: какие «Лады» подорожали и подешевели с 1 января 2027 года Автоновости дня",
@@ -600,46 +640,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUxCNDk2czdoMzJzOWdNZzdMWnAtdXIzSWxjQXQ2NS1mZFRCcUpqUlVScFU0TThwandfMEVkLTMtT19ickNwdFFjYlptejJhN2t5SnM0R25Xc0ttTWhBcm84czZLY1NONHlUaGdtREhISzVTR2ptQTFoTnR5d2VTT3FWdW5WN2laSVk5TUVSZFZnRWlVYXROaGFvTUZwQQ?oc=5",
       "sourceLabel": "Российский автопром",
       "publishedAt": "2027-01-02T05:02:56.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOelZ3cGxvdXl0Z0Q0Q0tKcjB3WjltbXNsWGkwdURQR0dWMU1RZW1TSG1oLWRnR2dOeC1Uc2g5YjFHcDRwLUo2NURUQTJHMW1LdVVmQ2g0SnJDSW9RNzJ1YndYS2dwZ2E0NHgySEVwMERqTWJ6dmNVbnFpVnhqc1BldzFwTQ?oc=5",
-      "title": "Why Hybrid Cars Are Suddenly More Popular Than EVs - Motor1.com",
-      "summary": "Why Hybrid Cars Are Suddenly More Popular Than EVs Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOelZ3cGxvdXl0Z0Q0Q0tKcjB3WjltbXNsWGkwdURQR0dWMU1RZW1TSG1oLWRnR2dOeC1Uc2g5YjFHcDRwLUo2NURUQTJHMW1LdVVmQ2g0SnJDSW9RNzJ1YndYS2dwZ2E0NHgySEVwMERqTWJ6dmNVbnFpVnhqc1BldzFwTQ?oc=5",
-      "sourceLabel": "Электрокары мира",
-      "publishedAt": "2027-01-02T04:43:34.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mbEVsMVhJY0N4ZmpSRFZZdzJiUE1YOHlHaUZzY3VmWjU3TW1zVlRjemZ6R3FkcHdLc3Bvb0h1S3prLXJ3YU81RjNwX2pVbjdUX2lkZ0FEaGViaTV0ZVNFcXFXdzZ2Zk9uOE54OVpNaw?oc=5",
-      "title": "Toyota Has 6 New Models Coming In 2026. Here's All Of Them - Motor1.com",
-      "summary": "Toyota Has 6 New Models Coming In 2026. Here's All Of Them Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mbEVsMVhJY0N4ZmpSRFZZdzJiUE1YOHlHaUZzY3VmWjU3TW1zVlRjemZ6R3FkcHdLc3Bvb0h1S3prLXJ3YU81RjNwX2pVbjdUX2lkZ0FEaGViaTV0ZVNFcXFXdzZ2Zk9uOE54OVpNaw?oc=5",
-      "sourceLabel": "Электрокары мира",
-      "publishedAt": "2027-01-02T04:36:16.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qOHZiSHRlTHh4YkV3Y2tfbmNRTkFuTjh1R3FCXzVGbnlCaGVqMm9YSUtOTjM4RUF3NjNFVnMybHk5eldsOVVVR01JYXpwWkdGTW1aeW9MY0dOMTlaNHdMYV9JSi1jenl3TWVrMmdVTm5Ub3pveEZITlc5ODQydw?oc=5",
-      "title": "BYD Is The World's Biggest EV Maker. So Why Can't You Buy One In The US? - Motor1.com",
-      "summary": "BYD Is The World's Biggest EV Maker. So Why Can't You Buy One In The US? Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qOHZiSHRlTHh4YkV3Y2tfbmNRTkFuTjh1R3FCXzVGbnlCaGVqMm9YSUtOTjM4RUF3NjNFVnMybHk5eldsOVVVR01JYXpwWkdGTW1aeW9MY0dOMTlaNHdMYV9JSi1jenl3TWVrMmdVTm5Ub3pveEZITlc5ODQydw?oc=5",
-      "sourceLabel": "Электрокары мира",
-      "publishedAt": "2027-01-02T04:15:54.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORE92bzdURHZEMHNneFQ1SGJyZ0lEZm9sVVkwek5LVlFOMDBkNFBlRUtIaXBScTVPNTdwM3h6SjQ5NE5aNzVqSl8yMEoyNEs4MU5ReHhWNVh3MDdyTjJRME9NZm53Yk1vZ0NaN3R0NjVtWUV0ZHZmelR2RUNIU1AzWnFVSldMSEMzZGpqRHp6VmM?oc=5",
-      "title": "Предыдущее поколение Mazda CX-5 получило новое название во Вьетнаме и будет продаваться параллельно с новой моделью. - Vietnam.vn",
-      "summary": "Предыдущее поколение Mazda CX-5 получило новое название во Вьетнаме и будет продаваться параллельно с новой моделью. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORE92bzdURHZEMHNneFQ1SGJyZ0lEZm9sVVkwek5LVlFOMDBkNFBlRUtIaXBScTVPNTdwM3h6SjQ5NE5aNzVqSl8yMEoyNEs4MU5ReHhWNVh3MDdyTjJRME9NZm53Yk1vZ0NaN3R0NjVtWUV0ZHZmelR2RUNIU1AzWnFVSldMSEMzZGpqRHp6VmM?oc=5",
-      "sourceLabel": "Российский автопром",
-      "publishedAt": "2027-01-02T04:14:15.000Z"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExCOWFLVEpIT2dNOE1Ba1JXOHc5THFpdVJzZWh4T1BDa2xRaXl0R3d2OERSRzR5elZKSG9mU0dVa0gyZGJtNTlyblVuQWQ0aHFYaDUxLXdxTkJHbk9lODBFelM5cHFoeHV5WGpzUFRYUDFWT1JPRC14Nk1TYWswSE95NTB3eVU?oc=5",
-      "title": "Honda And Sony Are Killing Their Two Afeela Electric Cars - Motor1.com",
-      "summary": "Honda And Sony Are Killing Their Two Afeela Electric Cars Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExCOWFLVEpIT2dNOE1Ba1JXOHc5THFpdVJzZWh4T1BDa2xRaXl0R3d2OERSRzR5elZKSG9mU0dVa0gyZGJtNTlyblVuQWQ0aHFYaDUxLXdxTkJHbk9lODBFelM5cHFoeHV5WGpzUFRYUDFWT1JPRC14Nk1TYWswSE95NTB3eVU?oc=5",
-      "sourceLabel": "Электрокары мира",
-      "publishedAt": "2027-01-02T04:06:40.000Z"
     }
   ]
 }
