@@ -2328,7 +2328,30 @@
       "lastImageSearchAt": "2026-12-07T19:52:26.947Z",
       "imageSearchAttempts": 1,
       "imageSearchStatus": "error",
-      "lastImageSearchError": "Wikimedia Commons HTTP 429"
+      "lastImageSearchError": "Wikimedia Commons HTTP 429",
+      "markets": [
+        "Япония"
+      ],
+      "specifications": [
+        {
+          "market": "Япония",
+          "variant": "1.6 FX-GT, 3-дверный хэтчбек, 1987 (E-AE92-AGMVF)",
+          "engine": "4A-GE, рядный 4-цилиндровый DOHC",
+          "displacement": "1 587 см³",
+          "fuel": "Бензин",
+          "power": "120 PS (88 кВт) при 6 600 об/мин",
+          "drivetrain": "Передний привод (FF)",
+          "length": "3 995 мм",
+          "width": "1 655 мм",
+          "height": "1 360 мм",
+          "wheelbase": "2 430 мм",
+          "curbWeight": "1 020 кг",
+          "doors": "3",
+          "source": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60003790/index.html",
+          "sourceLabel": "Toyota Motor Corporation — архив Corolla FX второго поколения, FX-GT 3-дверный, Япония, запуск 15.05.1987"
+        }
+      ],
+      "researchUrl": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60003790/index.html"
     },
     {
       "id": "toyota-avalon-avalon-2019-2019",
